@@ -305,8 +305,8 @@
     "type": "web-app",
     "stack": [
       "TypeScript",
-      "CSS",
-      "JavaScript"
+      "JavaScript",
+      "CSS"
     ],
     "chapter": 6,
     "team": 10
