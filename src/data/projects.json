@@ -908,11 +908,9 @@
     "live_url": "https://www.tiktok.com/@mr.cheese202",
     "slides_raw": "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/slides/intro.md",
     "slides_base": "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/slides/",
-    "screenshot_url": "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/screenshots/01.png",
+    "screenshot_url": "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/docs/screenshots/02.png",
     "screenshots": [
-      "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/screenshots/01.png",
-      "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/screenshots/02.png",
-      "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/screenshots/03.png"
+      "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/docs/screenshots/02.png"
     ],
     "type": "other",
     "stack": [
