@@ -85,31 +85,6 @@
     "team": 2
   },
   {
-    "github": "ammdevl",
-    "name": "ammdevl",
-    "title": "vibe-match",
-    "desc": "A tool for searching MCPs, SKILLs adn AGENTs for Vibe-Code Projects. Describe what you want --> Get what you need",
-    "repo_url": "https://github.com/ammdevl/vibe-match",
-    "live_url": "https://vibe-match-nine.vercel.app/",
-    "slides_raw": "https://raw.githubusercontent.com/ammdevl/vibe-match/main/slides/pitch.md",
-    "slides_base": "https://raw.githubusercontent.com/ammdevl/vibe-match/main/slides/",
-    "screenshot_url": "https://raw.githubusercontent.com/ammdevl/vibe-match/main/screenshots/01-landing.png",
-    "screenshots": [
-      "https://raw.githubusercontent.com/ammdevl/vibe-match/main/screenshots/01-landing.png",
-      "https://raw.githubusercontent.com/ammdevl/vibe-match/main/screenshots/02-results-mcps.png",
-      "https://raw.githubusercontent.com/ammdevl/vibe-match/main/screenshots/03-results-skills.png",
-      "https://raw.githubusercontent.com/ammdevl/vibe-match/main/screenshots/04-results-agents.png"
-    ],
-    "type": "web-app",
-    "stack": [
-      "Python",
-      "JavaScript",
-      "CSS"
-    ],
-    "chapter": 6,
-    "team": 12
-  },
-  {
     "github": "anthtooaung",
     "name": "anthtooaung",
     "title": "my-diary",
