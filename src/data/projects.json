@@ -1756,6 +1756,31 @@
     "team": 6
   },
   {
+    "github": "phyu1788",
+    "name": "phyu1788",
+    "title": "phyu-portfolio",
+    "desc": "A responsive developer portfolio website showcasing projects, skills, and contact information with smooth scroll animations.",
+    "repo_url": "https://github.com/Phyu1788/phyu-portfolio",
+    "live_url": "https://phyu-portfolio.vercel.app",
+    "slides_raw": "https://raw.githubusercontent.com/Phyu1788/phyu-portfolio/main/slides/presentation.md",
+    "slides_base": "https://raw.githubusercontent.com/Phyu1788/phyu-portfolio/main/slides/",
+    "screenshot_url": "https://raw.githubusercontent.com/Phyu1788/phyu-portfolio/main/screenshots/01-hero-dark.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Phyu1788/phyu-portfolio/main/screenshots/01-hero-dark.png",
+      "https://raw.githubusercontent.com/Phyu1788/phyu-portfolio/main/screenshots/03-hero-light.png",
+      "https://raw.githubusercontent.com/Phyu1788/phyu-portfolio/main/screenshots/04-skills-light.png",
+      "https://raw.githubusercontent.com/Phyu1788/phyu-portfolio/main/screenshots/02-projects-dark.png"
+    ],
+    "type": "web-app",
+    "stack": [
+      "JavaScript",
+      "CSS",
+      "HTML"
+    ],
+    "chapter": 4,
+    "team": 3
+  },
+  {
     "github": "pyone-cho",
     "name": "pyone-cho",
     "title": "second-brain-claude",
