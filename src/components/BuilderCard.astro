@@ -55,7 +55,7 @@ const links = [
   { label: "Web", href: website, show: !!website },
   {
     label: "Blog",
-    href: latest ? localizedPath(`/blog/${latest.id}`, "en") : undefined,
+    href: latest ? localizedPath(`/blog/${latest.id}/`, "en") : undefined,
     show: !!latest,
     icon: true,
     internal: true,

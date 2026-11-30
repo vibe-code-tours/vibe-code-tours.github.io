@@ -49,7 +49,7 @@ const CHIP =
               class="post-cell rounded-xl border border-white/10 bg-white/[0.03] p-5"
               data-tags={(p.data.tags ?? []).map(normalizeTag).join("|")}
             >
-              <a href={localizedPath(`/blog/${p.id}`, locale)} class="block">
+              <a href={localizedPath(`/blog/${p.id}/`, locale)} class="block">
                 <h2 class="text-lg font-bold text-white">{p.data.title}</h2>
               </a>
               <p class="mt-2 font-mono text-xs text-gray-500">
@@ -87,7 +87,7 @@ const CHIP =
   }
 
   <div class="mt-12 text-center">
-    <a href={localizedPath("/guide/blog", locale)} class="btn btn-secondary"
+    <a href={localizedPath("/guide/blog/", locale)} class="btn btn-secondary"
       >{s.guideLink}</a
     >
   </div>
