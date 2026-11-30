@@ -78,7 +78,7 @@ test("wrong github / filename / no builder card", () => {
   const c2 = { filename: "bob-x.md", builders: new Set(["alice"]) };
   assert.ok(
     checkPost(good("bob"), c2).problems.some((p) =>
-      p.includes("no builder card"),
+      p.includes("does not exactly match your builder card"),
     ),
   );
 });
@@ -118,4 +118,48 @@ test("more than 5 tags rejected", () => {
     ctx,
   );
   assert.ok(r.problems.some((p) => p.includes("tags: max 5")));
+});
+
+test("builder set from frontmatter accepts exact card handle", () => {
+  const text = good("FurryForWhat").replace(
+    "github: FurryForWhat",
+    "github: FurryForWhat",
+  );
+  // filename must start with the same handle
+  const r = checkPost(text, {
+    filename: "FurryForWhat-journey.md",
+    builders: new Set(["FurryForWhat"]),
+  });
+  assert.deepEqual(r.problems, []);
+});
+
+test("case mismatch against card is rejected with match message", () => {
+  const r = checkPost(good("furryforwhat"), {
+    filename: "furryforwhat-x.md",
+    builders: new Set(["FurryForWhat"]),
+  });
+  assert.ok(
+    r.problems.some((p) => p.includes("exactly match your builder card")),
+  );
+});
+
+test("missing tags key fails", () => {
+  const r = checkPost(good().replace("tags: [Claude Code, mcp]\n", ""), ctx);
+  assert.ok(r.problems.some((p) => p.includes("tags: add at least 1 tag")));
+});
+
+test("tags that normalize to empty fail", () => {
+  const r = checkPost(
+    good().replace("tags: [Claude Code, mcp]", 'tags: ["!!!"]'),
+    ctx,
+  );
+  assert.ok(r.problems.some((p) => p.includes("tags: add at least 1 tag")));
+});
+
+test("markdown autolink is not raw HTML", () => {
+  const r = checkPost(
+    good().replace("Fixed it.", "See <https://example.com> for details."),
+    ctx,
+  );
+  assert.deepEqual(r.problems, []);
 });

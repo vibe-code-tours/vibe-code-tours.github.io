@@ -85,10 +85,11 @@ export const checkPost = (text, ctx) => {
     problems.push("date: required, format YYYY-MM-DD");
   if (fm.tags !== undefined && !Array.isArray(fm.tags))
     problems.push("tags: must be a list");
-  if (Array.isArray(fm.tags) && fm.tags.length === 0)
-    problems.push("tags: add at least 1 tag");
-  if (Array.isArray(fm.tags) && fm.tags.length > 5)
-    problems.push("tags: max 5");
+  const tags = Array.isArray(fm.tags)
+    ? fm.tags.map(normalizeTag).filter(Boolean)
+    : [];
+  if (tags.length < 1) problems.push("tags: add at least 1 tag");
+  if (tags.length > 5) problems.push("tags: max 5");
   for (const k of ["demo", "repo"]) {
     if (fm[k] && !/^https:\/\//.test(String(fm[k])))
       problems.push(`${k}: must be an https:// link`);
@@ -104,14 +105,15 @@ export const checkPost = (text, ctx) => {
     problems.push(`filename must start with "${fm.github}-" (got ${file})`);
   if (fm.github && ctx.builders && !ctx.builders.has(String(fm.github)))
     problems.push(
-      `github "${fm.github}" has no builder card — add builders/${fm.github}.md first`,
+      `github "${fm.github}" does not exactly match your builder card — copy github: from your builder card file`,
     );
 
   // Markdown body
   const code = stripCode(body);
   if (/<!--/.test(code))
     problems.push("HTML comment <!-- --> left in — delete template comments");
-  const html = code.match(/<\/?[a-zA-Z][^>\n]*>/g);
+  const noAuto = code.replace(/<(https?:\/\/[^>\s]+|mailto:[^>\s]+)>/g, "$1");
+  const html = noAuto.match(/<\/?[a-zA-Z][^>\n]*>/g);
   if (html) problems.push(`raw HTML/placeholder not allowed: ${html[0]}`);
   if (/\]\(\s*(javascript|data):/i.test(code))
     problems.push("unsafe link scheme");

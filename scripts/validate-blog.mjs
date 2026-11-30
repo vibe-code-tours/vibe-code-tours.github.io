@@ -1,25 +1,39 @@
 // CI gate for blog posts (src/content/blog). Rules: src/lib/blog.mjs.
 // Fails the build when a post breaks the publish checklist.
+// Walks recursively — the content loader globs **/, so nested files publish too.
 import fs from "node:fs";
 import path from "node:path";
-import { checkPost } from "../src/lib/blog.mjs";
+import { checkPost, splitFrontmatter } from "../src/lib/blog.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const dir = path.join(root, "src/content/blog");
 const buildersDir = path.join(root, "src/content/builders");
 
-// Builder filenames (identity itself is validated by validate:builders, which CI runs first).
+// All .md files under base, excluding `_`-prefixed, as paths relative to base.
+const walk = (base, dir = base) =>
+  fs.existsSync(dir)
+    ? fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
+        const abs = path.join(dir, e.name);
+        if (e.isDirectory()) return walk(base, abs);
+        if (!e.name.endsWith(".md") || e.name.startsWith("_")) return [];
+        return [path.relative(base, abs).split(path.sep).join("/")];
+      })
+    : [];
+
+// Canonical builder handles = frontmatter `github` (same value the card id,
+// byline anchor and latestPostBy use). Identity itself is validated by
+// validate:builders, which CI runs first.
 const builders = new Set(
-  fs
-    .readdirSync(buildersDir)
-    .filter((f) => f.endsWith(".md") && !f.startsWith("_"))
-    .map((f) => f.replace(/\.md$/, "")),
+  walk(buildersDir).flatMap((rel) => {
+    const text = fs.readFileSync(path.join(buildersDir, rel), "utf8");
+    const { fm, error } = splitFrontmatter(text);
+    if (error || typeof fm?.github !== "string" || !fm.github.trim()) return [];
+    return [fm.github.trim()];
+  }),
 );
 
 let failed = 0;
-const files = fs.existsSync(dir)
-  ? fs.readdirSync(dir).filter((f) => f.endsWith(".md") && !f.startsWith("_"))
-  : [];
+const files = walk(dir);
 
 for (const file of files) {
   const text = fs.readFileSync(path.join(dir, file), "utf8");
