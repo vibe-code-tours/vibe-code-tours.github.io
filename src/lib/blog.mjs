@@ -87,6 +87,8 @@ export const checkPost = (text, ctx) => {
     problems.push("tags: must be a list");
   if (Array.isArray(fm.tags) && fm.tags.length === 0)
     problems.push("tags: add at least 1 tag");
+  if (Array.isArray(fm.tags) && fm.tags.length > 5)
+    problems.push("tags: max 5");
   for (const k of ["demo", "repo"]) {
     if (fm[k] && !/^https:\/\//.test(String(fm[k])))
       problems.push(`${k}: must be an https:// link`);

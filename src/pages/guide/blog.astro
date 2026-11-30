@@ -23,7 +23,10 @@ import Base from "../../layouts/Base.astro";
       <li>
         File name starts with your handle: <code>alice-my-journey.md</code>.
       </li>
-      <li>800–1500 words (about 5–8 minutes).</li>
+      <li>
+        800–1500 words (about 5–8 minutes). CI <strong>warns</strong> on short posts
+        — it does not fail the build.
+      </li>
       <li>
         Delete every <code>&lt;!-- --&gt;</code> comment and every <code
           >**Field:**</code
@@ -53,8 +56,9 @@ import Base from "../../layouts/Base.astro";
     </ul>
     <h2>CI</h2>
     <p>
-      The PR runs <code>npm run validate:blog</code>. It fails on any rule
-      above, with the file and reason. Fix and push again.
+      The PR runs <code>npm run validate:blog</code>. It fails on the structure,
+      identity, and secret rules above (word count is a warning), with the file
+      and reason. Fix and push again.
     </p>
     <h2>Flow</h2>
     <p>

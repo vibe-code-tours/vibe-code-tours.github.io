@@ -111,3 +111,11 @@ test("latestPostBy picks the newest post for one author", () => {
   assert.equal(latestPostBy(posts, "carol"), undefined);
   assert.equal(latestPostBy([], "bob"), undefined);
 });
+
+test("more than 5 tags rejected", () => {
+  const r = checkPost(
+    good().replace("tags: [Claude Code, mcp]", "tags: [a, b, c, d, e, f]"),
+    ctx,
+  );
+  assert.ok(r.problems.some((p) => p.includes("tags: max 5")));
+});
