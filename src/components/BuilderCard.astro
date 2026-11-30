@@ -18,10 +18,10 @@ import { certProgressList } from "../lib/certs.mjs";
 const certList = certProgressList(certs); // earned (amber) + next 2 unearned (grey)
 import { levelOf, levelMeta } from "../lib/levels.mjs";
 import { getCollection } from "astro:content";
-import { getLocale, localizedPath } from "../i18n/utils";
+import { localizedPath } from "../i18n/utils";
 import { latestPostBy } from "../lib/blog.mjs";
 
-const locale = getLocale(Astro.url.pathname);
+// Blog is EN-only (single shell) — href always points at the EN page.
 const latest = latestPostBy(await getCollection("blog"), github);
 import RankBadge from "./RankBadge.astro";
 const level = levelOf(github); // highest passed chapter (0..8) or null — from progression DB
@@ -55,7 +55,7 @@ const links = [
   { label: "Web", href: website, show: !!website },
   {
     label: "Blog",
-    href: latest ? localizedPath(`/blog/${latest.id}`, locale) : undefined,
+    href: latest ? localizedPath(`/blog/${latest.id}`, "en") : undefined,
     show: !!latest,
     icon: true,
     internal: true,

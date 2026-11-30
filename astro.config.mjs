@@ -20,6 +20,9 @@ export default defineConfig({
     // Redirect destinations are not base-aware, so prefix them manually.
     "/gallery": `${forkBase.replace(/\/$/, "")}/projects/personal`,
     "/my/gallery": `${forkBase.replace(/\/$/, "")}/my/projects/personal`,
+    // Blog is EN-only (single shell): MY chrome links here, locale toggle lands on redirect.
+    "/my/blog": `${forkBase.replace(/\/$/, "")}/blog`,
+    "/my/guide/blog": `${forkBase.replace(/\/$/, "")}/guide/blog`,
   },
   i18n: {
     defaultLocale: "en",
