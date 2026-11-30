@@ -136,3 +136,9 @@ export const checkPost = (text, ctx) => {
 
   return { problems, warnings };
 };
+
+// Newest post by one author (date desc). undefined when none.
+export const latestPostBy = (posts, github) =>
+  posts
+    .filter((p) => p.data.github === github)
+    .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())[0];

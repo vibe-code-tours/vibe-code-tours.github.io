@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { normalizeTag, tagCounts, checkPost } from "./blog.mjs";
+import { normalizeTag, tagCounts, checkPost, latestPostBy } from "./blog.mjs";
 
 const good = (gh = "alice") => `---
 title: "My journey"
@@ -97,4 +97,17 @@ test("code blocks may show tags", () => {
     ctx,
   );
   assert.deepEqual(r.problems, []);
+});
+
+test("latestPostBy picks the newest post for one author", () => {
+  const p = (github, date) => ({ data: { github, date: new Date(date) } });
+  const posts = [
+    p("bob", "2026-01-01"),
+    p("alice", "2026-03-01"),
+    p("bob", "2026-05-01"),
+  ];
+  assert.equal(latestPostBy(posts, "bob").data.date.getUTCMonth(), 4);
+  assert.equal(latestPostBy(posts, "alice").data.date.getUTCMonth(), 2);
+  assert.equal(latestPostBy(posts, "carol"), undefined);
+  assert.equal(latestPostBy([], "bob"), undefined);
 });
