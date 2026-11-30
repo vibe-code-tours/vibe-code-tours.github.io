@@ -55,10 +55,7 @@ const CHIP =
               <p class="mt-2 font-mono text-xs text-gray-500">
                 {s.by}{" "}
                 <a
-                  href={localizedPath(
-                    `/cohort/${p.data.cohort}/author/${p.data.github}`,
-                    locale,
-                  )}
+                  href={localizedPath(`/cohort/${p.data.cohort}`, locale)}
                   class="text-accent-400 hover:underline"
                 >
                   {p.data.github}
