@@ -27,6 +27,7 @@ const builders = {
   children: [
     { href: "/cohort/1", label: s.nav.cohort1 },
     { href: "/projects", label: s.nav.projects },
+    { href: "/blog", label: s.nav.blog, enOnly: true },
   ],
 };
 ---
@@ -85,7 +86,7 @@ const builders = {
             {
               builders.children.map((c) => (
                 <a
-                  href={localizedPath(c.href, locale)}
+                  href={localizedPath(c.href, c.enOnly ? "en" : locale)}
                   class="block rounded-md px-3 py-2 text-sm text-gray-400 no-underline hover:bg-white/5 hover:text-white"
                 >
                   {c.label}
@@ -166,7 +167,7 @@ const builders = {
           {
             builders.children.map((c) => (
               <a
-                href={localizedPath(c.href, locale)}
+                href={localizedPath(c.href, c.enOnly ? "en" : locale)}
                 class="block rounded-lg px-3 py-2.5 text-sm text-gray-400 no-underline hover:bg-white/5 hover:text-white"
               >
                 {c.label}

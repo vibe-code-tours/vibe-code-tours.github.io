@@ -1,0 +1,71 @@
+---
+import Base from "../../layouts/Base.astro";
+---
+
+<Base
+  title="Writing a Blog Post — Vibe Code Tours"
+  description="How to write and submit a blog post."
+>
+  <section class="prose prose-invert mx-auto max-w-3xl px-5 py-12 sm:px-6">
+    <h1>Writing a Blog Post</h1>
+    <p>
+      Use the template: <code>src/content/blog/_template.md</code>. Copy it to <code
+        >src/content/blog/&lt;your-github&gt;-&lt;slug&gt;.md</code
+      >.
+    </p>
+    <h2>Rules</h2>
+    <ul>
+      <li>
+        Your GitHub handle must match a builder card (<code
+          >src/content/builders/&lt;github&gt;.md</code
+        >) — add that first.
+      </li>
+      <li>
+        File name starts with your handle: <code>alice-my-journey.md</code>.
+      </li>
+      <li>
+        800–1500 words (about 5–8 minutes). CI <strong>warns</strong> on short posts
+        — it does not fail the build.
+      </li>
+      <li>
+        Delete every <code>&lt;!-- --&gt;</code> comment and every <code
+          >**Field:**</code
+        > line you didn't fill.
+      </li>
+      <li>No raw HTML. Markdown only (headings, lists, links, code blocks).</li>
+      <li>
+        No keys, tokens, passwords, or <code>.env</code> lines. Blur or remove screenshots
+        that show them.
+      </li>
+      <li>
+        Tags: 1–5, short, e.g. <code>[claude-code, mcp, debugging]</code>.
+      </li>
+      <li>Demo / repo must be <code>https://</code> links.</li>
+    </ul>
+    <h2>PR checklist</h2>
+    <ul>
+      <li>☐ Builder card exists and matches your handle</li>
+      <li>
+        ☐ Filename <code>&lt;github&gt;-&lt;slug&gt;.md</code>, date filled
+      </li>
+      <li>☐ No secrets in text or screenshots</li>
+      <li>☐ All links open</li>
+      <li>
+        ☐ Read it once aloud; rewrite any AI-sounding parts in your own words
+      </li>
+    </ul>
+    <h2>CI</h2>
+    <p>
+      The PR runs <code>npm run validate:blog</code>. It fails on the structure,
+      identity, and secret rules above (word count is a warning), with the file
+      and reason. Fix and push again.
+    </p>
+    <h2>Flow</h2>
+    <p>
+      Fork → add post → open PR → maintainer review → approve → merge → post
+      appears on <code>/blog</code>, and your builder card on <code
+        >/cohort/1</code
+      > gains a <strong>Blog</strong> link.
+    </p>
+  </section>
+</Base>
