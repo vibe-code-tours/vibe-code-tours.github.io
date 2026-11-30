@@ -598,15 +598,11 @@
   "blog": {
     "label": "Blog",
     "heading": "Student Blog",
-    "intro": "Journeys written by builders. Each post links back to its author.",
+    "intro": "Journeys written by builders. Each post links to its author's card on the cohort roster.",
     "all": "All",
     "empty": "No posts yet.",
-    "filter": "Filtered by",
-    "clear": "Clear filter",
     "by": "By",
-    "readMore": "Read",
     "guideLink": "How to write a post",
-    "backToBlog": "← Back to blog",
-    "notFound": "Not found"
+    "backToBlog": "← Back to blog"
   }
 }

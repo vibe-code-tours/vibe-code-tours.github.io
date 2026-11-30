@@ -1,11 +1,12 @@
 ---
 import type { CollectionEntry } from "astro:content";
+import type { AstroComponentFactory } from "astro/runtime/server/index.js";
 import { t, getLocale, localizedPath, type Locale } from "../i18n/utils";
 import { normalizeTag } from "../lib/blog.mjs";
 
 interface Props {
   post: CollectionEntry<"blog">;
-  Content: any;
+  Content: AstroComponentFactory;
   backLabel: string;
 }
 const { post, Content, backLabel } = Astro.props;
@@ -23,7 +24,7 @@ const d = post.data;
   <p class="mt-3 font-mono text-xs text-gray-500">
     {s.by}{" "}
     <a
-      href={localizedPath(`/cohort/${d.cohort}`, locale)}
+      href={localizedPath(`/cohort/${d.cohort}#${d.github}`, locale)}
       class="text-accent-400 hover:underline">{d.github}</a
     >
     {" · "}{d.date.toISOString().slice(0, 10)}

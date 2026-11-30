@@ -598,15 +598,11 @@
   "blog": {
     "label": "Blog",
     "heading": "ကျောင်းသား Blog",
-    "intro": "Builder တွေရဲ့ ခရီးစဉ် မှတ်တမ်းများ။ Post တိုင်းက ရေးသားသူရဲ့ profile ဆီ ချိတ်ထားပါတယ်။",
+    "intro": "Builder တွေရဲ့ ခရီးစဉ် မှတ်တမ်းများ။ Post တိုင်းက ရေးသားသူရဲ့ cohort စာရင်းပေါ်က ကတ်ပြားဆီ ချိတ်ထားပါတယ်။",
     "all": "အားလုံး",
     "empty": "Post မရှိသေးပါ။",
-    "filter": "Filter",
-    "clear": "Filter ဖျက်ရန်",
     "by": "ရေးသူ",
-    "readMore": "ဖတ်ရန်",
     "guideLink": "Post ရေးပုံ လမ်းညွှန်",
-    "backToBlog": "← Blog သို့",
-    "notFound": "မတွေ့ပါ"
+    "backToBlog": "← Blog သို့"
   }
 }

@@ -8,7 +8,7 @@ const root = path.resolve(import.meta.dirname, "..");
 const dir = path.join(root, "src/content/blog");
 const buildersDir = path.join(root, "src/content/builders");
 
-// Real builder handles = builder cards that pass identity rules.
+// Builder filenames (identity itself is validated by validate:builders, which CI runs first).
 const builders = new Set(
   fs
     .readdirSync(buildersDir)
