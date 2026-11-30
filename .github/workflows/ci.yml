@@ -36,5 +36,8 @@ jobs:
       - name: Validate builder profiles
         run: npm run validate:builders
 
+      - name: Validate blog posts
+        run: npm run validate:blog
+
       - name: Build
         run: npm run build

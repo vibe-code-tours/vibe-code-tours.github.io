@@ -21,7 +21,8 @@
     "builders": "Builders",
     "cohort1": "Cohort 1",
     "gallery": "ပရောဂျက်ပြခန်း",
-    "projects": "ပရောဂျက်များ"
+    "projects": "ပရောဂျက်များ",
+    "blog": "Blog"
   },
   "footer": {
     "rights": "© 2026 Vibe Code Tours",
@@ -593,5 +594,22 @@
       "library": "Library",
       "other": "Other"
     }
+  },
+  "blog": {
+    "label": "Blog",
+    "heading": "ကျောင်းသား Blog",
+    "intro": "Builder တွေရဲ့ ခရီးစဉ် မှတ်တမ်းများ။ Post တိုင်းက ရေးသားသူရဲ့ profile ဆီ ချိတ်ထားပါတယ်။",
+    "all": "အားလုံး",
+    "empty": "Post မရှိသေးပါ။",
+    "filter": "Filter",
+    "clear": "Filter ဖျက်ရန်",
+    "by": "ရေးသူ",
+    "readMore": "ဖတ်ရန်",
+    "guideLink": "Post ရေးပုံ လမ်းညွှန်",
+    "backToBlog": "← Blog သို့",
+    "authorPosts": "ရေးသားထားသော Post များ",
+    "authorCard": "Builder profile",
+    "viewProfile": "Profile",
+    "notFound": "မတွေ့ပါ"
   }
 }

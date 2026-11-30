@@ -1,0 +1,100 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { normalizeTag, tagCounts, checkPost } from "./blog.mjs";
+
+const good = (gh = "alice") => `---
+title: "My journey"
+github: ${gh}
+cohort: 1
+language: en
+date: 2026-11-05
+tags: [Claude Code, mcp]
+---
+
+## Start
+
+${"word ".repeat(400)}
+
+## Problems
+
+Fixed it.
+`;
+const ctx = { filename: "alice-my-journey.md", builders: new Set(["alice"]) };
+
+test("normalizeTag", () => {
+  assert.equal(normalizeTag(" Claude Code "), "claude-code");
+  assert.equal(normalizeTag("MCP!!"), "mcp");
+  assert.equal(normalizeTag("ကျရှုံး"), "ကျရှုံး");
+});
+
+test("tagCounts sorts by use", () => {
+  const posts = [
+    { data: { tags: ["a", "b"] } },
+    { data: { tags: ["b", "A"] } },
+  ];
+  assert.deepEqual(tagCounts(posts), [
+    ["a", 2],
+    ["b", 2],
+  ]);
+});
+
+test("valid post passes", () => {
+  const r = checkPost(good(), ctx);
+  assert.deepEqual(r.problems, []);
+});
+
+test("template leftovers fail", () => {
+  const t = `---
+title: "x"
+github: alice
+cohort: 1
+language: my
+date: YYYY-MM-DD
+tags: [a]
+---
+## One
+<!-- hide -->
+- **ဘာဖြစ်လဲ:**
+See <link>
+`;
+  const r = checkPost(t, ctx);
+  assert.ok(r.problems.some((p) => p.includes("template value")));
+  assert.ok(r.problems.some((p) => p.includes("HTML comment")));
+  assert.ok(r.problems.some((p) => p.includes("unfilled")));
+  assert.ok(r.problems.some((p) => p.includes("raw HTML")));
+});
+
+test("wrong github / filename / no builder card", () => {
+  // filename alice-* but github bob -> filename mismatch
+  const cm = {
+    filename: "alice-my-journey.md",
+    builders: new Set(["bob", "alice"]),
+  };
+  assert.ok(
+    checkPost(good("bob"), cm).problems.some((p) =>
+      p.includes("filename must start"),
+    ),
+  );
+  const c2 = { filename: "bob-x.md", builders: new Set(["alice"]) };
+  assert.ok(
+    checkPost(good("bob"), c2).problems.some((p) =>
+      p.includes("no builder card"),
+    ),
+  );
+});
+
+test("secrets rejected", () => {
+  const r = checkPost(
+    good().replace("word ", "ghp_abcdefghijklmnopqrstu "),
+    ctx,
+  );
+  assert.ok(r.problems.some((p) => p.includes("GitHub token")));
+});
+
+test("code blocks may show tags", () => {
+  const r = checkPost(
+    good().replace("Fixed it.", "```html\n<div>x</div>\n```"),
+    ctx,
+  );
+  assert.deepEqual(r.problems, []);
+});
