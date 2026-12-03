@@ -1,5 +1,6 @@
 <!doctype html>
-<!-- Certificate print template. Tokens replaced by scripts/generate-certs.mjs:
+<!-- Certificate print template (university style). Tokens replaced by
+     scripts/generate-certs.mjs:
      {{name}} {{github}} {{verifyUrl}} {{qrSvg}} {{anthropicBlock}} {{personalLine}} -->
 <html lang="en">
   <head>
@@ -8,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap"
       rel="stylesheet"
     />
     <style>
@@ -22,9 +23,9 @@
         box-sizing: border-box;
       }
       body {
-        font-family: "Inter", system-ui, sans-serif;
-        color: #e4e4e7;
-        background: #09090b;
+        font-family: "Source Serif 4", Georgia, serif;
+        color: #1c1917;
+        background: #fbf9f4;
         width: 297mm;
         height: 210mm;
         overflow: hidden;
@@ -33,149 +34,160 @@
         position: relative;
         width: 100%;
         height: 100%;
-        padding: 14mm 16mm;
+        padding: 9mm;
+        background: #fbf9f4;
+        border: 1.1mm solid #8a6d2f;
         display: flex;
         flex-direction: column;
-        /* terminal/IDE identity: subtle grid + accent edge, matches site */
-        background:
-          linear-gradient(135deg, rgba(245, 158, 11, 0.06), transparent 40%),
-          repeating-linear-gradient(
-            0deg,
-            transparent,
-            transparent 31px,
-            rgba(255, 255, 255, 0.02) 32px
-          ),
-          #09090b;
-        border: 1.2mm solid #f59e0b;
       }
-      .top {
+      .frame::after {
+        content: "";
+        position: absolute;
+        inset: 2.4mm;
+        border: 0.25mm solid #8a6d2f;
+        pointer-events: none;
+      }
+      .head {
         display: flex;
-        justify-content: space-between;
-        align-items: flex-start;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
       }
-      .brand {
-        font-weight: 900;
-        font-size: 26pt;
-        letter-spacing: -0.02em;
-        color: #fafafa;
-      }
-      .brand span {
-        color: #f59e0b;
-      }
-      .partner {
-        text-align: right;
-        font-weight: 800;
-        font-size: 11.5pt;
-        color: #fafafa;
-        border: 0.6mm solid #f59e0b;
-        border-radius: 3mm;
-        padding: 2.5mm 4mm;
-        background: rgba(245, 158, 11, 0.1);
-      }
-      .partner small {
-        display: block;
-        font-weight: 600;
-        font-size: 7.5pt;
-        color: #a1a1aa;
-        margin-top: 1mm;
-      }
-      .center {
+      .main {
         flex: 1;
         display: flex;
         flex-direction: column;
-        justify-content: center;
         align-items: center;
+        justify-content: center;
         text-align: center;
-        gap: 4mm;
+        padding: 0 14mm;
+      }
+      .brand {
+        font-family: "Playfair Display", Georgia, serif;
+        font-weight: 700;
+        font-size: 15pt;
+        letter-spacing: 0.42em;
+        text-transform: uppercase;
+        color: #292524;
+        text-indent: 0.42em;
+      }
+      .partner {
+        margin-top: 2.2mm;
+        font-size: 7.6pt;
+        font-style: italic;
+        letter-spacing: 0.06em;
+        color: #78716c;
+      }
+      .rule {
+        width: 62mm;
+        height: 0.3mm;
+        background: #8a6d2f;
+        margin: 4.5mm 0 0;
+        opacity: 0.75;
       }
       .kicker {
-        font-family: "JetBrains Mono", monospace;
-        font-size: 10pt;
-        letter-spacing: 0.35em;
+        margin-top: 0;
+        font-size: 8.6pt;
+        letter-spacing: 0.5em;
         text-transform: uppercase;
-        color: #f59e0b;
+        color: #8a6d2f;
+        text-indent: 0.5em;
       }
       h1 {
-        font-size: 40pt;
-        font-weight: 900;
-        color: #fafafa;
-        line-height: 1.05;
+        font-family: "Playfair Display", Georgia, serif;
+        font-weight: 700;
+        font-size: 37pt;
+        line-height: 1.08;
+        color: #1c1917;
+        margin-top: 3.5mm;
       }
       .sub {
-        font-size: 13pt;
-        color: #a1a1aa;
-        max-width: 200mm;
+        margin-top: 3mm;
+        font-size: 11.5pt;
+        font-style: italic;
+        color: #44403c;
+        max-width: 195mm;
       }
-      .chips {
-        display: flex;
-        gap: 3mm;
-        flex-wrap: wrap;
-        justify-content: center;
-        margin-top: 1mm;
+      .sub b {
+        font-style: normal;
+        font-weight: 600;
+        color: #1c1917;
       }
-      .chip {
-        font-size: 10.5pt;
-        font-weight: 700;
-        color: #34d399;
-        border: 0.4mm solid rgba(52, 211, 153, 0.45);
-        background: rgba(52, 211, 153, 0.1);
-        border-radius: 20mm;
-        padding: 1.8mm 4.5mm;
+      .milestones {
+        margin-top: 4.5mm;
+        font-size: 10pt;
+        letter-spacing: 0.04em;
+        color: #292524;
+      }
+      .milestones span {
+        color: #8a6d2f;
+        margin: 0 1.6mm;
       }
       .personal {
-        font-size: 11pt;
-        color: #d4d4d8;
-      }
-      .personal b {
-        color: #fafafa;
+        margin-top: 2.5mm;
+        font-size: 9.5pt;
+        font-style: italic;
+        color: #57534e;
       }
       .anthropic {
-        border: 0.4mm solid rgba(255, 255, 255, 0.14);
-        background: rgba(255, 255, 255, 0.04);
-        border-radius: 3mm;
-        padding: 3mm 6mm;
-        font-size: 10.5pt;
-        color: #d4d4d8;
+        margin-top: 4mm;
+        max-width: 210mm;
       }
       .anthropic strong {
         display: block;
-        color: #fafafa;
-        font-size: 11pt;
-        margin-bottom: 1mm;
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 9.5pt;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #292524;
+        margin-bottom: 1.4mm;
+      }
+      .anthropic p {
+        font-size: 8.8pt;
+        line-height: 1.55;
+        color: #57534e;
       }
       .footer {
+        width: 100%;
         display: flex;
         justify-content: space-between;
         align-items: flex-end;
-        gap: 6mm;
-        border-top: 0.4mm solid rgba(255, 255, 255, 0.12);
-        padding-top: 4mm;
+        gap: 8mm;
+        border-top: 0.25mm solid #d6d3cd;
+        padding-top: 3.5mm;
+        text-align: left;
       }
       .who {
-        font-family: "JetBrains Mono", monospace;
-        font-size: 10pt;
-        color: #a1a1aa;
+        font-size: 7.8pt;
+        line-height: 1.5;
+        color: #a8a29e; /* github line: small + muted */
       }
       .who b {
-        color: #fafafa;
+        display: block;
+        font-weight: 600;
+        color: #78716c; /* bright? no — soft stone */
+        font-size: 8.2pt;
       }
       .verify {
-        font-size: 8.5pt;
-        color: #71717a;
+        font-size: 7.2pt;
+        line-height: 1.55;
+        color: #a8a29e;
         text-align: center;
-        max-width: 90mm;
+        max-width: 95mm;
       }
       .verify code {
-        font-family: "JetBrains Mono", monospace;
-        color: #f59e0b;
-        font-size: 8.5pt;
+        font-family: "Source Serif 4", Georgia, serif;
+        font-style: italic;
+        color: #8a6d2f;
+        font-size: 7.4pt;
       }
       .qr {
-        width: 26mm;
-        height: 26mm;
+        width: 21mm;
+        height: 21mm;
         background: #fff;
-        padding: 1.5mm;
-        border-radius: 2mm;
+        padding: 1.2mm;
+        border: 0.25mm solid #d6d3cd;
       }
       .qr svg {
         width: 100%;
@@ -186,36 +198,34 @@
   </head>
   <body>
     <div class="frame">
-      <div class="top">
-        <div class="brand">VIBE <span>CODE</span> TOURS</div>
-        <div class="partner">
-          Vibe Code Tours — an Anthropic Claude Partner
-          <small>Cohort 1 · 2026</small>
-        </div>
+      <div class="head">
+        <div class="brand">Vibe Code Tours</div>
+        <div class="partner">Vibe Code Tours — an Anthropic Claude Partner</div>
+        <div class="rule"></div>
       </div>
 
-      <div class="center">
+      <div class="main">
         <div class="kicker">Certificate of Completion</div>
         <h1>{{name}}</h1>
         <div class="sub">
-          has completed the Vibe Code Tours — from first prompt to demo day.
+          has successfully completed the Vibe Code Tours<br />
+          <b>Cohort 1 · 2026</b>
         </div>
-        <div class="chips">
-          <span class="chip">✓ Chapters 0–8</span>
-          <span class="chip">✓ Personal Project</span>
-          <span class="chip">✓ Team Project</span>
-          <span class="chip">✓ Demo Day</span>
+
+        <div class="milestones">
+          Personal Project <span>·</span> Team Project <span>·</span> Demo Day
+          <span>·</span> Chapters 0–8
         </div>
         {{personalLine}} {{anthropicBlock}}
       </div>
 
       <div class="footer">
         <div class="who">
-          <b>github.com/{{github}}</b><br />
-          verified cohort records
+          <b>github.com/{{github}}</b>
+          verified against cohort records
         </div>
         <div class="verify">
-          Scan to verify these milestones against cohort records —<br />
+          These milestones can be independently verified at<br />
           <code>{{verifyUrl}}</code>
         </div>
         <div class="qr">{{qrSvg}}</div>
