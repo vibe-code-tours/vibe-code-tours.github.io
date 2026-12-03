@@ -1,0 +1,225 @@
+<!doctype html>
+<!-- Certificate print template. Tokens replaced by scripts/generate-certs.mjs:
+     {{name}} {{github}} {{verifyUrl}} {{qrSvg}} {{anthropicBlock}} {{personalLine}} -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Certificate — {{name}}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      @page {
+        size: A4 landscape;
+        margin: 0;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Inter", system-ui, sans-serif;
+        color: #e4e4e7;
+        background: #09090b;
+        width: 297mm;
+        height: 210mm;
+        overflow: hidden;
+      }
+      .frame {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        padding: 14mm 16mm;
+        display: flex;
+        flex-direction: column;
+        /* terminal/IDE identity: subtle grid + accent edge, matches site */
+        background:
+          linear-gradient(135deg, rgba(245, 158, 11, 0.06), transparent 40%),
+          repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 31px,
+            rgba(255, 255, 255, 0.02) 32px
+          ),
+          #09090b;
+        border: 1.2mm solid #f59e0b;
+      }
+      .top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+      }
+      .brand {
+        font-weight: 900;
+        font-size: 26pt;
+        letter-spacing: -0.02em;
+        color: #fafafa;
+      }
+      .brand span {
+        color: #f59e0b;
+      }
+      .partner {
+        text-align: right;
+        font-weight: 800;
+        font-size: 11.5pt;
+        color: #fafafa;
+        border: 0.6mm solid #f59e0b;
+        border-radius: 3mm;
+        padding: 2.5mm 4mm;
+        background: rgba(245, 158, 11, 0.1);
+      }
+      .partner small {
+        display: block;
+        font-weight: 600;
+        font-size: 7.5pt;
+        color: #a1a1aa;
+        margin-top: 1mm;
+      }
+      .center {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 4mm;
+      }
+      .kicker {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 10pt;
+        letter-spacing: 0.35em;
+        text-transform: uppercase;
+        color: #f59e0b;
+      }
+      h1 {
+        font-size: 40pt;
+        font-weight: 900;
+        color: #fafafa;
+        line-height: 1.05;
+      }
+      .sub {
+        font-size: 13pt;
+        color: #a1a1aa;
+        max-width: 200mm;
+      }
+      .chips {
+        display: flex;
+        gap: 3mm;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 1mm;
+      }
+      .chip {
+        font-size: 10.5pt;
+        font-weight: 700;
+        color: #34d399;
+        border: 0.4mm solid rgba(52, 211, 153, 0.45);
+        background: rgba(52, 211, 153, 0.1);
+        border-radius: 20mm;
+        padding: 1.8mm 4.5mm;
+      }
+      .personal {
+        font-size: 11pt;
+        color: #d4d4d8;
+      }
+      .personal b {
+        color: #fafafa;
+      }
+      .anthropic {
+        border: 0.4mm solid rgba(255, 255, 255, 0.14);
+        background: rgba(255, 255, 255, 0.04);
+        border-radius: 3mm;
+        padding: 3mm 6mm;
+        font-size: 10.5pt;
+        color: #d4d4d8;
+      }
+      .anthropic strong {
+        display: block;
+        color: #fafafa;
+        font-size: 11pt;
+        margin-bottom: 1mm;
+      }
+      .footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 6mm;
+        border-top: 0.4mm solid rgba(255, 255, 255, 0.12);
+        padding-top: 4mm;
+      }
+      .who {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 10pt;
+        color: #a1a1aa;
+      }
+      .who b {
+        color: #fafafa;
+      }
+      .verify {
+        font-size: 8.5pt;
+        color: #71717a;
+        text-align: center;
+        max-width: 90mm;
+      }
+      .verify code {
+        font-family: "JetBrains Mono", monospace;
+        color: #f59e0b;
+        font-size: 8.5pt;
+      }
+      .qr {
+        width: 26mm;
+        height: 26mm;
+        background: #fff;
+        padding: 1.5mm;
+        border-radius: 2mm;
+      }
+      .qr svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="frame">
+      <div class="top">
+        <div class="brand">VIBE <span>CODE</span> TOURS</div>
+        <div class="partner">
+          Vibe Code Tours — an Anthropic Claude Partner
+          <small>Cohort 1 · 2026</small>
+        </div>
+      </div>
+
+      <div class="center">
+        <div class="kicker">Certificate of Completion</div>
+        <h1>{{name}}</h1>
+        <div class="sub">
+          has completed the Vibe Code Tours — from first prompt to demo day.
+        </div>
+        <div class="chips">
+          <span class="chip">✓ Chapters 0–8</span>
+          <span class="chip">✓ Personal Project</span>
+          <span class="chip">✓ Team Project</span>
+          <span class="chip">✓ Demo Day</span>
+        </div>
+        {{personalLine}} {{anthropicBlock}}
+      </div>
+
+      <div class="footer">
+        <div class="who">
+          <b>github.com/{{github}}</b><br />
+          verified cohort records
+        </div>
+        <div class="verify">
+          Scan to verify these milestones against cohort records —<br />
+          <code>{{verifyUrl}}</code>
+        </div>
+        <div class="qr">{{qrSvg}}</div>
+      </div>
+    </div>
+  </body>
+</html>

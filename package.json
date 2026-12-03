@@ -20,7 +20,8 @@
     "chapter:dump": "npx tsx scripts/chapter/dump.mts",
     "chapter:render": "node scripts/chapter/render.mjs",
     "validate:blog": "node scripts/validate-blog.mjs",
-    "validate:resources": "node scripts/validate-resources.mjs"
+    "validate:resources": "node scripts/validate-resources.mjs",
+    "certs": "node scripts/generate-certs.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.2.1",
@@ -35,6 +36,7 @@
     "prettier": "^3.8.3",
     "prettier-plugin-astro": "^0.14.1",
     "prettier-plugin-tailwindcss": "^0.8.0",
+    "qrcode": "^1.5.4",
     "typescript": "^5.9.3"
   }
 }
