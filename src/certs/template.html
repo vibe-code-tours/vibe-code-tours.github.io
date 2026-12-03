@@ -63,13 +63,13 @@
         padding: 0 14mm;
       }
       .brand {
-        font-family: "Playfair Display", Georgia, serif;
-        font-weight: 700;
-        font-size: 15pt;
-        letter-spacing: 0.42em;
-        text-transform: uppercase;
-        color: #292524;
-        text-indent: 0.42em;
+        width: 52mm;
+        height: auto;
+      }
+      .brand svg {
+        width: 100%;
+        height: auto;
+        display: block;
       }
       .partner {
         margin-top: 2.2mm;
@@ -199,7 +199,7 @@
   <body>
     <div class="frame">
       <div class="head">
-        <div class="brand">Vibe Code Tours</div>
+        <div class="brand">{{logoSvg}}</div>
         <div class="partner">Vibe Code Tours — an Anthropic Claude Partner</div>
         <div class="rule"></div>
       </div>
@@ -209,14 +209,14 @@
         <h1>{{name}}</h1>
         <div class="sub">
           has successfully completed the Vibe Code Tours<br />
-          <b>Cohort 1 · 2026</b>
+          <b>Cohort 1 · 2026 · 8 weeks · 32 live hours</b>
         </div>
 
         <div class="milestones">
           Personal Project <span>·</span> Team Project <span>·</span> Demo Day
           <span>·</span> Chapters 0–8
         </div>
-        {{personalLine}} {{anthropicBlock}}
+        {{anthropicBlock}}
       </div>
 
       <div class="footer">
