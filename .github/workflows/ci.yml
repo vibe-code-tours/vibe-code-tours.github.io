@@ -42,5 +42,8 @@ jobs:
       - name: Validate resource files
         run: npm run validate:resources
 
+      - name: Unit tests
+        run: npm test
+
       - name: Build
         run: npm run build
