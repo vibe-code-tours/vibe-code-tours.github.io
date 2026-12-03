@@ -6,9 +6,22 @@
 // true, always — ch-5 team vote + ch-6..8 team build make it structurally
 // certain. projects.json / builder frontmatter only enrich, never gate.
 import { createHash } from "node:crypto";
-import { normalizeCerts, certMeta, skilljarUrl } from "./certs.mjs";
+import {
+  normalizeCerts,
+  certMeta,
+  certUrl,
+  SKILLJAR_VERIFY_BASE,
+} from "./certs.mjs";
 
 export const SITE_ORIGIN = "https://vibecode.tours";
+
+// "Anthropic Claude Certifications" must never claim non-Anthropic certs
+// (Microsoft Learn, Credly, Alison… ride along in builder frontmatter).
+// Bare codes are Skilljar (Anthropic Academy) by construction of normalizeCerts.
+const isAnthropicCert = (code) =>
+  !String(code).includes("://") ||
+  String(code).startsWith(SKILLJAR_VERIFY_BASE) ||
+  String(code).startsWith("https://academy.claude.com");
 
 /** True iff the student's highest passed chapter is 8 (case-insensitive). */
 export const eligibleForCert = (levels, github) =>
@@ -29,11 +42,13 @@ export function certMilestones({ levels, projects, builder, github }) {
   const lower = String(github).toLowerCase();
   const eligible = eligibleForCert(levels, lower);
   const normalized = normalizeCerts(builder?.certs);
-  const skilljar = Object.entries(normalized ?? {}).map(([id, code]) => ({
-    id,
-    label: certMeta(id).label,
-    url: skilljarUrl(code),
-  }));
+  const skilljar = Object.entries(normalized ?? {})
+    .filter(([, code]) => isAnthropicCert(code))
+    .map(([id, code]) => ({
+      id,
+      label: certMeta(id).label,
+      url: certUrl(code),
+    }));
   const personalTitle =
     projects?.find((p) => String(p.github).toLowerCase() === lower)?.title ??
     null;

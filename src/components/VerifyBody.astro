@@ -7,6 +7,8 @@ import { certMilestones, verifyPath } from "../lib/certificates.mjs";
 import levelData from "../data/levels.json";
 import projects from "../data/projects.json";
 import { getCollection } from "astro:content";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 
 interface Props {
   github: string;
@@ -29,6 +31,16 @@ const m = certMilestones({
 const CHIP =
   "inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-sm font-semibold text-emerald-400";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+// PDF exists only after `npm run certs` + commit — don't ship a 404 CTA.
+const pdfHref = `${base}/certs/${github.toLowerCase()}.pdf`;
+const pdfExists = existsSync(
+  join(process.cwd(), "public/certs", `${github.toLowerCase()}.pdf`),
+);
+// Anchor must match the card's id exactly (HTML ids are case-sensitive);
+// a passer with no builder profile has no card at all → fall back to projects.
+const profileHref = entry
+  ? `${localizedPath("/cohort/1", locale)}#${entry.data.github}`
+  : localizedPath("/projects", locale);
 ---
 
 <section class="mx-auto max-w-3xl px-5 py-12 sm:px-6">
@@ -80,17 +92,18 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
   }
 
   <div class="mt-8 flex flex-wrap items-center gap-4 text-sm">
-    <a
-      href={`${base}/certs/${github.toLowerCase()}.pdf`}
-      class="rounded-lg bg-accent-500 px-4 py-2 font-semibold text-white transition hover:opacity-90"
-      download
-    >
-      ↓ {s.pdfLink}
-    </a>
-    <a
-      href={`${localizedPath("/cohort/1", locale)}#${github}`}
-      class="font-semibold text-accent-500 hover:underline"
-    >
+    {
+      pdfExists && (
+        <a
+          href={pdfHref}
+          class="rounded-lg bg-accent-500 px-4 py-2 font-semibold text-white transition hover:opacity-90"
+          download
+        >
+          ↓ {s.pdfLink}
+        </a>
+      )
+    }
+    <a href={profileHref} class="font-semibold text-accent-500 hover:underline">
       {s.backToProfile} →
     </a>
   </div>

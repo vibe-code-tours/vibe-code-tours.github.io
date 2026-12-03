@@ -73,3 +73,43 @@ test("certHash: stable, changes when any part changes", () => {
   assert.equal(certHash(base), certHash({ ...base }));
   assert.notEqual(certHash(base), certHash({ ...base, name: "B" }));
 });
+
+test("skilljar urls: full-URL Anthropic certs pass through, never double-prefixed", () => {
+  const m = certMilestones({
+    levels: L8,
+    projects: [],
+    builder: {
+      name: "X",
+      certs: {
+        claude_101: "abc123",
+        claude_platform_101: "https://academy.claude.com/verify/xyz",
+      },
+    },
+    github: "someuser",
+  });
+  const byId = Object.fromEntries(m.skilljar.map((c) => [c.id, c.url]));
+  assert.equal(byId.claude_101, "https://verify.skilljar.com/c/abc123");
+  assert.equal(
+    byId.claude_platform_101,
+    "https://academy.claude.com/verify/xyz",
+  );
+});
+
+test("Anthropic section only lists Anthropic-owned certs", () => {
+  const m = certMilestones({
+    levels: L8,
+    projects: [],
+    builder: {
+      name: "X",
+      certs: {
+        claude_101: "abc123",
+        claude_platform_101: "https://academy.claude.com/verify/xyz",
+        github_copilot: "https://learn.microsoft.com/creds/1",
+        alison: "https://alison.com/certificate/2",
+      },
+    },
+    github: "someuser",
+  });
+  const ids = m.skilljar.map((c) => c.id).sort();
+  assert.deepEqual(ids, ["claude_101", "claude_platform_101"]);
+});
