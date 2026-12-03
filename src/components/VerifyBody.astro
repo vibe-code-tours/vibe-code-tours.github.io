@@ -39,7 +39,7 @@ const pdfExists = existsSync(
 // Anchor must match the card's id exactly (HTML ids are case-sensitive);
 // a passer with no builder profile has no card at all → fall back to projects.
 const profileHref = entry
-  ? `${localizedPath("/cohort/1", locale)}#${entry.data.github}`
+  ? `${localizedPath(`/cohort/${entry.data.cohort}`, locale)}#${entry.data.github}`
   : localizedPath("/projects", locale);
 ---
 
