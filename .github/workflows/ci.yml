@@ -39,5 +39,8 @@ jobs:
       - name: Validate blog posts
         run: npm run validate:blog
 
+      - name: Validate resource files
+        run: npm run validate:resources
+
       - name: Build
         run: npm run build
