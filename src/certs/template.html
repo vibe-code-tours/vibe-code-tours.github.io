@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap"
       rel="stylesheet"
     />
     <style>
@@ -63,8 +63,9 @@
         padding: 0 14mm;
       }
       .brand {
-        width: 52mm;
+        width: 56mm;
         height: auto;
+        margin-bottom: 0;
       }
       .brand svg {
         width: 100%;
@@ -72,7 +73,9 @@
         display: block;
       }
       .partner {
-        margin-top: 2.2mm;
+        margin-top: 4.5mm;
+        padding-top: 2.5mm;
+        border-top: 0.2mm solid #e7e5e0;
         font-size: 7.6pt;
         font-style: italic;
         letter-spacing: 0.06em;
@@ -94,9 +97,9 @@
         text-indent: 0.5em;
       }
       h1 {
-        font-family: "Playfair Display", Georgia, serif;
-        font-weight: 700;
-        font-size: 37pt;
+        font-family: "Pinyon Script", cursive;
+        font-weight: 400;
+        font-size: 54pt;
         line-height: 1.08;
         color: #1c1917;
         margin-top: 3.5mm;
@@ -169,6 +172,25 @@
         color: #78716c; /* bright? no — soft stone */
         font-size: 8.2pt;
       }
+      .sign {
+        text-align: center;
+        margin-bottom: 1.6mm;
+      }
+      .sign .name {
+        font-family: "Pinyon Script", cursive;
+        font-size: 17pt;
+        line-height: 1;
+        color: #292524;
+      }
+      .sign .role {
+        display: block;
+        margin-top: 0.8mm;
+        font-size: 6.2pt;
+        letter-spacing: 0.24em;
+        text-transform: uppercase;
+        color: #a8a29e;
+        text-indent: 0.24em;
+      }
       .verify {
         font-size: 7.2pt;
         line-height: 1.55;
@@ -209,7 +231,7 @@
         <h1>{{name}}</h1>
         <div class="sub">
           has successfully completed the Vibe Code Tours<br />
-          <b>Cohort 1 · 2026 · 8 weeks · 32 live hours</b>
+          <b>Cohort 1 · 2026</b>
         </div>
 
         <div class="milestones">
@@ -224,9 +246,15 @@
           <b>github.com/{{github}}</b>
           verified against cohort records
         </div>
-        <div class="verify">
-          These milestones can be independently verified at<br />
-          <code>{{verifyUrl}}</code>
+        <div>
+          <div class="sign">
+            <span class="name">Charlie</span>
+            <span class="role">Authorised Signatory</span>
+          </div>
+          <div class="verify">
+            These milestones can be independently verified at<br />
+            <code>{{verifyUrl}}</code>
+          </div>
         </div>
         <div class="qr">{{qrSvg}}</div>
       </div>
