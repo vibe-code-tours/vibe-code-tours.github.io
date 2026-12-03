@@ -22,7 +22,8 @@
     "cohort1": "Cohort 1",
     "gallery": "Gallery",
     "projects": "Projects",
-    "blog": "Blog"
+    "blog": "Blog",
+    "resources": "Resources"
   },
   "footer": {
     "rights": "© 2026 Vibe Code Tours",
@@ -604,5 +605,18 @@
     "by": "By",
     "guideLink": "How to write a post",
     "backToBlog": "← Back to blog"
+  },
+  "resources": {
+    "heading": "Resources & Downloads",
+    "intro": "Chapter slides, ops decks, and guide PDFs — view in the browser or download.",
+    "catChapters": "Chapters",
+    "catOps": "Ops Decks",
+    "catGuides": "Guides",
+    "view": "View",
+    "download": "Download",
+    "en": "EN",
+    "my": "MY",
+    "html": "HTML",
+    "pdf": "PDF"
   }
 }
