@@ -80,18 +80,12 @@ async function renderPdf({ github, forceEligible = false }) {
           .map((c) => esc(c.label))
           .join(" · ")}</div>`
       : "";
-  const logoSvg = fs
-    .readFileSync(path.join(root, "public/logo.svg"), "utf8")
-    .replace(/^<\?xml[^>]*\?>/, "")
-    .trim();
-
   let html = template
     .replaceAll("{{name}}", esc(name))
     .replaceAll("{{github}}", esc(lower))
     .replaceAll("{{verifyUrl}}", esc(url))
     .replaceAll("{{qrSvg}}", qrSvg)
-    .replaceAll("{{anthropicBlock}}", anthropicBlock)
-    .replaceAll("{{logoSvg}}", logoSvg);
+    .replaceAll("{{anthropicBlock}}", anthropicBlock);
 
   const hash = certHash({
     template: createHash("sha256").update(template).digest("hex"),
