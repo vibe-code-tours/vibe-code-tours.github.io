@@ -619,5 +619,19 @@
     "html": "HTML",
     "pdf": "PDF",
     "slidesHeading": "Slides"
+  },
+  "certificates": {
+    "verifyHeading": "Certificate Verification",
+    "milestonesHeading": "Milestones",
+    "mChapters": "Chapters 0–8",
+    "mPersonal": "Personal Project",
+    "mTeam": "Team Project",
+    "mDemo": "Demo Day",
+    "anthropicCerts": "Anthropic Claude Certifications",
+    "issued": "Cohort 1 · 2026",
+    "download": "Certificate",
+    "backToProfile": "View profile",
+    "notEligible": "No certificate here.",
+    "pdfLink": "Download PDF"
   }
 }
