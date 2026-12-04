@@ -6,7 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 /** @typedef {{ lang: "en"|"my", format: "html"|"pdf", href: string }} ResourceFile */
-/** @typedef {{ id: string, title: {en:string,my:string}, category: "chapters"|"ops"|"guides", desc: {en:string,my:string}, files: ResourceFile[] }} ResourceEntry */
+/** @typedef {{ id: string, title: {en:string,my:string}, category: "chapters"|"ops"|"topics"|"guides", desc: {en:string,my:string}, files: ResourceFile[] }} ResourceEntry */
 
 const langFiles = (base, langs, formats) =>
   langs.flatMap((lang) =>
@@ -124,6 +124,30 @@ const OPS = [
   id,
   title: { en, my },
   category: "ops",
+  desc: { en: descEn, my: descMy },
+  files: langFiles(id, ["en", "my"], ["html", "pdf"]),
+}));
+
+// Topic decks (category from slides/decks.tsv: topics).
+const TOPICS = [
+  [
+    "9router",
+    "9Router",
+    "9Router",
+    "Free AI router: one endpoint, 40+ providers, auto-fallback, token savings.",
+    "အခမဲ့ AI router — endpoint တစ်ခုတည်း၊ provider 40+၊ auto-fallback၊ token သက်သာမှု။",
+  ],
+  [
+    "routers",
+    "AI Routers — Comparison",
+    "AI Router များ — နှိုင်းယှဉ်ခြင်း",
+    "9Router, OmniRoute, Magpie, VansRouter — which one to run, and key safety notes.",
+    "9Router, OmniRoute, Magpie, VansRouter — ဘယ်ဟာသုံးမလဲနှင့် key လုံခြုံရေး။",
+  ],
+].map(([id, en, my, descEn, descMy]) => ({
+  id,
+  title: { en, my },
+  category: "topics",
   desc: { en: descEn, my: descMy },
   files: langFiles(id, ["en", "my"], ["html", "pdf"]),
 }));
@@ -307,11 +331,12 @@ const GUIDES = [
   })),
 }));
 
-export const resourceManifest = [...CHAPTERS, ...OPS, ...GUIDES];
+export const resourceManifest = [...CHAPTERS, ...OPS, ...TOPICS, ...GUIDES];
 
 export const resourceCategories = [
   { key: "chapters", labelKey: "catChapters" },
   { key: "ops", labelKey: "catOps" },
+  { key: "topics", labelKey: "catTopics" },
   { key: "guides", labelKey: "catGuides" },
 ];
 

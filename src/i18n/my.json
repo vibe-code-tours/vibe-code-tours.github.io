@@ -608,9 +608,10 @@
   },
   "resources": {
     "heading": "အရင်းအမြစ်နှင့် ဒေါင်းလုဒ်များ",
-    "intro": "Chapter Slides များ၊ ops deck များနှင့် guide PDF များ — ဘရောက်ဇာတွင်ကြည့်ရှုနိုင်သလို ဒေါင်းလုဒ်ဆွဲနိုင်ပါသည်။",
+    "intro": "Chapter Slides များ၊ ops deck များ၊ topic deck များနှင့် guide PDF များ — ဘရောက်ဇာတွင်ကြည့်ရှုနိုင်သလို ဒေါင်းလုဒ်ဆွဲနိုင်ပါသည်။",
     "catChapters": "သင်ခန်းစာများ",
     "catOps": "Ops Deck များ",
+    "catTopics": "အကြောင်းအရာ Deck များ",
     "catGuides": "လမ်းညွှန်များ",
     "view": "ကြည့်ရန်",
     "download": "ဒေါင်းလုဒ်ရန်",

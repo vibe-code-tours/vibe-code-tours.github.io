@@ -1,4 +1,4 @@
-// Sync chapter/ops/guide decks from the curriculum repo into public/decks/.
+// Sync chapter/ops/topic/guide decks from the curriculum repo into public/decks/.
 // Local-only (sources unavailable in CI): run after re-rendering decks, then commit.
 // Source map mirrors docs/superpowers/specs/2026-12-03-resources-downloads-design.md.
 import fs from "node:fs";
@@ -14,6 +14,16 @@ for (let n = 0; n <= 8; n++) {
   for (const suffix of ["", "-my"]) {
     for (const ext of ["html", "pdf"]) {
       const name = `chapter-${n}${suffix}.${ext}`;
+      SOURCES[name] = `slides/dist/${name}`;
+    }
+  }
+}
+
+// Topic decks (category from slides/decks.tsv).
+for (const id of ["9router", "routers"]) {
+  for (const suffix of ["", "-my"]) {
+    for (const ext of ["html", "pdf"]) {
+      const name = `${id}${suffix}.${ext}`;
       SOURCES[name] = `slides/dist/${name}`;
     }
   }
@@ -69,6 +79,28 @@ GUIDE_SOURCES.push(
 );
 
 for (const [dest, src] of GUIDE_SOURCES) SOURCES[dest] = src;
+
+// Deck-local images: some decks reference src="assets/..." relatively
+// (e.g. 9router provider logos). Copy the whole dist assets tree so those
+// resolve under /decks/assets/.
+const assetsRoot = path.join(root, "slides/dist/assets");
+const walkAssets = (dir, rel = "") => {
+  const out = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const childRel = rel ? `${rel}/${entry.name}` : entry.name;
+    const childAbs = path.join(dir, entry.name);
+    if (entry.isDirectory()) out.push(...walkAssets(childAbs, childRel));
+    else
+      out.push([
+        `assets/${childRel}`,
+        path.join("slides/dist/assets", childRel),
+      ]);
+  }
+  return out;
+};
+if (fs.existsSync(assetsRoot)) {
+  for (const [dest, src] of walkAssets(assetsRoot)) SOURCES[dest] = src;
+}
 
 const missing = [];
 let copied = 0;

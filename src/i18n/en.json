@@ -608,9 +608,10 @@
   },
   "resources": {
     "heading": "Resources & Downloads",
-    "intro": "Chapter slides, ops decks, and guide PDFs — view in the browser or download.",
+    "intro": "Chapter slides, ops decks, topic decks, and guide PDFs — view in the browser or download.",
     "catChapters": "Chapters",
     "catOps": "Ops Decks",
+    "catTopics": "Topic Decks",
     "catGuides": "Guides",
     "view": "View",
     "download": "Download",

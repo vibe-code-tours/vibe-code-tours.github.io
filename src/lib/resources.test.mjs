@@ -5,11 +5,17 @@ import { resourceManifest, checkResourceFiles } from "./resources.mjs";
 
 const publicDir = path.resolve(import.meta.dirname, "../../public");
 
-test("manifest has chapter-0 … chapter-8, 4 ops, and ≥23 guides", () => {
+test("manifest has chapter-0 … chapter-8, 4 ops, topics, and ≥23 guides", () => {
   const ids = resourceManifest.map((e) => e.id);
   for (let n = 0; n <= 8; n++) assert.ok(ids.includes(`chapter-${n}`));
   for (const id of ["git-flow", "cicd", "github-project", "team-ops"])
     assert.ok(ids.includes(id));
+  for (const id of ["9router", "routers"]) {
+    const e = resourceManifest.find((x) => x.id === id);
+    assert.ok(e, `missing topic ${id}`);
+    assert.equal(e.category, "topics");
+    assert.equal(e.files.length, 4, `${id} files`);
+  }
   const guideFiles = resourceManifest
     .filter((e) => e.category === "guides")
     .flatMap((e) => e.files);
