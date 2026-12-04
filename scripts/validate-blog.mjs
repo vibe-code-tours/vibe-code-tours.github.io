@@ -3,7 +3,11 @@
 // Walks recursively — the content loader globs **/, so nested files publish too.
 import fs from "node:fs";
 import path from "node:path";
-import { checkPost, splitFrontmatter } from "../src/lib/blog.mjs";
+import {
+  checkPost,
+  splitFrontmatter,
+  localMediaRefs,
+} from "../src/lib/blog.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const dir = path.join(root, "src/content/blog");
@@ -38,6 +42,14 @@ const files = walk(dir);
 for (const file of files) {
   const text = fs.readFileSync(path.join(dir, file), "utf8");
   const { problems, warnings } = checkPost(text, { filename: file, builders });
+
+  // Local media: every ](/blog/…) target must exist under public/.
+  const { body } = splitFrontmatter(text);
+  for (const ref of localMediaRefs(body ?? "")) {
+    if (!fs.existsSync(path.join(root, "public", ref)))
+      problems.push(`missing media file: ${ref}`);
+  }
+
   for (const w of warnings) console.warn(`  warn  ${file}: ${w}`);
   if (problems.length) {
     failed++;

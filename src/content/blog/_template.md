@@ -42,7 +42,7 @@ Key / token / password / ကိုယ်ရေးအချက်အလက် ပ
 
 - **Demo:** <link>
 - **Repo:** <link>
-- **Screenshot:**
+- **Screenshot:** <!-- ပုံကို public/blog/<github>/ ထဲထည့်ပြီး ![alt text](/blog/<github>/file.png) လို့ Markdown နဲ့ရေးပါ -->
 
 <!-- ဘာကို ဘာကြောင့် ဖန်တီးခဲ့လဲ၊ ဘယ်လို အလုပ်လုပ်လဲ -->
 

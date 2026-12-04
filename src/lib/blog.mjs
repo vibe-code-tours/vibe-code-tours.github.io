@@ -141,6 +141,14 @@ export const checkPost = (text, ctx) => {
   return { problems, warnings };
 };
 
+// Local media refs in the body: Markdown targets that start with /blog/
+// (images, clips). External https:// media is not checked.
+export const localMediaRefs = (body) => [
+  ...new Set(
+    [...String(body).matchAll(/\]\((\/blog\/[^)\s]+)\)/g)].map((m) => m[1]),
+  ),
+];
+
 // Newest post by one author (date desc). undefined when none.
 export const latestPostBy = (posts, github) =>
   posts

@@ -1,6 +1,12 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { normalizeTag, tagCounts, checkPost, latestPostBy } from "./blog.mjs";
+import {
+  normalizeTag,
+  tagCounts,
+  checkPost,
+  latestPostBy,
+  localMediaRefs,
+} from "./blog.mjs";
 
 const good = (gh = "alice") => `---
 title: "My journey"
@@ -162,4 +168,22 @@ test("markdown autolink is not raw HTML", () => {
     ctx,
   );
   assert.deepEqual(r.problems, []);
+});
+
+test("image markdown is allowed", () => {
+  const r = checkPost(
+    good().replace("Fixed it.", "![debugging screen](/blog/alice/x.png)"),
+    ctx,
+  );
+  assert.deepEqual(r.problems, []);
+});
+
+test("localMediaRefs extracts /blog/ targets only", () => {
+  const body =
+    "![a](/blog/alice/x.png) [v](/blog/alice/clip.mp4) ![ext](https://i.example/p.png) [p](/blog/alice/x.png)";
+  assert.deepEqual(localMediaRefs(body), [
+    "/blog/alice/x.png",
+    "/blog/alice/clip.mp4",
+  ]);
+  assert.deepEqual(localMediaRefs("no media here"), []);
 });
