@@ -2464,8 +2464,8 @@
     ],
     "type": "web-app",
     "stack": [
-      "HTML",
       "TypeScript",
+      "HTML",
       "Python"
     ],
     "chapter": 6,
