@@ -12,10 +12,42 @@ import sitemap from "@astrojs/sitemap";
 const [ghOwner, ghRepo] = (process.env.GITHUB_REPOSITORY ?? "/").split("/");
 const forkBase = ghOwner && ghOwner !== "vibe-code-tours" ? `/${ghRepo}` : "/";
 
+// Blog images are authored as `/blog/<github>/<file>` (see the blog guide).
+// Markdown leaves root-absolute URLs untouched, so fork previews served under
+// a subpath would request the images from the domain root instead of the repo.
+// Prefix the configured base at render time so the same Markdown works at both
+// `/` and `/<repo>/`.
+/**
+ * @returns {(tree: any) => void}
+ */
+const rehypeBaseBlogImages = () => {
+  const base = forkBase.replace(/\/$/, "");
+  return (tree) => {
+    /**
+     * @param {any} node
+     */
+    const walk = (node) => {
+      if (
+        node?.type === "element" &&
+        node.tagName === "img" &&
+        typeof node.properties?.src === "string" &&
+        node.properties.src.startsWith("/blog/")
+      ) {
+        node.properties.src = `${base}${node.properties.src}`;
+      }
+      if (Array.isArray(node?.children)) node.children.forEach(walk);
+    };
+    walk(tree);
+  };
+};
+
 export default defineConfig({
   site: "https://vibecode.tours",
   base: forkBase,
   trailingSlash: "ignore",
+  markdown: {
+    rehypePlugins: [rehypeBaseBlogImages],
+  },
   redirects: {
     // Redirect destinations are not base-aware, so prefix them manually.
     "/gallery": `${forkBase.replace(/\/$/, "")}/projects/personal`,
