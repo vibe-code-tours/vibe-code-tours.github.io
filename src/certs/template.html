@@ -1,0 +1,266 @@
+<!doctype html>
+<!-- Certificate print template (university style). Tokens replaced by
+     scripts/generate-certs.mjs:
+     {{name}} {{github}} {{verifyUrl}} {{qrSvg}} {{anthropicBlock}} {{personalLine}} -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Certificate — {{name}}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@600;700;900&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      @page {
+        size: A4 landscape;
+        margin: 0;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Source Serif 4", Georgia, serif;
+        color: #1c1917;
+        background: #fbf9f4;
+        width: 297mm;
+        height: 210mm;
+        overflow: hidden;
+      }
+      .frame {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        padding: 9mm;
+        background: #fbf9f4;
+        border: 1.1mm solid #8a6d2f;
+        display: flex;
+        flex-direction: column;
+      }
+      .frame::after {
+        content: "";
+        position: absolute;
+        inset: 2.4mm;
+        border: 0.25mm solid #8a6d2f;
+        pointer-events: none;
+      }
+      .head {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .main {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 0 14mm;
+      }
+      .brand {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-weight: 700;
+        font-size: 24pt;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: #1c1917;
+        text-indent: 0.2em;
+      }
+      .partner {
+        margin-top: 4.5mm;
+        padding-top: 2.5mm;
+        border-top: 0.2mm solid #e7e5e0;
+        font-size: 12.5pt;
+        font-style: italic;
+        font-weight: 600;
+        letter-spacing: 0.05em;
+        color: #44403c;
+      }
+      .rule {
+        width: 62mm;
+        height: 0.3mm;
+        background: #8a6d2f;
+        margin: 4.5mm 0 0;
+        opacity: 0.75;
+      }
+      .kicker {
+        margin-top: 0;
+        font-size: 8.6pt;
+        letter-spacing: 0.5em;
+        text-transform: uppercase;
+        color: #8a6d2f;
+        text-indent: 0.5em;
+      }
+      h1 {
+        font-family: "Pinyon Script", cursive;
+        font-weight: 400;
+        font-size: 44pt;
+        line-height: 1.3;
+        color: #1c1917;
+        margin-top: 5mm;
+      }
+      .sub {
+        margin-top: 3mm;
+        font-size: 11.5pt;
+        font-style: italic;
+        color: #44403c;
+        max-width: 195mm;
+      }
+      .sub b {
+        font-style: normal;
+        font-weight: 600;
+        color: #1c1917;
+      }
+      .milestones {
+        margin-top: 6mm;
+        font-size: 10pt;
+        letter-spacing: 0.04em;
+        color: #292524;
+      }
+      .milestones span {
+        color: #8a6d2f;
+        margin: 0 1.6mm;
+      }
+      .personal {
+        margin-top: 2.5mm;
+        font-size: 9.5pt;
+        font-style: italic;
+        color: #57534e;
+      }
+      .anthropic {
+        margin-top: 6mm;
+        max-width: 210mm;
+      }
+      .anthropic strong {
+        display: block;
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 10pt;
+        font-weight: 700;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: #292524;
+        margin-bottom: 2.8mm;
+        text-indent: 0.3em;
+        line-height: 1.6;
+      }
+      .anthropic p {
+        font-size: 8.8pt;
+        line-height: 1.55;
+        color: #57534e;
+      }
+      .footer {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 8mm;
+        border-top: 0.25mm solid #d6d3cd;
+        padding-top: 5mm;
+        text-align: left;
+      }
+      .who {
+        font-size: 7.8pt;
+        line-height: 1.5;
+        color: #a8a29e; /* github line: small + muted */
+      }
+      .who b {
+        display: block;
+        font-weight: 600;
+        color: #78716c; /* bright? no — soft stone */
+        font-size: 8.2pt;
+      }
+      .sign {
+        text-align: center;
+        margin-bottom: 1.6mm;
+      }
+      .sign .name {
+        font-family: "Pinyon Script", cursive;
+        font-size: 17pt;
+        line-height: 1;
+        color: #292524;
+      }
+      .sign .role {
+        display: block;
+        margin-top: 0.8mm;
+        font-size: 6.2pt;
+        letter-spacing: 0.24em;
+        text-transform: uppercase;
+        color: #a8a29e;
+        text-indent: 0.24em;
+      }
+      .verify {
+        font-size: 7.2pt;
+        line-height: 1.55;
+        color: #a8a29e;
+        text-align: center;
+        max-width: 95mm;
+      }
+      .verify code {
+        font-family: "Source Serif 4", Georgia, serif;
+        font-style: italic;
+        color: #8a6d2f;
+        font-size: 7.4pt;
+      }
+      .qr {
+        width: 21mm;
+        height: 21mm;
+        background: #fff;
+        padding: 1.2mm;
+        border: 0.25mm solid #d6d3cd;
+      }
+      .qr svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="frame">
+      <div class="head">
+        <div class="brand">Vibe Code Tours</div>
+        <div class="partner">An Anthropic Claude Partner</div>
+        <div class="rule"></div>
+      </div>
+
+      <div class="main">
+        <div class="kicker">Certificate of Completion</div>
+        <h1>{{name}}</h1>
+        <div class="sub">
+          has successfully completed the Vibe Code Tours<br />
+          <b>Cohort 1 · 2026</b>
+        </div>
+
+        <div class="milestones">
+          Personal Project <span>·</span> Team Project <span>·</span> Demo Day
+          <span>·</span> Chapters 0–8
+        </div>
+        {{anthropicBlock}}
+      </div>
+
+      <div class="footer">
+        <div class="who">
+          <b>vibecode.tours</b>
+          github.com/{{github}}<br />
+          verified against cohort records
+        </div>
+        <div>
+          <div class="sign">
+            <span class="name">Charlie</span>
+            <span class="role">Authorised Signatory</span>
+          </div>
+          <div class="verify">
+            These milestones can be independently verified at<br />
+            <code>{{verifyUrl}}</code>
+          </div>
+        </div>
+        <div class="qr">{{qrSvg}}</div>
+      </div>
+    </div>
+  </body>
+</html>

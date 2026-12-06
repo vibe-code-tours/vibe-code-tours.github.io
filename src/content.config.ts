@@ -6,6 +6,7 @@ import {
   normalizeRole,
 } from "./lib/builder-identity.mjs";
 import { normalizeCerts } from "./lib/certs.mjs";
+import { normalizeTag } from "./lib/blog.mjs";
 
 // Builders = students. One Markdown file per builder in src/content/builders/.
 // Files starting with `_` (e.g. _example.md) are ignored by the [^_] pattern.
@@ -78,4 +79,24 @@ const builders = defineCollection({
   }),
 });
 
-export const collections = { builders };
+// Blog posts = student write-ups. One Markdown file per post in src/content/blog/,
+// named <github>-<slug>.md. Files starting with `_` (e.g. _template.md) are ignored.
+// Rules + CI gate: src/lib/blog.mjs (checkPost), scripts/validate-blog.mjs.
+const blog = defineCollection({
+  loader: glob({ pattern: "**/[^_]*.md", base: "./src/content/blog" }),
+  schema: z.object({
+    title: z.string().min(1),
+    github: githubHandle,
+    cohort: z.coerce.number(),
+    language: z.enum(["my", "en"]),
+    date: z.coerce.date(),
+    tags: z.preprocess(
+      (v) => (Array.isArray(v) ? v.map(normalizeTag).filter(Boolean) : []),
+      z.array(z.string()),
+    ),
+    demo: optUrl,
+    repo: optUrl,
+  }),
+});
+
+export const collections = { builders, blog };
