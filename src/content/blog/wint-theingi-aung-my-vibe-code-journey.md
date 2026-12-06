@@ -1,5 +1,5 @@
 ---
-title: "My Vibe Code Journey"
+title: "Wint's Vibe Code Journey"
 github: "Wint-Theingi-Aung"
 cohort: 1
 date: "2026-12-06"
