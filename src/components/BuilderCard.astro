@@ -16,8 +16,6 @@ const { name, github, role, skills, repo, x, linkedin, website, certs } =
 
 import { certProgressList } from "../lib/certs.mjs";
 import { verifyPath } from "../lib/certificates.mjs";
-import { existsSync } from "node:fs";
-import { join } from "node:path";
 import { t, getLocale } from "../i18n/utils";
 const certList = certProgressList(certs); // earned (amber) + next 2 unearned (grey)
 import { levelOf, levelMeta } from "../lib/levels.mjs";
@@ -31,17 +29,9 @@ import RankBadge from "./RankBadge.astro";
 const level = levelOf(github); // highest passed chapter (0..8) or null — from progression DB
 const lvl = levelMeta(level);
 const certBase = import.meta.env.BASE_URL.replace(/\/$/, "");
-const certPdfHref = `${certBase}/certs/${github.toLowerCase()}.pdf`;
-const certPdfExists = existsSync(
-  join(process.cwd(), "public/certs", `${github.toLowerCase()}.pdf`),
-);
-const certPngHref = `${certBase}/certs/${github.toLowerCase()}.png`;
-const certPngExists = existsSync(
-  join(process.cwd(), "public/certs", `${github.toLowerCase()}.png`),
-);
 // Level border + glow, derived purely from Discord-verified progress (not self-declared).
 const lvlStyle = lvl
-  ? `border-color:${lvl.color};box-shadow:0 0 0 1px ${lvl.color}33,0 0 14px ${lvl.color}40`
+  ? `border-color:${lvl.color};box-shadow:0 0 0 1px ${lvl.color}33,0 0 14px ${lvl.color}${level === 8 ? "66" : "40"}`
   : undefined;
 
 const avatar = `https://github.com/${github}.png?size=160`;
@@ -205,22 +195,6 @@ const links = [
         >
           🎓 {t(getLocale(Astro.url.pathname)).certificates.download} ↓
         </a>
-      )
-    }
-    {
-      level === 8 && (certPdfExists || certPngExists) && (
-        <div class="mt-2 flex flex-wrap gap-3 text-xs font-semibold text-accent-500">
-          {certPdfExists && (
-            <a href={certPdfHref} class="hover:underline" download>
-              download pdf ↓
-            </a>
-          )}
-          {certPngExists && (
-            <a href={certPngHref} class="hover:underline" download>
-              download png ↓
-            </a>
-          )}
-        </div>
       )
     }
 
