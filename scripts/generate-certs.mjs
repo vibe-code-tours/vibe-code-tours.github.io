@@ -112,7 +112,10 @@ async function renderPdf({ github, forceEligible = false }) {
     ? path.join("/tmp", `cert-${lower}.pdf`)
     : path.join(outDir, `${lower}.pdf`);
   const skip =
-    !force && !renderAny && hashes[lower] === hash && fs.existsSync(outPdf) &&
+    !force &&
+    !renderAny &&
+    hashes[lower] === hash &&
+    fs.existsSync(outPdf) &&
     fs.existsSync(outPdf.replace(/\.pdf$/, ".png"));
   if (skip) return { github: lower, skipped: "unchanged" };
 
