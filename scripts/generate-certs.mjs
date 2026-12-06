@@ -99,7 +99,8 @@ async function renderPdf({ github, forceEligible = false }) {
     ? path.join("/tmp", `cert-${lower}.pdf`)
     : path.join(outDir, `${lower}.pdf`);
   const skip =
-    !force && !renderAny && hashes[lower] === hash && fs.existsSync(outPdf);
+    !force && !renderAny && hashes[lower] === hash && fs.existsSync(outPdf) &&
+    fs.existsSync(outPdf.replace(/\.pdf$/, ".png"));
   if (skip) return { github: lower, skipped: "unchanged" };
 
   const tmpHtml = path.join("/tmp", `cert-${lower}.html`);
@@ -116,6 +117,14 @@ async function renderPdf({ github, forceEligible = false }) {
       `--print-to-pdf=${outPdf}`,
       `file://${tmpHtml}`,
     ],
+    { stdio: "pipe", timeout: 60000 },
+  );
+  // PNG rasterized from the finished PDF (same hash gate as the PDF).
+  // A chromium screenshot viewport clipped the footer; pdftoppm does not.
+  const outPng = outPdf.replace(/\.pdf$/, ".png");
+  execFileSync(
+    "pdftoppm",
+    ["-png", "-r", "96", "-singlefile", outPdf, outPng.replace(/\.png$/, "")],
     { stdio: "pipe", timeout: 60000 },
   );
   fs.rmSync(tmpHtml, { force: true });
