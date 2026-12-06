@@ -44,5 +44,13 @@ export function altLocaleHref(pathname: string): string {
     path = path.replace(/^\/my/, "") || "/";
     return localizedPath(path, "en");
   }
+  // Blog + guide are EN-only (single shell): no /my/ twin exists, so the
+  // toggle goes to the MY home instead of a 404.
+  if (
+    path === "/blog" ||
+    path.startsWith("/blog/") ||
+    path.startsWith("/guide/")
+  )
+    return localizedPath("/", "my");
   return localizedPath(path || "/", "my");
 }

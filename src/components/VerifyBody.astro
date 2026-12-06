@@ -1,0 +1,114 @@
+---
+// /verify/<github>/ — canonical certificate check. Static: only eligible
+// (level-8) logins get a page; everyone else 404s. Milestones come from the
+// same certMilestones() the PDF generator uses — one source of truth.
+import { t, getLocale, localizedPath, type Locale } from "../i18n/utils";
+import { certMilestones, verifyPath } from "../lib/certificates.mjs";
+import levelData from "../data/levels.json";
+import projects from "../data/projects.json";
+import { getCollection } from "astro:content";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+
+interface Props {
+  github: string;
+}
+const { github } = Astro.props;
+const locale: Locale = getLocale(Astro.url.pathname);
+const s = t(locale).certificates;
+
+const builders = await getCollection("builders");
+const entry = builders.find(
+  (b) => b.data.github.toLowerCase() === github.toLowerCase(),
+);
+const m = certMilestones({
+  levels: levelData as Record<string, number>,
+  projects: projects as { github: string; title: string }[],
+  builder: entry ? { name: entry.data.name, certs: entry.data.certs } : null,
+  github,
+});
+
+const CHIP =
+  "inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-sm font-semibold text-emerald-400";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+// PDF exists only after `npm run certs` + commit — don't ship a 404 CTA.
+const pdfHref = `${base}/certs/${github.toLowerCase()}.pdf`;
+const pdfExists = existsSync(
+  join(process.cwd(), "public/certs", `${github.toLowerCase()}.pdf`),
+);
+// Anchor must match the card's id exactly (HTML ids are case-sensitive);
+// a passer with no builder profile has no card at all → fall back to projects.
+const profileHref = entry
+  ? `${localizedPath(`/cohort/${entry.data.cohort}`, locale)}#${entry.data.github}`
+  : localizedPath("/projects", locale);
+---
+
+<section class="mx-auto max-w-3xl px-5 py-12 sm:px-6">
+  <p class="section-label">{s.verifyHeading}</p>
+  <h1 class="mt-2 text-3xl font-extrabold sm:text-4xl">
+    {entry?.data.name ?? github}
+  </h1>
+  <p class="mt-2 font-mono text-sm text-gray-400">
+    github.com/{github} · {s.issued}
+  </p>
+
+  <div class="mt-6 rounded-xl border border-white/10 bg-white/5 p-6">
+    <h2 class="text-lg font-bold text-white">{s.milestonesHeading}</h2>
+    <div class="mt-4 flex flex-wrap gap-2">
+      {m.chapters && <span class={CHIP}>✓ {s.mChapters}</span>}
+      {m.personalProject && <span class={CHIP}>✓ {s.mPersonal}</span>}
+      {m.teamProject && <span class={CHIP}>✓ {s.mTeam}</span>}
+      {m.demoDay && <span class={CHIP}>✓ {s.mDemo}</span>}
+    </div>
+    {
+      m.personalTitle && (
+        <p class="mt-4 text-sm text-gray-400">
+          {s.mPersonal}: <span class="text-gray-200">{m.personalTitle}</span>
+        </p>
+      )
+    }
+  </div>
+
+  {
+    m.skilljar.length > 0 && (
+      <div class="mt-6 rounded-xl border border-white/10 bg-white/5 p-6">
+        <h2 class="text-lg font-bold text-white">{s.anthropicCerts}</h2>
+        <ul class="mt-3 space-y-2">
+          {m.skilljar.map((c) => (
+            <li>
+              <a
+                href={c.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-sm font-semibold text-accent-500 hover:underline"
+              >
+                {c.label} ↗
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )
+  }
+
+  <div class="mt-8 flex flex-wrap items-center gap-4 text-sm">
+    {
+      pdfExists && (
+        <a
+          href={pdfHref}
+          class="rounded-lg bg-accent-500 px-4 py-2 font-semibold text-white transition hover:opacity-90"
+          download
+        >
+          ↓ {s.pdfLink}
+        </a>
+      )
+    }
+    <a href={profileHref} class="font-semibold text-accent-500 hover:underline">
+      {s.backToProfile} →
+    </a>
+  </div>
+
+  <p class="mt-6 font-mono text-xs text-gray-600">
+    vibecode.tours{verifyPath(github)}
+  </p>
+</section>

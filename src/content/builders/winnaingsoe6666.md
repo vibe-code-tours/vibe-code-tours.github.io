@@ -6,14 +6,20 @@ role: builder
 skills: [ "Java", "Python", "Automation", "Microservices", "Cloud"]
 x: winnaingso91457
 linkedin: win-naing-soe
-website: https://winnaingsoe.vercel.app
+website: https://win-backend-developer.vercel.app
+certs:
+  claude_101: https://verify.skilljar.com/c/5wysaarxqp7s
+  claude_code_101: https://verify.skilljar.com/c/xgfkiaqpzzer
+  agent_skills_intro: https://verify.skilljar.com/c/uduetgesyxw6
+  subagents_intro: https://verify.skilljar.com/c/m2iwesgjvaxa
+  mcp_intro: https://verify.skilljar.com/c/hfmda9sih4oc
+  claude_code_in_action: https://verify.skilljar.com/c/oxnt5x2sdifo
+  claude_platform_101: https://verify.skilljar.com/c/fszbgt7pa8ji
+  building_claude_api: https://verify.skilljar.com/c/74m8xcsm7w3m
+  mcp_advanced: https://verify.skilljar.com/c/qeernwoq5k5y
 ---
 
-Currently actively participating in **Vibecode Tours Cohort 1** to master vibe-coding with AI, accelerate my development speed, and build modern full-stack applications faster.
-
-Excited to combine my experience in microservices and cloud architecture with AI-powered workflows. I want to learn how to ship features much quicker using AI tools while improving my frontend skills with modern frameworks.
-
-Looking forward to collaborating with other builders, contributing to team projects, and growing together until Demo Day. Open to connecting and building something meaningful in public!
+Mastering AI workflows. I leverage my cloud and backend experience to ship fast and build in public!
 
 <!--
 HOW TO ADD YOURSELF:

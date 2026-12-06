@@ -1,0 +1,54 @@
+---
+// /resources hub: chapters, ops decks, topic decks, guides — from src/lib/resources.mjs.
+import { t, getLocale, type Locale } from "../i18n/utils";
+import { resourceManifest, resourceCategories } from "../lib/resources.mjs";
+import FileLinks from "./FileLinks.astro";
+
+const locale: Locale = getLocale(Astro.url.pathname);
+const s = t(locale).resources;
+---
+
+<section class="mx-auto max-w-5xl px-5 py-12 sm:px-6">
+  <h1 class="mt-2 text-center text-3xl font-extrabold sm:text-4xl">
+    {s.heading}
+  </h1>
+  <p class="mx-auto mt-3 max-w-xl text-center text-gray-400">{s.intro}</p>
+
+  {
+    resourceCategories.map((cat) => {
+      const entries = resourceManifest.filter((e) => e.category === cat.key);
+      if (entries.length === 0) return null;
+      return (
+        <div class="mt-12">
+          <h2 class="text-xl font-bold text-white">
+            {
+              s[
+                cat.labelKey as
+                  | "catChapters"
+                  | "catOps"
+                  | "catTopics"
+                  | "catGuides"
+              ]
+            }
+            <span class="ml-2 font-mono text-sm font-normal text-gray-500">
+              {entries.length}
+            </span>
+          </h2>
+          <div class="mt-4 grid gap-4 sm:grid-cols-2">
+            {entries.map((e) => (
+              <article class="flex flex-col gap-3 rounded-xl border border-white/10 bg-white/5 p-5">
+                <div>
+                  <h3 class="font-semibold text-white">{e.title[locale]}</h3>
+                  <p class="mt-1 text-sm text-gray-400">{e.desc[locale]}</p>
+                </div>
+                <div class="mt-auto">
+                  <FileLinks files={e.files} locale={locale} />
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      );
+    })
+  }
+</section>

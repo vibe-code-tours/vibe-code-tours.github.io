@@ -1,0 +1,19 @@
+---
+import Base from "../../../layouts/Base.astro";
+import VerifyBody from "../../../components/VerifyBody.astro";
+import { t } from "../../../i18n/utils";
+import levelData from "../../../data/levels.json";
+
+export function getStaticPaths() {
+  return Object.entries(levelData as Record<string, number>)
+    .filter(([, v]) => v === 8)
+    .map(([github]) => ({ params: { github } }));
+}
+
+const { github } = Astro.params;
+const s = t("my").certificates;
+---
+
+<Base title={`${s.verifyHeading} — ${github}`} description={s.verifyHeading}>
+  <VerifyBody github={String(github)} />
+</Base>
