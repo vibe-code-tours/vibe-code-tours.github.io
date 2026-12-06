@@ -1470,37 +1470,6 @@
     "team": 16
   },
   {
-    "github": "myoaung",
-    "name": "myoaung",
-    "title": "School-Information-System",
-    "desc": "Full-stack School Information System with AI-powered chatbot, natural language queries, predictive analytics, report generation, and auto scheduling. Built for Myanmar schools.",
-    "repo_url": "https://github.com/myoaung/School-Information-System",
-    "live_url": "https://schoolhub-mm.vercel.app",
-    "slides_raw": "https://raw.githubusercontent.com/myoaung/School-Information-System/main/slides/tech-stack.md",
-    "slides_base": "https://raw.githubusercontent.com/myoaung/School-Information-System/main/slides/",
-    "screenshot_url": "https://raw.githubusercontent.com/myoaung/School-Information-System/main/screenshots/02-login.png",
-    "screenshots": [
-      "https://raw.githubusercontent.com/myoaung/School-Information-System/main/screenshots/02-login.png",
-      "https://raw.githubusercontent.com/myoaung/School-Information-System/main/screenshots/05-classes.png",
-      "https://raw.githubusercontent.com/myoaung/School-Information-System/main/screenshots/06-contact.png",
-      "https://raw.githubusercontent.com/myoaung/School-Information-System/main/screenshots/01-homepage.png",
-      "https://raw.githubusercontent.com/myoaung/School-Information-System/main/screenshots/03-register.png",
-      "https://raw.githubusercontent.com/myoaung/School-Information-System/main/screenshots/07-dashboard.png",
-      "https://raw.githubusercontent.com/myoaung/School-Information-System/main/screenshots/04-announcements.png",
-      "https://raw.githubusercontent.com/myoaung/School-Information-System/main/ch-6/myoaung/screenshots/02-login.png",
-      "https://raw.githubusercontent.com/myoaung/School-Information-System/main/ch-6/myoaung/screenshots/06-contact.png",
-      "https://raw.githubusercontent.com/myoaung/School-Information-System/main/ch-6/myoaung/screenshots/01-homepage.png"
-    ],
-    "type": "web-app",
-    "stack": [
-      "HTML",
-      "JavaScript",
-      "Python"
-    ],
-    "chapter": 6,
-    "team": 18
-  },
-  {
     "github": "myominlin",
     "name": "myominlin",
     "title": "mood-flow",
