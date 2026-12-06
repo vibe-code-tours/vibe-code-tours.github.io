@@ -61,7 +61,7 @@ my notes more than once, because everything else in the program builds on it.
 
 The clearest proof of the change is my portfolio site. Before the tour, a
 site like that lived in a "someday" list — too much front-end work for the
-evenings I had. During the program I built it by working *with* agents:
+evenings I had. During the program I built it by working _with_ agents:
 planning the structure, letting them scaffold pages, reviewing and rewriting
 until it felt like mine.
 
@@ -124,7 +124,7 @@ behind them too.
 - **What I still don't know:** How far agents can go on backend and
   infrastructure work — my comfort zone is front-end, and I want to test that
   boundary honestly rather than assume it holds.
-- **What I want to build next:** Many more opensource apps(*learning by doing is my cup of tea*)
+- **What I want to build next:** Many more opensource apps(_learning by doing is my cup of tea_)
 - **One tip for the next cohort:** Treat the agent like a capable new
   teammate, not a search box and not a replacement for your judgment. Give it
   context, review its work, and keep the rollback one command away. The tour
