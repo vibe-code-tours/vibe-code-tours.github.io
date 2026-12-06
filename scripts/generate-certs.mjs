@@ -1,5 +1,8 @@
 // Render printable certificate PDFs for ch-8 passers (local, then commit).
-// Flow: eligible (levels.json === 8) -> milestones (certificates.mjs) ->
+// Required host tools:
+//   - chromium      (PDF render, headless print-to-pdf)
+//   - pdftoppm      (PNG rasterize, from poppler-utils)
+// Flow:eligible (levels.json === 8) -> milestones (certificates.mjs) ->
 // template.html tokens + QR -> chromium print-to-pdf -> public/certs/<gh>.pdf.
 // Idempotent via committed src/data/cert-hashes.json (content hash per login).
 //
@@ -55,6 +58,16 @@ for (const f of fs.readdirSync(buildersDir)) {
     name: fm.name,
     certs: fm.certs,
   });
+}
+
+// Fail fast with a clear message if a required host tool is missing.
+function requireTool(bin, hint) {
+  try {
+    execFileSync("which", [bin], { stdio: "pipe" });
+  } catch {
+    console.error(`${bin} not found: ${hint}`);
+    process.exit(1);
+  }
 }
 
 const esc = (s) =>
@@ -135,6 +148,9 @@ async function renderPdf({ github, forceEligible = false }) {
   }
   return { github: lower, pdf: outPdf };
 }
+
+requireTool("chromium", "install chromium to render certificate PDFs");
+requireTool("pdftoppm", "install poppler-utils to rasterize certificate PNGs");
 
 if (renderAny) {
   const r = await renderPdf({ github: renderAny, forceEligible: true });
