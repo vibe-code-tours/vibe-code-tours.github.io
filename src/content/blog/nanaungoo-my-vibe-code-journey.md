@@ -7,7 +7,6 @@ language: my
 demo: https://nanaungoo.dpdns.org
 repo: https://github.com/nanaungoo/latrinalia
 tags: [vibecode, antigravity, claude-code, mcp, latrinalia]
-
 ---
 
 ## ၁။ အစ

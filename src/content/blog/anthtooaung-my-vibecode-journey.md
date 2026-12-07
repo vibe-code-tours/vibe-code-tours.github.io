@@ -7,7 +7,6 @@ language: en
 tags: [vibecode, journey]
 ---
 
-
 ## 1. The Beginning
 
 When I started learning Java, I had no idea how to build a project or what people meant by “vibe coding.” Then I joined a senior teammate on a project and tried an AI coding agent called Windsurf for the first time. I’d type a prompt, watch the agent make changes, and click **Approve**. Sometimes the code worked and I still couldn’t explain what I’d just approved. When I hit a usage limit, I’d try to finish the job myself.
