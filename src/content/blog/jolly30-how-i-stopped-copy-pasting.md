@@ -1,5 +1,5 @@
 ---
-title: "From Copy-Paste to Automation: My Vibe Code Tour Journey"
+title: "How I Stopped Copy-Pasting and Started Shipping"
 github: Jolly30
 cohort: 1
 date: 2026-12-06
