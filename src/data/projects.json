@@ -2285,10 +2285,10 @@
       "https://raw.githubusercontent.com/thuzarthaungsein/csv-cleaner/main/screenshots/light-mobile-0.png",
       "https://raw.githubusercontent.com/thuzarthaungsein/csv-cleaner/main/screenshots/light-mobile-1.png"
     ],
-    "type": "other",
+    "type": "web-app",
     "stack": [
       "TypeScript",
-      "Dockerfile"
+      "HTML"
     ],
     "chapter": 6,
     "team": 6
