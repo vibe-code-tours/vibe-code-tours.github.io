@@ -13,7 +13,7 @@ tags: [vibecode, lessons-learned, ai-coding]
 
 When I joined **Vibe Code Tours Cohort 1**, I was already an experienced software developer used to building production systems and designing architectures. However, I wanted to move beyond using AI merely as an autocomplete tool. My goal was to learn how to systematically integrate LLMs, **Claude Code** (using the API key provided by VibeCode Tour), **MCP**, and agentic workflows into my daily engineering process so I could build and ship faster.
 
-Working with AI as a coding partner turned out to be very different from traditional line-by-line development. Shifting from writing every line myself to defining clear specs, setting hard constraints, and reviewing AI-generated diffs required a new mindset—and quickly taught me **three times when you should not blindly trust AI**.
+Working with AI as a coding partner turned out to be very different from traditional line-by-line development. Shifting from writing every line myself to defining clear specs, setting hard constraints, and reviewing AI-generated diffs required a new mindset—and it taught me fast **three times when you should not blindly trust AI**.
 
 ## 2. Challenges
 
@@ -54,7 +54,7 @@ Trying to fix multiple unrelated bugs inside a single long chat thread. The AI w
 
 ## 3. Success
 
-By pairing spec-first discipline with strict code and security reviews, I was able to ship both a personal project and a team project during the cohort.
+By pairing spec-first discipline with strict code and security reviews, I was able to ship both a personal project and a team project during the cohort—each within its own deadline.
 
 ### Personal Project: SpecFlow Lite (`specflow-lite`)
 
@@ -131,4 +131,4 @@ Even with years of software engineering experience, I am just starting my dedica
 
 Next, I want to follow a structured AI Engineer & AI Architect roadmap while expanding `specflow-lite` with deeper MCP and agentic workflows, and building more scalable, production-ready AI systems.
 
-My advice to anyone starting out: do not treat AI like an all-knowing wizard. Start from real daily friction, ship a Micro-MVP within 24 hours, and treat AI like a fast junior teammate whose specs, diffs, and security you still own.
+My advice to anyone starting out: do not treat AI like an all-knowing wizard. Start from real daily friction, ship a Micro-MVP within 24 hours, and treat AI like a fast junior teammate whose specs, diffs, and security you still own. The tooling will keep changing—the discipline of owning the outcome will not.
