@@ -36,6 +36,10 @@ const pdfHref = `${base}/certs/${github.toLowerCase()}.pdf`;
 const pdfExists = existsSync(
   join(process.cwd(), "public/certs", `${github.toLowerCase()}.pdf`),
 );
+const pngHref = `${base}/certs/${github.toLowerCase()}.png`;
+const pngExists = existsSync(
+  join(process.cwd(), "public/certs", `${github.toLowerCase()}.png`),
+);
 // Anchor must match the card's id exactly (HTML ids are case-sensitive);
 // a passer with no builder profile has no card at all → fall back to projects.
 const profileHref = entry
@@ -100,6 +104,17 @@ const profileHref = entry
           download
         >
           ↓ {s.pdfLink}
+        </a>
+      )
+    }
+    {
+      pngExists && (
+        <a
+          href={pngHref}
+          class="rounded-lg bg-accent-500 px-4 py-2 font-semibold text-white transition hover:opacity-90"
+          download
+        >
+          ↓ Download PNG
         </a>
       )
     }
