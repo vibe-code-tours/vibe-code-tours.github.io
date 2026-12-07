@@ -21,7 +21,9 @@
     "chapter:render": "node scripts/chapter/render.mjs",
     "validate:blog": "node scripts/validate-blog.mjs",
     "validate:resources": "node scripts/validate-resources.mjs",
-    "certs": "node scripts/generate-certs.mjs"
+    "certs": "node scripts/generate-certs.mjs",
+    "prepare": "husky",
+    "format:fix": "prettier --write ."
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.2.1",
@@ -33,10 +35,15 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.9",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
     "prettier": "^3.8.3",
     "prettier-plugin-astro": "^0.14.1",
     "prettier-plugin-tailwindcss": "^0.8.0",
     "qrcode": "^1.5.4",
     "typescript": "^5.9.3"
+  },
+  "lint-staged": {
+    "*": "prettier --write"
   }
 }
