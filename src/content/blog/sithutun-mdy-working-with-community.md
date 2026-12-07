@@ -3,9 +3,9 @@ title: "Diving into Agentic Workflow, VibeCode Journey"
 github: SiThuTun-mdy
 cohort: 1
 date: 2026-12-08
-language: en # my / en
-demo: https://dr-note-demo.vercel.app/ # optional https:// link
-repo: https://github.com/SiThuTun-mdy/Dr-Note # optional https:// link
+language: en
+demo: https://dr-note-demo.vercel.app/
+repo: https://github.com/SiThuTun-mdy/Dr-Note
 tags: [vibecode, journey]
 ---
 
