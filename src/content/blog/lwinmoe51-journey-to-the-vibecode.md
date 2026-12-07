@@ -1,4 +1,3 @@
-
 ---
 title: "Journey To The Videcode"
 github: lwinmoe51
@@ -9,7 +8,6 @@ demo:
 repo:
 tags: [vibecode, journey]
 ---
-
 
 ## ၁။ Vibecode ခရီးအစ
 
