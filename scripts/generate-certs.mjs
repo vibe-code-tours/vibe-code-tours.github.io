@@ -93,12 +93,19 @@ async function renderPdf({ github, forceEligible = false }) {
           .map((c) => esc(c.label))
           .join(" · ")}</div>`
       : "";
+  const otherBlock =
+    m.otherCerts.length > 0
+      ? `<div class="anthropic"><strong>Other certifications</strong>${m.otherCerts
+          .map((c) => esc(c.label))
+          .join(" · ")}</div>`
+      : "";
   let html = template
     .replaceAll("{{name}}", esc(name))
     .replaceAll("{{github}}", esc(lower))
     .replaceAll("{{verifyUrl}}", esc(url))
     .replaceAll("{{qrSvg}}", qrSvg)
-    .replaceAll("{{anthropicBlock}}", anthropicBlock);
+    .replaceAll("{{anthropicBlock}}", anthropicBlock)
+    .replaceAll("{{otherBlock}}", otherBlock);
 
   const hash = certHash({
     template: createHash("sha256").update(template).digest("hex"),
