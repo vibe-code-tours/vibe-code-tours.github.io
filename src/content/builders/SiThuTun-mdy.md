@@ -5,6 +5,8 @@ cohort: 1
 role: builder
 skills: ["Java", "JavaScript", "React", "Claude Code"]
 linkedin: si-thu-tun-87b5b2b9
+certs:
+CCDVF: https://www.credly.com/badges/8709ee3a-f6db-4810-8794-e1115bba6cdb
 ---
 
 Hi there, Here's Si Thu Tun, Learning and coding.

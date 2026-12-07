@@ -108,12 +108,3 @@ I want to learn how to coordinate multiple AI agents, each with a clear role, so
 I want to team up with other participants to build a project that solves a real problem rather than just a demo. Working with the community will let me share what I've learned, get feedback on my approach, and learn practical patterns from others.
 
 I plan to start small, learn one concept properly, and apply it before moving on to the next. This steady pace will help me build a solid understanding of the workflow instead of just copying what works.
-
-## Publish မတိုင်ခင် Checklist
-
-- [ ] Secret / token / key မပါဘူး (screenshot ထဲမှာပါ စစ်ပြီး)
-- [ ] တခြားသူရဲ့ နာမည်/ပုံ အတွက် ခွင့်ပြုချက် ရှိတယ်
-- [ ] Link တွေ အားလုံး အလုပ်လုပ်တယ်
-- [ ] Demo / repo / screenshot ထည့်ထားတယ်
-- [ ] အနည်းဆုံး တစ်ယောက်က ဖတ်ပြီး comment ပေးပြီးပြီ
-- [ ] AI ရေးတဲ့ အပိုင်းတွေကို ကိုယ့်စကားနဲ့ ပြန်ပြင်ပြီးပြီ

@@ -127,8 +127,8 @@ Vague specs still produce vague code (_garbage-in, garbage-out_), so you have to
 
 ## 5. Looking Ahead
 
-Even with years of software engineering experience, I am just starting my dedicated journey into **AI Engineering** and **AI Architecture**. There is still a lot I want to learn deeply—especially **LLM evaluations (evals)**, **RAG architecture optimization**, **multi-agent orchestration**, and designing **cost, latency, and security guardrails** for production AI systems.
+I want to learn how to coordinate multiple AI agents, each with a clear role, so they can split up complex tasks and work together reliably. I also want to apply guardrails such as permission limits, validation checks and human review, so that automated work stays safe and predictable in my daily practice.
 
-Next, I want to follow a structured AI Engineer & AI Architect roadmap while expanding `specflow-lite` with deeper MCP and agentic workflows, and building more scalable, production-ready AI systems.
+I want to team up with other participants to build a project that solves a real problem rather than just a demo. Working with the community will let me share what I've learned, get feedback on my approach, and learn practical patterns from others.
 
-My advice to anyone starting out: do not treat AI like an all-knowing wizard. Start from real daily friction, ship a Micro-MVP within 24 hours, and treat AI like a fast junior teammate whose specs, diffs, and security you still own. The tooling will keep changing—the discipline of owning the outcome will not.
+I plan to start small, learn one concept properly, and apply it before moving on to the next. This steady pace will help me build a solid understanding of the workflow instead of just copying what works.
