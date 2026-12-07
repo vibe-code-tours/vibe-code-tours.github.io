@@ -36,5 +36,14 @@ jobs:
       - name: Validate builder profiles
         run: npm run validate:builders
 
+      - name: Validate blog posts
+        run: npm run validate:blog
+
+      - name: Validate resource files
+        run: npm run validate:resources
+
+      - name: Unit tests
+        run: npm test
+
       - name: Build
         run: npm run build

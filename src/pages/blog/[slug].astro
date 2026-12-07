@@ -1,0 +1,23 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import BlogPost from "../../components/BlogPost.astro";
+import { t } from "../../i18n/utils";
+
+// Published posts only: `_`-prefixed files never reach the collection (loader pattern).
+export async function getStaticPaths() {
+  const posts = await getCollection("blog");
+  return posts.map((p) => ({ params: { slug: p.id }, props: { post: p } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const s = t("en").blog;
+---
+
+<Base
+  title={`${post.data.title} — Vibe Code Tours`}
+  description={post.data.title}
+>
+  <BlogPost post={post} Content={Content} backLabel={s.backToBlog} />
+</Base>
