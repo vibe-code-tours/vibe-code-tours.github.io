@@ -95,6 +95,28 @@ const profileHref = entry
     )
   }
 
+  {
+    m.otherCerts.length > 0 && (
+      <div class="mt-6 rounded-xl border border-white/10 bg-white/5 p-6">
+        <h2 class="text-lg font-bold text-white">{s.otherCerts}</h2>
+        <ul class="mt-3 space-y-2">
+          {m.otherCerts.map((c) => (
+            <li>
+              <a
+                href={c.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-sm font-semibold text-accent-500 hover:underline"
+              >
+                {c.label} ↗
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )
+  }
+
   <div class="mt-8 flex flex-wrap items-center gap-4 text-sm">
     {
       pdfExists && (
