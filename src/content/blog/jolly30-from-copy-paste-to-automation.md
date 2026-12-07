@@ -50,7 +50,11 @@ MCP, context management — grew out of that one idea.
   the agent read the files itself instead of pasting their contents.
 - **How I got past it:** One task per session, and a fresh session whenever
   the task changed shape. A commit before every run meant a bad output cost
-  me one command, not one evening.
+  me one command, not one evening. I also keep a markdown file as a running
+  history of the work — what is done, what is left, where the last session
+  stopped — so a fresh session with a clean window can pick up without me
+  re-explaining everything. The file remembers; the context window does not
+  have to.
 - **What still did not work:** Long sessions where context piled up. The
   agent's answers got fuzzy before mine did, and the cheapest fix was always
   the same — start over with a clean window.
