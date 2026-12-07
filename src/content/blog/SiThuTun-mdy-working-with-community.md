@@ -1,7 +1,7 @@
 ---
 title: "Diving into Agentic Workflow, VibeCode Journey"
 github: SiThuTun-mdy
-cohort: 1  
+cohort: 1
 date: 2026-12-08
 language: en # my / en
 demo: https://dr-note-demo.vercel.app/ # optional https:// link
@@ -18,13 +18,13 @@ I'm an experienced software engineer who has recently started using Claude Code 
 ### Challenge 1: AI Hallucination on implementaion against skill
 
 **What happened?**
-Claude kept giving me the same wrong implementation, even though I had a skill that defined the correct approach and coding standards. It sounded confident each time, but it reused a pattern that did not match the skill, so retrying the same prompt only produced the same mistake.
+Once I face that AI with wrong implementation, even though I had a skill.It reused a pattern that did not match the skill, so retrying the same prompt only produced the same mistake.
 
 **How did I debug it?**
-I compared the generated code line by line against the skill's instructions to see exactly where it deviated. I also checked whether the skill was actually being loaded, and whether its description and wording were clear enough to trigger and guide the right behavior.
+I compared the generated code line by line against the skill's instructions to see that I miss. I also checked whether the skill was actually being loaded, and whether its description and wording were clear enough to trigger and guide the right behavior.
 
 **How did I overcome it?**
-I made the skill more explicit by adding a concrete correct example and a "do not do this" example, and I started a fresh session so the earlier wrong answer was no longer in the context. I then verified the result with a compile check and unit tests rather than trusting the explanation.
+I made the skill more explicit by adding a concrete correct example , and I started a fresh session to be safe. I then verified the result with a compile check.
 
 **What didn't work?**
 Repeating or rephrasing the same prompt, or telling Claude "that's wrong, try again" inside the same long conversation, only reinforced the wrong pattern. Simply trusting that having a skill installed would guarantee compliance also failed, because the instructions are guidance and not enforcement.
@@ -108,12 +108,3 @@ I want to learn how to coordinate multiple AI agents, each with a clear role, so
 I want to team up with other participants to build a project that solves a real problem rather than just a demo. Working with the community will let me share what I've learned, get feedback on my approach, and learn practical patterns from others.
 
 I plan to start small, learn one concept properly, and apply it before moving on to the next. This steady pace will help me build a solid understanding of the workflow instead of just copying what works.
-
-## Publish မတိုင်ခင် Checklist
-
-- [ ] Secret / token / key မပါဘူး (screenshot ထဲမှာပါ စစ်ပြီး)
-- [ ] တခြားသူရဲ့ နာမည်/ပုံ အတွက် ခွင့်ပြုချက် ရှိတယ်
-- [ ] Link တွေ အားလုံး အလုပ်လုပ်တယ်
-- [ ] Demo / repo / screenshot ထည့်ထားတယ်
-- [ ] အနည်းဆုံး တစ်ယောက်က ဖတ်ပြီး comment ပေးပြီးပြီ
-- [ ] AI ရေးတဲ့ အပိုင်းတွေကို ကိုယ့်စကားနဲ့ ပြန်ပြင်ပြီးပြီ
