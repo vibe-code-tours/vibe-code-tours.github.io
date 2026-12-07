@@ -7,7 +7,6 @@ language: en
 tags: [vibecode, journey]
 ---
 
-> DRAFT — replace the prompts below with your own story, add your screenshots, then delete this line before publishing.
 
 ## 1. The Beginning
 
