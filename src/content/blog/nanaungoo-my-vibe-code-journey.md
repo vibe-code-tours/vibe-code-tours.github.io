@@ -59,7 +59,7 @@ VibeCode Tours ရဲ့ https://vibecode.tours/decks/guides/ch3-personal-projec
 
 - **Demo:** https://nanaungoo.dpdns.org
 - **Repo:** https://github.com/nanaungoo/latrinalia
-- **Screenshot:**
+- **Screenshot:** https://raw.githubusercontent.com/nanaungoo/latrinalia/main/public/screenshot-lobby-desktop.png
 
 ![Latrinalia lobby screen](https://raw.githubusercontent.com/nanaungoo/latrinalia/main/public/screenshot-lobby-desktop.png)
 
