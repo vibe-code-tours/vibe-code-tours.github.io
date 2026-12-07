@@ -2,10 +2,10 @@
 title: "Journey To The Videcode"
 github: lwinmoe51
 cohort: 1
-date: 2026-12-7
+date: 2026-12-07
 language: my
-demo: # optional https:// link
-repo: # optional https:// link
+demo:
+repo:
 tags: [vibecode, journey]
 ---
 
