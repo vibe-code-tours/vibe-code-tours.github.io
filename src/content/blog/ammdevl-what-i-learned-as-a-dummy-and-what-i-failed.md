@@ -4,8 +4,8 @@ github: ammdevl
 cohort: 1
 date: 2026-12-07
 language: my
-demo: # optional https:// link
-repo: # optional https:// link
+demo: https://vibe-match-nine.vercel.app/
+repo: https://github.com/ammdevl/vibe-match
 tags: [vibecode, journey]
 ---
 
