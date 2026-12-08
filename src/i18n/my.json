@@ -19,7 +19,11 @@
     "contact": "ဆက်သွယ်ရန်",
     "setup": "ပြင်ဆင်ရန်",
     "builders": "Builders",
-    "cohort1": "Cohort 1"
+    "cohort1": "Cohort 1",
+    "gallery": "ပရောဂျက်ပြခန်း",
+    "projects": "ပရောဂျက်များ",
+    "blog": "Blog",
+    "resources": "အရင်းအမြစ်များ"
   },
   "footer": {
     "rights": "© 2026 Vibe Code Tours",
@@ -208,7 +212,7 @@
       },
       {
         "q": "ကျွန်တော်/ကျွန်မ Certificate ရမှာလား?",
-        "a": "Tour ကို အဆုံးထိတက်ကြည့်ပြီး ကိုယ်တိုင် ရှာဖွေလိုက်ပါ။ ကျွန်ုပ်တို့က Certificate ကို အဓိကမထားပါဘူး — PDF တစ်စောင်ရဖို့အတွက် သင် လာခဲ့တာ မဟုတ်လို့ပါ။ ဒါပေမဲ့ ခရီးဆုံးထိ ရောက်အောင်သွားနိုင်သူတွေအတွက် အဆုံးမှာ အဖိုးတန်တဲ့အရာတစ်ခု စောင့်ကြိုနေမှာပါ။ ခရီးစဉ်တစ်လျှောက်မှာ အမှန်တကယ် အရေးပါတဲ့ အရာတွေကိုလည်း သင် ရရှိပါလိမ့်မယ် - Tour Repo ပေါ်က အများပြည်သူမြင်နိုင်တဲ့ PR တစ်ခု (သင့်ရဲ့ Portfolio အတွက်)၊ Demo Day မှတ်တမ်း (သင့်ရဲ့ လက်ရာ၊ သူငယ်ချင်းတွေကို ပြလို့ရတယ်) နဲ့ လိုအပ်ရင် Reference Letter (ထောက်ခံစာ) တို့ ဖြစ်ပါတယ်။ အဆုံးသတ်က အရာဟာ ဆုလာဘ်ဖြစ်ပြီး သင်လုပ်ခဲ့တဲ့ အလုပ်တွေကတော့ သင့်အရည်အချင်းအတွက် သက်သေပါပဲ။"
+        "a": "ဟုတ်ကဲ့ — Chapter 8 ပြီးရင် ရှာတွေ့ပါလိမ့်မယ်။ ဒါပေမဲ့ ကျွန်တော်တို့က ဒါကိုတောင် ဦးစားမပေးဘူး — PDF တစ်စောင်အတွက် သင်လာခဲ့တာမဟုတ်လို့ပါ။ Ch-8 အောင်ရင် သင့် builder card မှာ certificate ပေါ်လာမယ် — ဒေါင်းလုဒ်ဆွဲလို့ရပြီး ဘယ်သူမဆို vibecode.tours/verify/<your-name> မှာ အစစ်အမှန်ဖြစ်မဖြစ် စစ်ကြည့်လို့ရတယ်။ ခရီးစဉ်တစ်လျှောက်မှာ အမှန်တကယ်အရေးပါတဲ့အရာတွေကိုလည်း သင်ရရှိမယ် - Tour Repo ပေါ်ကအများပြည်သူမြင်နိုင်တဲ့ PR တစ်ခု (သင့် portfolio အတွက်)၊ Demo Day မှတ်တမ်း (သင့်လက်ရာ၊ ပြသဖို့ရှယ်လို့ရ) နဲ့ လိုအပ်ရင် Reference Letter (ထောက်ခံစာ) တို့ဖြစ်တယ်။ Certificate က အဆုံးသတ်ကိုဖော်ပြတာ၊ သင်လုပ်ခဲ့တဲ့အလုပ်ကတော့ သက်သေပါပဲ။"
       },
       {
         "q": "မြန်မာနိုင်ငံပြင်ပကနေ တက်လို့ရလား?",
@@ -456,6 +460,41 @@
     "empty": "Builders မရှိသေးပါ။ ပထမဆုံးသူ ဖြစ်ပါ — repo ကို fork လုပ်ပြီး ကိုယ့်ကိုယ်ကို ထည့်ပါ။",
     "addYourself": "မိမိပရိုဖိုင်ထည့်ရန် → (fork + PR)"
   },
+  "gallery": {
+    "title": "ပရောဂျက်ပြခန်း — Vibe Code Tours",
+    "description": "Cohort 1 builder များ တည်ဆောက်ခဲ့သော ကိုယ်ပိုင်ပရောဂျက်များ။",
+    "label": "Cohort 1",
+    "heading": "ပရောဂျက်ပြခန်း",
+    "intro": "Builder များ ဖန်တီးခဲ့သော ပရောဂျက်များ။ Slides ကြည့်ရှုရန် ပရောဂျက်တစ်ခုခုကို နှိပ်ပါ။",
+    "searchPlaceholder": "ပရောဂျက်များ ရှာရန်…",
+    "sortLabel": "စဉ်ရန်",
+    "sortChapter": "အခန်း",
+    "sortAz": "A–Z",
+    "allTypes": "အားလုံး",
+    "anyStack": "မည်သည့် Stack မဆို",
+    "anyTeam": "မည်သည့်အသင်းမဆို",
+    "noMatches": "ကိုက်ညီမှု မရှိပါ။",
+    "empty": "ပရောဂျက်များ မရှိသေးပါ — မကြာမီ ပြန်လာကြည့်ပါ။",
+    "countUnit": "ပရောဂျက်",
+    "loadingSlides": "Slides များ ဖွင့်နေသည်…",
+    "slidesUnavailable": "Slides မရနိုင်ပါ — GitHub တွင် ဖွင့်ကြည့်ပါ ↗",
+    "liveBtn": "Live Site ↗",
+    "repoBtn": "Repo ↗",
+    "slidesBtn": "Slides ဖွင့်ရန် ↗",
+    "shotAlt": "မျက်နှာပြင်ပုံ",
+    "types": {
+      "web-app": "Web App",
+      "cli": "CLI",
+      "bot": "Bot",
+      "api": "API",
+      "mobile": "မိုဘိုင်း",
+      "game": "ဂိမ်း",
+      "library": "Library",
+      "other": "အခြား"
+    },
+    "heroPrev": "Previous project",
+    "heroNext": "Next project"
+  },
   "repoAccess": {
     "title": "သင့်အသင်း Repo ရယူရန် — Vibe Code Tours",
     "description": "သင့်အသင်း၏ private GitHub repo ကို ဘယ်လိုရယူမလဲ — ဘယ်သူဝင်နိုင်လဲ၊ /repo-access command နဲ့ ထဲမှာ ဘာတွေပါလဲ။",
@@ -508,5 +547,92 @@
       ]
     },
     "cta": "အခက်အခဲရှိရင် သင့်အသင်း channel သို့မဟုတ် #help မှာ မေးပါ။"
+  },
+  "projectsHub": {
+    "title": "Projects — Vibe Code Tours",
+    "description": "Personal and team projects shipped by Cohort 1.",
+    "label": "Cohort 1",
+    "heading": "ပရောဂျက်များ",
+    "intro": "Everything Cohort 1 shipped — from solo builds to team demos.",
+    "personalCard": "Personal projects",
+    "personalDesc": "What each builder shipped solo. Slides included.",
+    "teamsCard": "Team projects",
+    "teamsDesc": "20 teams, live demos and videos."
+  },
+  "teams": {
+    "title": "Team Projects — Vibe Code Tours",
+    "description": "Demos, live sites, and repos from all 20 Cohort 1 teams.",
+    "label": "Cohort 1 · Teams",
+    "heading": "အသင်းပရောဂျက်များ",
+    "intro": "Twenty teams, twenty demos. Click any team to watch.",
+    "searchPlaceholder": "Search teams…",
+    "sortLabel": "စဉ်ရန်",
+    "sortTeam": "အသင်းစဉ်",
+    "sortAz": "A–Z",
+    "allTypes": "All",
+    "allStatus": "All",
+    "statusLive": "တိုက်ရိုက်",
+    "statusDone": "ဒီမိုပြီး",
+    "noMatches": "No matches.",
+    "empty": "No teams yet — check back soon.",
+    "countUnit": "အသင်း",
+    "demoSoon": "ဒီမိုမကြာမီ",
+    "watchBtn": "Watch on YouTube ↗",
+    "liveBtn": "Live site ↗",
+    "repoBtn": "Repo ↗",
+    "playerYouTube": "YouTube",
+    "playerDrive": "Drive fallback",
+    "videoUnavailable": "Demo not uploaded yet.",
+    "heroPrev": "Previous project",
+    "heroNext": "Next project",
+    "types": {
+      "web-app": "Web app",
+      "cli": "CLI",
+      "bot": "Bot",
+      "api": "API",
+      "mobile": "Mobile",
+      "game": "Game",
+      "library": "Library",
+      "other": "Other"
+    }
+  },
+  "blog": {
+    "label": "Blog",
+    "heading": "ကျောင်းသား Blog",
+    "intro": "Builder တွေရဲ့ ခရီးစဉ် မှတ်တမ်းများ။ Post တိုင်းက ရေးသားသူရဲ့ cohort စာရင်းပေါ်က ကတ်ပြားဆီ ချိတ်ထားပါတယ်။",
+    "all": "အားလုံး",
+    "empty": "Post မရှိသေးပါ။",
+    "by": "ရေးသူ",
+    "guideLink": "Post ရေးပုံ လမ်းညွှန်",
+    "backToBlog": "← Blog သို့"
+  },
+  "resources": {
+    "heading": "အရင်းအမြစ်နှင့် ဒေါင်းလုဒ်များ",
+    "intro": "Chapter Slides များ၊ ops deck များ၊ topic deck များနှင့် guide PDF များ — ဘရောက်ဇာတွင်ကြည့်ရှုနိုင်သလို ဒေါင်းလုဒ်ဆွဲနိုင်ပါသည်။",
+    "catChapters": "သင်ခန်းစာများ",
+    "catOps": "Ops Deck များ",
+    "catTopics": "အကြောင်းအရာ Deck များ",
+    "catGuides": "လမ်းညွှန်များ",
+    "view": "ကြည့်ရန်",
+    "download": "ဒေါင်းလုဒ်ရန်",
+    "en": "EN",
+    "my": "MY",
+    "html": "HTML",
+    "pdf": "PDF",
+    "slidesHeading": "Slides"
+  },
+  "certificates": {
+    "verifyHeading": "အောင်လက်မှတ်အတည်ပြုခြင်း",
+    "milestonesHeading": "ဆောင်ရွက်ပြီးမှတ်တမ်း",
+    "mChapters": "အခန်း ၀–၈",
+    "mPersonal": "ကိုယ်ပိုင်စီမံကိန်း",
+    "mTeam": "အဖွဲ့လိုက်စီမံကိန်း",
+    "mDemo": "Demo Day",
+    "anthropicCerts": "Anthropic Claude အောင်လက်မှတ်များ",
+    "otherCerts": "အခြား အောင်လက်မှတ်များ",
+    "issued": "Cohort 1 · 2026",
+    "download": "အောင်လက်မှတ်",
+    "backToProfile": "ပရိုဖိုင်ကြည့်ရန်",
+    "notEligible": "ဤနေရာတွင်အောင်လက်မှတ်မရှိပါ။"
   }
 }
