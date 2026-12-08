@@ -45,7 +45,7 @@ Using AI as a development partner, I took both from concept to a working applica
 ### Personal Project: MeetTab
 - **Demo:** https://meet-tab.vercel.app/
 - **Repo:** https://github.com/winpapathu1994/meet-tab
-- **Screenshots:**
+#### Screenshots
   - ![MeetTab - Login Page](/blog/winpapathu1994/01.png)
   - ![MeetTab - Home](/blog/winpapathu1994/02.png)
   - ![MeetTab - Meeting Setup](/blog/winpapathu1994/03.png)
@@ -57,7 +57,7 @@ Using AI as a development partner, I took both from concept to a working applica
 ### Team Project: QR Dine — Restaurant QR Order System
 - **Demo:** https://qrdine-demo.vercel.app/
 - **Repo:** https://github.com/vibe-code-tours/team-06-app
-- **Screenshots:**
+#### Screenshots
   - ![QR Dine - Customer Ordering](/blog/winpapathu1994/CustomerOrder1.png)
   - ![QR Dine - Owner Dashboard](/blog/winpapathu1994/Owner1.png)
   - ![QR Dine - Cashier Dashboard](/blog/winpapathu1994/Cashier.png)
