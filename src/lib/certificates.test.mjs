@@ -113,3 +113,23 @@ test("Anthropic section only lists Anthropic-owned certs", () => {
   const ids = m.skilljar.map((c) => c.id).sort();
   assert.deepEqual(ids, ["claude_101", "claude_platform_101"]);
 });
+
+test("certMilestones: non-Anthropic cert goes to otherCerts, not skilljar", () => {
+  const m = certMilestones({
+    levels: L8,
+    projects: [],
+    builder: {
+      name: "Some User",
+      certs: {
+        claude_101: "abc123",
+        git_fundamentals_alison: "https://alison.com/verify/878eaa3e4a",
+      },
+    },
+    github: "someuser",
+  });
+  assert.equal(m.skilljar.length, 1);
+  assert.equal(m.otherCerts.length, 1);
+  assert.equal(m.otherCerts[0].id, "git_fundamentals_alison");
+  assert.equal(m.otherCerts[0].url, "https://alison.com/verify/878eaa3e4a");
+  assert.equal(m.otherCerts[0].label, "Git Fundamentals Alison");
+});

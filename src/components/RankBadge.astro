@@ -28,7 +28,8 @@ const tier =
         : TIERS.amethyst;
 
 const chevrons = lv >= 1 && lv <= 3 ? lv : 0;
-const stars = lv >= 4 ? (lv <= 6 ? lv - 3 : lv - 5) : 0; // 4-6 -> 1-3, 7-8 -> 2-3
+const stars = lv >= 4 ? (lv <= 6 ? lv - 3 : lv === 8 ? 3 : 2) : 0; // 4-6 -> 1-3, 7 -> 2, 8 -> 3 (pass)
+const passed = lv === 8; // ch-8 pass: extra outer ring, no text
 
 function star(cx: number, cy: number, r: number) {
   const pts = [];
@@ -69,6 +70,18 @@ const chevron = (i: number) => {
     stroke={tier.line}
     stroke-width="2"
     stroke-linejoin="round"></path>
+  {/* ch-8 pass: outer ring, flat amethyst line */}
+  {
+    passed && (
+      <path
+        d="M24 21 L96 21 L108 64 L60 110 L12 64 Z"
+        fill="none"
+        stroke={tier.line}
+        stroke-width="1.5"
+        stroke-linejoin="round"
+      />
+    )
+  }
   {/* thin inner outline for structure */}
   <path
     d="M37 32 L83 32 L93 64 L60 98 L27 64 Z"

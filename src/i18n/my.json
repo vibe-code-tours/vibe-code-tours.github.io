@@ -629,10 +629,10 @@
     "mTeam": "အဖွဲ့လိုက်စီမံကိန်း",
     "mDemo": "Demo Day",
     "anthropicCerts": "Anthropic Claude အောင်လက်မှတ်များ",
+    "otherCerts": "အခြား အောင်လက်မှတ်များ",
     "issued": "Cohort 1 · 2026",
     "download": "အောင်လက်မှတ်",
     "backToProfile": "ပရိုဖိုင်ကြည့်ရန်",
-    "notEligible": "ဤနေရာတွင်အောင်လက်မှတ်မရှိပါ။",
-    "pdfLink": "PDF ဒေါင်းလုဒ်"
+    "notEligible": "ဤနေရာတွင်အောင်လက်မှတ်မရှိပါ။"
   }
 }

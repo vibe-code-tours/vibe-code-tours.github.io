@@ -28,9 +28,10 @@ const latest = latestPostBy(await getCollection("blog"), github);
 import RankBadge from "./RankBadge.astro";
 const level = levelOf(github); // highest passed chapter (0..8) or null — from progression DB
 const lvl = levelMeta(level);
+const certBase = import.meta.env.BASE_URL.replace(/\/$/, "");
 // Level border + glow, derived purely from Discord-verified progress (not self-declared).
 const lvlStyle = lvl
-  ? `border-color:${lvl.color};box-shadow:0 0 0 1px ${lvl.color}33,0 0 14px ${lvl.color}40`
+  ? `border-color:${lvl.color};box-shadow:0 0 0 1px ${lvl.color}33,0 0 14px ${lvl.color}${level === 8 ? "66" : "40"}`
   : undefined;
 
 const avatar = `https://github.com/${github}.png?size=160`;
