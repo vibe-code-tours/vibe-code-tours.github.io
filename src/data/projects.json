@@ -2300,7 +2300,7 @@
     "title": "csv-cleaner",
     "desc": "A CSV Cleaner & Reports (A lightweight ETL)",
     "repo_url": "https://github.com/thuzarthaungsein/csv-cleaner",
-    "live_url": "https://my-csv-cleaner.vercel.app",
+    "live_url": "https://csv-cleaner-qrqn.onrender.com",
     "slides_raw": "https://raw.githubusercontent.com/thuzarthaungsein/csv-cleaner/main/slides/tech-stack.md",
     "slides_base": "https://raw.githubusercontent.com/thuzarthaungsein/csv-cleaner/main/slides/",
     "screenshot_url": "https://raw.githubusercontent.com/thuzarthaungsein/csv-cleaner/main/screenshots/1.png",
