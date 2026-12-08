@@ -4,7 +4,7 @@ github: kohtun386
 cohort: 1
 role: builder
 skills: ["Operations Management", "SOP Development", "Process Optimization", "AI-Assisted Workflows", "Claude Code", "Git & GitHub"]
-repo: https://github.com/kohtun386/jade-erp
+repo: https://github.com/kohtun386/POS-system
 linkedin: ko-htun-htun-win-146970102
 certs:
   claude_101: jm8tqwr5q7md
