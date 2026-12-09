@@ -44,6 +44,6 @@
     "typescript": "^5.9.3"
   },
   "lint-staged": {
-    "*": "prettier --write"
+    "*.{md,mdx,astro,js,mjs,cjs,ts,mts,tsx,jsx,json,css,yml,yaml,html}": "prettier --write"
   }
 }

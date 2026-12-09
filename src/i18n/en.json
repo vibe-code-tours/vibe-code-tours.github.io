@@ -23,7 +23,10 @@
     "gallery": "Gallery",
     "projects": "Projects",
     "blog": "Blog",
-    "resources": "Resources"
+    "resources": "Resources",
+    "community": "Community",
+    "personalProjects": "Personal projects",
+    "teamProjects": "Team projects"
   },
   "footer": {
     "rights": "© 2026 Vibe Code Tours",
@@ -629,6 +632,7 @@
     "mTeam": "Team Project",
     "mDemo": "Demo Day",
     "anthropicCerts": "Anthropic Claude Certifications",
+    "otherCerts": "Other certifications",
     "issued": "Cohort 1 · 2026",
     "download": "Certificate",
     "backToProfile": "View profile",

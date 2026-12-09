@@ -42,12 +42,21 @@ export function certMilestones({ levels, projects, builder, github }) {
   const lower = String(github).toLowerCase();
   const eligible = eligibleForCert(levels, lower);
   const normalized = normalizeCerts(builder?.certs);
-  const skilljar = Object.entries(normalized ?? {})
+  const entries = Object.entries(normalized ?? {});
+  const skilljar = entries
     .filter(([, code]) => isAnthropicCert(code))
     .map(([id, code]) => ({
       id,
       label: certMeta(id).label,
       url: certUrl(code),
+    }));
+  // Non-Anthropic certs (Alison, LinkedIn, Credly, ...) keep their own URL.
+  const otherCerts = entries
+    .filter(([, code]) => !isAnthropicCert(code))
+    .map(([id, code]) => ({
+      id,
+      label: certMeta(id).label,
+      url: String(code).startsWith("http") ? String(code) : certUrl(code),
     }));
   const personalTitle =
     projects?.find((p) => String(p.github).toLowerCase() === lower)?.title ??
@@ -60,6 +69,7 @@ export function certMilestones({ levels, projects, builder, github }) {
     demoDay: eligible,
     personalTitle,
     skilljar,
+    otherCerts,
   };
 }
 
