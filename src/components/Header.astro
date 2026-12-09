@@ -96,7 +96,7 @@ const community = {
             {
               builders.children.map((c) => (
                 <a
-                  href={localizedPath(c.href, c.enOnly ? "en" : locale)}
+                  href={localizedPath(c.href, locale)}
                   class="block rounded-md px-3 py-2 text-sm text-gray-400 no-underline hover:bg-white/5 hover:text-white"
                 >
                   {c.label}
@@ -208,7 +208,7 @@ const community = {
           {
             builders.children.map((c) => (
               <a
-                href={localizedPath(c.href, c.enOnly ? "en" : locale)}
+                href={localizedPath(c.href, locale)}
                 class="block rounded-lg px-3 py-2.5 text-sm text-gray-400 no-underline hover:bg-white/5 hover:text-white"
               >
                 {c.label}
