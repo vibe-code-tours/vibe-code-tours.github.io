@@ -1,5 +1,5 @@
 ---
-import type { CollectionEntry } from "astro:content";
+import { getCollection, type CollectionEntry } from "astro:content";
 import type { AstroComponentFactory } from "astro/runtime/server/index.js";
 import { t, getLocale, localizedPath, type Locale } from "../i18n/utils";
 import { normalizeTag } from "../lib/blog.mjs";
@@ -13,6 +13,12 @@ const { post, Content, backLabel } = Astro.props;
 const locale: Locale = getLocale(Astro.url.pathname);
 const s = t(locale).blog;
 const d = post.data;
+// Byline shows the builder card name when present; the handle stays the link target.
+const builders = await getCollection("builders");
+const builder = builders.find(
+  (b) => b.data.github.toLowerCase() === d.github.toLowerCase(),
+);
+const byName = builder?.data.name?.trim() || d.github;
 ---
 
 <article class="mx-auto max-w-2xl px-5 py-12 sm:px-6">
@@ -25,7 +31,7 @@ const d = post.data;
     {s.by}{" "}
     <a
       href={localizedPath(`/cohort/${d.cohort}#${d.github}`, locale)}
-      class="text-accent-400 hover:underline">{d.github}</a
+      class="text-accent-400 hover:underline">{byName}</a
     >
     {" · "}{d.date.toISOString().slice(0, 10)}
     {
