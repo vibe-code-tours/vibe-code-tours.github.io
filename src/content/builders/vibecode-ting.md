@@ -29,8 +29,8 @@ certs:
   ai_fluency_for_creative_work: https://academy.claude.com/verify/c75e8a8677d549dcd01c4c58430fc185
   ai_fluency_for_nonprofits: https://academy.claude.com/verify/268e002baba08a08b06b5e408e75edcb
   introduction_to_claude_tag: https://academy.claude.com/verify/5400517ec4724c86431c4867ab47c20c
-   git_essential_training: https://www.linkedin.com/learning/certificates/721bf0ba8e4dbf1520157d28c695963f3fa92ea466b627b7c116fc699c79e799?trk=share_certificate
-   linkedin_learning_advanced: https://www.linkedin.com/learning/certificates/bafc807e35068e6f471b9941c43154cae6d199ee9efa9cad7ed9a70c7ff76d9f?trk=share_certificate
+  git_essential_training: https://www.linkedin.com/learning/certificates/721bf0ba8e4dbf1520157d28c695963f3fa92ea466b627b7c116fc699c79e799?trk=share_certificate
+  linkedin_learning_advanced: https://www.linkedin.com/learning/certificates/bafc807e35068e6f471b9941c43154cae6d199ee9efa9cad7ed9a70c7ff76d9f?trk=share_certificate
 
 ---
 **IT Systems & Delivery Lead** | Enterprise ERP/MES Transformation & Cross-Border Business Intelligence<br>
