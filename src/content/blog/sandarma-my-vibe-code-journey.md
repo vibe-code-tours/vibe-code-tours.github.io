@@ -37,7 +37,6 @@ Cohort မှာ different background ရှိတဲ့လူတွေနဲ့
 
 - **Demo:** https://nwayoobazaar.netlify.app
 - **Repo:** https://github.com/sandarma/Nway-Oo-Bazaar
-- **Screenshot:** 
 
 ![Home Page](/blog/sandarma/homepage.png)
 
