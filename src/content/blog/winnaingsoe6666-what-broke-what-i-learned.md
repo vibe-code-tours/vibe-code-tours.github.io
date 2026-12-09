@@ -6,7 +6,7 @@ date: 2026-12-09
 language: my
 demo: https://share-shelf-ashen.vercel.app
 repo: https://github.com/winnaingsoe6666/ShareShelf
-tags: [claude-code, tdd, sdd, debugging, mcp]
+tags: [vibecode, claude-code, sdd, tdd, mcp]
 ---
 
 ## ၁။ Plan ကနေ Spec ဆီ ပြောင်းလဲလာတဲ့ AI VibeCode Workflow
