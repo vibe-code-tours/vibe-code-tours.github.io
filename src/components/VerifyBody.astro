@@ -92,13 +92,6 @@ const profileHref = entry
       {m.teamProject && <span class={CHIP}>✓ {s.mTeam}</span>}
       {m.demoDay && <span class={CHIP}>✓ {s.mDemo}</span>}
     </div>
-    {
-      m.personalTitle && (
-        <p class="mt-4 text-sm text-gray-400">
-          {s.mPersonal}: <span class="text-gray-200">{m.personalTitle}</span>
-        </p>
-      )
-    }
   </div>
 
   {
@@ -108,7 +101,6 @@ const profileHref = entry
         <ul class="mt-3 space-y-3">
           {personalCard && (
             <li>
-              <p class="font-mono text-xs text-gray-500">Personal project</p>
               <p class="text-sm text-gray-200">{personalCard.title}</p>
               <div class="mt-1 flex flex-wrap gap-3 text-sm">
                 {personalCard.repo_url && (
