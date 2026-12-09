@@ -29,22 +29,14 @@ certs:
   ai_fluency_for_creative_work: https://academy.claude.com/verify/c75e8a8677d549dcd01c4c58430fc185
   ai_fluency_for_nonprofits: https://academy.claude.com/verify/268e002baba08a08b06b5e408e75edcb
   introduction_to_claude_tag: https://academy.claude.com/verify/5400517ec4724c86431c4867ab47c20c
-  git_essential_training: https://www.linkedin.com/learning/certificates/721bf0ba8e4dbf1520157d28c695963f3fa92ea466b627b7c116fc699c79e799?trk=share_certificate
+   git_essential_training: https://www.linkedin.com/learning/certificates/721bf0ba8e4dbf1520157d28c695963f3fa92ea466b627b7c116fc699c79e799?trk=share_certificate
+   linkedin_learning_advanced: https://www.linkedin.com/learning/certificates/bafc807e35068e6f471b9941c43154cae6d199ee9efa9cad7ed9a70c7ff76d9f?trk=share_certificate
 
-# Git-related certs (optional, commented out — not yet earned):
-# github_foundations: https://www.credly.com/badges/github-foundations
-# git_essential_training: https://www.linkedin.com/learning/git-essential-training
-
-# ============ Course progress (comments only, no build impact) ============
-# 18/22 courses completed.
-# progress: 82 %
-# what_course_still_needs?
-# Teaching AI Fluency                   : https://anthropic.skilljar.com/teaching-ai-fluency
-# AI Fluency for nonprofits             : https://anthropic.skilljar.com/ai-fluency-for-nonprofits
-# AI Fluency for pK-12 Educators (2 courses) : https://anthropic.skilljar.com/path/ai-fluency-for-pk-12-educators
 ---
-IT 工程師｜SAP ERP 與 MES 系統支援｜自動化流程與跨國資料視覺化｜RPA 與 AI 工具愛好者｜n8n 開發者
-Right now, I am exploring the boundaries of AI-assisted software engineering (vibe-coding).
+**IT Systems & Delivery Lead** | Enterprise ERP/MES Transformation & Cross-Border Business Intelligence<br>
+**IT 專案與系統交付工程師**｜企業級 ERP/MES 數位轉型・跨國商業數據洞察（BI）與自動化架構<br><br>
+Bridging technical execution with business strategy—driving workflow automation (n8n, RPA) and pioneering AI-assisted software delivery (vibe-coding) to accelerate project outcomes.<br>
+致力於串聯技術開發與商業策略——透過 n8n、RPA 自動化流程重塑營運效率，並積極實踐 AI 輔助軟體工程（Vibe-Coding），加速專案落地與產品交付。
 ---
 
 
