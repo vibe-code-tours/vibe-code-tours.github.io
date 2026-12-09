@@ -1,4 +1,3 @@
-
 ---
 title: "My Vibe Code Journey"
 github: "sandar577"
