@@ -26,6 +26,10 @@ certs:
   ai_fluency_for_builders: https://verify.skilljar.com/c/nin9gsifp3eg
   ai_fluency_for_educators: https://verify.skilljar.com/c/izff4qvmrgc2
   ai_fluency_for_students: https://verify.skilljar.com/c/cqgeyrsxq3rb
+  ai_fluency_for_creative_work: https://academy.claude.com/verify/c75e8a8677d549dcd01c4c58430fc185
+  ai_fluency_for_nonprofits: https://academy.claude.com/verify/268e002baba08a08b06b5e408e75edcb
+  introduction_to_claude_tag: https://academy.claude.com/verify/5400517ec4724c86431c4867ab47c20c
+  git_essential_training: https://www.linkedin.com/learning/certificates/721bf0ba8e4dbf1520157d28c695963f3fa92ea466b627b7c116fc699c79e799?trk=share_certificate
 
 # Git-related certs (optional, commented out — not yet earned):
 # github_foundations: https://www.credly.com/badges/github-foundations
