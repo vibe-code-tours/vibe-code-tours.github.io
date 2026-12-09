@@ -1,11 +1,11 @@
 ---
-title: "Wint's Vibe Code Journey"
-github: "Wint-Theingi-Aung"
+title: "My Vibe Code Journey"
+github: Wint-Theingi-Aung
 cohort: 1
-date: "2026-12-06"
-language: "en"
-demo: "https://ubuntu-localization.vercel.app/"
-repo: "https://github.com/Wint-Theingi-Aung/ubuntu-localization"
+date: 2026-12-06
+language: en
+demo: https://ubuntu-localization.vercel.app/
+repo: https://github.com/Wint-Theingi-Aung/ubuntu-localization
 tags: [vibecode, journey]
 ---
 
@@ -50,7 +50,7 @@ AI-generated documentation was not always accurate. I still had to check the con
 The main achievement I want to share is **ubuntu-localization**. The project makes it easier to translate Ubuntu `.po` files into Myanmar languages, including Myanmar (my), Shan (shn), Mon (mnw), and S'gaw Karen (ksw). It also preserves important parts of translation strings, such as placeholders and format specifiers, so translated text does not break the software.
 
 - **Demo:** [https://ubuntu-localization.vercel.app/](https://ubuntu-localization.vercel.app/)
-- **Repo:** [https://github.com/Wint-Theingi-Aung/ubuntu-localization](https://github.com/Wint-Theingi-Aung/ubuntu-localization)
+- **Repository:** [https://github.com/Wint-Theingi-Aung/ubuntu-localization](https://github.com/Wint-Theingi-Aung/ubuntu-localization)
 
 ### Screenshots
 

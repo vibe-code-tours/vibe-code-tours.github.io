@@ -23,7 +23,10 @@
     "gallery": "ပရောဂျက်ပြခန်း",
     "projects": "ပရောဂျက်များ",
     "blog": "Blog",
-    "resources": "အရင်းအမြစ်များ"
+    "resources": "အရင်းအမြစ်များ",
+    "community": "အဖွဲ့အစည်း",
+    "personalProjects": "ပုဂ္ဂိုလ်ရေးပရောဂျက်များ",
+    "teamProjects": "အဖွဲ့ပရောဂျက်များ"
   },
   "footer": {
     "rights": "© 2026 Vibe Code Tours",
@@ -629,6 +632,7 @@
     "mTeam": "အဖွဲ့လိုက်စီမံကိန်း",
     "mDemo": "Demo Day",
     "anthropicCerts": "Anthropic Claude အောင်လက်မှတ်များ",
+    "otherCerts": "အခြား အောင်လက်မှတ်များ",
     "issued": "Cohort 1 · 2026",
     "download": "အောင်လက်မှတ်",
     "backToProfile": "ပရိုဖိုင်ကြည့်ရန်",
