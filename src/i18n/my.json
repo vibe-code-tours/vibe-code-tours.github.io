@@ -24,7 +24,9 @@
     "projects": "ပရောဂျက်များ",
     "blog": "Blog",
     "resources": "အရင်းအမြစ်များ",
-    "community": "အဖွဲ့အစည်း"
+    "community": "အဖွဲ့အစည်း",
+    "personalProjects": "ပုဂ္ဂိုလ်ရေးပရောဂျက်များ",
+    "teamProjects": "အဖွဲ့ပရောဂျက်များ"
   },
   "footer": {
     "rights": "© 2026 Vibe Code Tours",
