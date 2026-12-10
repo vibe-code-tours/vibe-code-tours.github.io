@@ -15,7 +15,6 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import yaml from "js-yaml";
 import QRCode from "qrcode";
 import {
   certMilestones,
