@@ -59,7 +59,10 @@ tags: [vibecode, journey]
 
 - **Demo:** https://trip-planner-mu-taupe.vercel.app/
 - **Repo:** https://github.com/susandarlin/trip_planner
-- **Screenshot:** <!-- ပုံကို public/blog/<github>/ ထဲထည့်ပြီး ![alt text](/blog/<github>/file.png) လို့ Markdown နဲ့ရေးပါ -->
+- **Screenshot:** 
+  - ![DefaultView](/blog/susandarlin/screenshot-default-view.png)
+  - ![SampleData](/blog/susandarlin/screenshot-sample-data.png)
+  - ![DailyPlan](/blog/susandarlin/screenshot-daily-plan.png)
 
 ## ၄။ ဘာတွေ သိခဲ့လဲ (Toolbox)
 
