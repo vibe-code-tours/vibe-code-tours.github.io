@@ -3,7 +3,7 @@ title: "VibeCode Tour ခရီးစဉ်နှင့် Student Coding Stress
 cohort: 1
 language: my
 date: 2026-12-10
-github: your-github-handle
+github: mshninwuttyi
 tags: [vibecode-tour, beginner, env-vars, git, stress-tracker]
 demo: https://student-coding-stress-tracker.vercel.app/
 repo: https://github.com/mshninwuttyi/student-coding-stress-tracker
