@@ -21,48 +21,26 @@ tags: [vibecode, journey]
 
 ### အခက်အခဲ (၁): Unfamiliar with Vibe Coding Workflow
 
-- **ဘာဖြစ်လဲ:**
-  - Vibe Coding workflow ကို အရင်က မရင်းနှီးခဲ့ပါဘူး။
-  - AI Agent ကို ဘယ်လို instruction ပေးရမလဲ၊ ဘယ်လို task တွေ ခွဲပေးရမလဲဆိုတာ နားလည်ဖို့ ခက်ခဲခဲ့ပါတယ်။
-  - ကိုယ်တိုင် code ရေးတာနဲ့ AI ကို အသုံးပြုပြီး development လုပ်တာကြားမှာ အတွေ့အကြုံကွာခြားမှု ရှိခဲ့ပါတယ်။
-- **ဘယ်လို debug လုပ်လဲ:**
-  - AI Agent ရဲ့ output တွေကို သေချာပြန်စစ်ဆေးခဲ့ပါတယ်။
-  - မရှင်းတဲ့အပိုင်းတွေကို ထပ်မေးပြီး နားလည်အောင် ကြိုးစားခဲ့ပါတယ်။
-  - Development workflow ကို အဆင့်လိုက် လေ့လာခဲ့ပါတယ်။
-- **ဘယ်လို ကျော်ခဲ့လဲ:**
-  - Task တွေကို အသေးစားအပိုင်းလေးတွေ ခွဲပြီး AI ကို instruction ပေးခဲ့ပါတယ်။
-  - AI ရေးပေးတဲ့ code ကို ကိုယ်တိုင်နားလည်အောင် လေ့လာခဲ့ပါတယ်။
-  - Practice လုပ်ရင်း Vibe Coding workflow ကို ပိုနားလည်လာခဲ့ပါတယ်။
-- **ဘာတွေ မအောင်မြင်ခဲ့လဲ:**
-  - AI ကို instruction ပေးတဲ့အခါ တစ်ခါတလေ လိုချင်တဲ့ result မရခဲ့ပါဘူး။
-  - AI ရဲ့ output ကို အပြည့်အဝ နားမလည်ဘဲ အသုံးပြုမိတာတွေလည်း ရှိခဲ့ပါတယ်။
-
+- **ဘာဖြစ်လဲ:** Vibe Coding workflow ကို အရင်က မရင်းနှီးခဲ့ပါဘူး။ AI Agent ကို ဘယ်လို instruction ပေးရမလဲ၊ ဘယ်လို task တွေ ခွဲပေးရမလဲဆိုတာ နားလည်ဖို့ ခက်ခဲခဲ့ပါတယ်။ ကိုယ်တိုင် code ရေးတာနဲ့ AI ကို အသုံးပြုပြီး development လုပ်တာကြားမှာ အတွေ့အကြုံကွာခြားမှု ရှိခဲ့ပါတယ်။
+- **ဘယ်လို debug လုပ်လဲ:** AI Agent ရဲ့ output တွေကို သေချာပြန်စစ်ဆေးခဲ့ပါတယ်။ မရှင်းတဲ့အပိုင်းတွေကို ထပ်မေးပြီး နားလည်အောင် ကြိုးစားခဲ့ပါတယ်။ Development workflow ကို အဆင့်လိုက် လေ့လာခဲ့ပါတယ်။
+- **ဘယ်လို ကျော်ခဲ့လဲ:** Task တွေကို အသေးစားအပိုင်းလေးတွေ ခွဲပြီး AI ကို instruction ပေးခဲ့ပါတယ်။ AI ရေးပေးတဲ့ code ကို ကိုယ်တိုင်နားလည်အောင် လေ့လာခဲ့ပါတယ်။ Practice လုပ်ရင်း Vibe Coding workflow ကို ပိုနားလည်လာခဲ့ပါတယ်။
+- **ဘာတွေ မအောင်မြင်ခဲ့လဲ:** AI ကို instruction ပေးတဲ့အခါ တစ်ခါတလေ လိုချင်တဲ့ result မရခဲ့ပါဘူး။ AI ရဲ့ output ကို အပြည့်အဝ နားမလည်ဘဲ အသုံးပြုမိတာတွေလည်း ရှိခဲ့ပါတယ်။
+- 
 ### အခက်အခဲ (၂): AI Agent Setup and Terminal Usage
 
-- **ဘာဖြစ်လဲ:**
-  - AI Coding Agent တွေကို setup လုပ်ပြီး အသုံးပြုရာမှာ အခက်အခဲရှိခဲ့ပါတယ်။
-  - အရင်က Terminal ထဲမှာ AI tools တွေကို အသုံးပြုတဲ့ အတွေ့အကြုံ မရှိခဲ့ပါဘူး။
-  - Agent ကို ဘယ်လို configure လုပ်ရမလဲ၊ ဘယ်လိုအသုံးချရမလဲဆိုတာ မရင်းနှီးခဲ့ပါဘူး။
-- **ဘယ်လို debug လုပ်လဲ:**
-  - Setup instructions တွေကို ပြန်လေ့လာခဲ့ပါတယ်။
-  - Error တွေကို AI နဲ့ ဆွေးနွေးပြီး ဖြေရှင်းဖို့ ကြိုးစားခဲ့ပါတယ်။
-  - Configuration နဲ့ command တွေကို တစ်ဆင့်ချင်း စမ်းခဲ့ပါတယ်။
-- **ဘယ်လို ကျော်ခဲ့လဲ:**
-  - AI Agent setup process ကို အဆင့်လိုက် လေ့လာခဲ့ပါတယ်။
-  - Terminal commands တွေကို စမ်းအသုံးပြုခဲ့ပါတယ်။
-  - AI tools တွေကို development workflow ထဲမှာ ဘယ်လိုအသုံးပြုရမလဲဆိုတာ လေ့လာခဲ့ပါတယ်။
-- **ဘာတွေ မအောင်မြင်ခဲ့လဲ:**
-  - AI Agent ကို အပြည့်အဝ ယုံကြည်စိတ်ချစွာ အသုံးပြုနိုင်တဲ့ အဆင့်ကို မရောက်သေးပါဘူး။
-  - Terminal-based AI development workflow မှာ ပိုလေ့ကျင့်ဖို့ လိုနေပါသေးတယ်။
+- **ဘာဖြစ်လဲ:** AI Coding Agent တွေကို setup လုပ်ပြီး အသုံးပြုရာမှာ အခက်အခဲရှိခဲ့ပါတယ်။ အရင်က Terminal ထဲမှာ AI tools တွေကို အသုံးပြုတဲ့ အတွေ့အကြုံ မရှိခဲ့ပါဘူး။ Agent ကို ဘယ်လို configure လုပ်ရမလဲ၊ ဘယ်လိုအသုံးချရမလဲဆိုတာ မရင်းနှီးခဲ့ပါဘူး။
+- **ဘယ်လို debug လုပ်လဲ:** Setup instructions တွေကို ပြန်လေ့လာခဲ့ပါတယ်။ Error တွေကို AI နဲ့ ဆွေးနွေးပြီး ဖြေရှင်းဖို့ ကြိုးစားခဲ့ပါတယ်။ Configuration နဲ့ command တွေကို တစ်ဆင့်ချင်း စမ်းခဲ့ပါတယ်။
+- **ဘယ်လို ကျော်ခဲ့လဲ:** AI Agent setup process ကို အဆင့်လိုက် လေ့လာခဲ့ပါတယ်။ Terminal commands တွေကို စမ်းအသုံးပြုခဲ့ပါတယ်။ AI tools တွေကို development workflow ထဲမှာ ဘယ်လိုအသုံးပြုရမလဲဆိုတာ လေ့လာခဲ့ပါတယ်။
+- **ဘာတွေ မအောင်မြင်ခဲ့လဲ:** AI Agent ကို အပြည့်အဝ ယုံကြည်စိတ်ချစွာ အသုံးပြုနိုင်တဲ့ အဆင့်ကို မရောက်သေးပါဘူး။ Terminal-based AI development workflow မှာ ပိုလေ့ကျင့်ဖို့ လိုနေပါသေးတယ်။
 
 ## ၃။ အောင်မြင်မှု
 
 - **Demo:** https://trip-planner-mu-taupe.vercel.app/
 - **Repo:** https://github.com/susandarlin/trip_planner
-- **Screenshot:** 
-  - ![DefaultView](/blog/susandarlin/screenshot-default-view.png)
-  - ![SampleData](/blog/susandarlin/screenshot-sample-data.png)
-  - ![DailyPlan](/blog/susandarlin/screenshot-daily-plan.png)
+- **Screenshot:**
+![DefaultView](/blog/susandarlin/screenshot-default-view.png)
+![SampleData](/blog/susandarlin/screenshot-sample-data.png)
+![DailyPlan](/blog/susandarlin/screenshot-daily-plan.png)
 
 ## ၄။ ဘာတွေ သိခဲ့လဲ (Toolbox)
 
@@ -89,12 +67,6 @@ tags: [vibecode, journey]
 
 ## ၅။ ရှေ့ဆက်
 
-- **မသိသေးတာ:**
-  - AI Agent တွေကို ပိုမိုထိရောက်စွာ အသုံးပြုနည်း။
-  - AI ရေးပေးတဲ့ Code တွေရဲ့ Quality နဲ့ Security ကို ဘယ်လိုစစ်ဆေးရမလဲ။
-  - AI-generated code ကို ယုံကြည်စိတ်ချစွာ Production မှာ အသုံးပြုနိုင်ဖို့ ဘယ်လိုစစ်ဆေးရမလဲ။
-- **နောက်ထပ် လုပ်ချင်တာ:**
-  - Vibe Coding workflow ကို ပိုကျွမ်းကျင်အောင် လေ့ကျင့်ချင်ပါတယ်။
-  - Terminal-based AI Agent တွေကို ကိုယ်တိုင် ယုံကြည်မှုရှိရှိ အသုံးပြုနိုင်ချင်ပါတယ်။
-  - MCP, Skills နဲ့ AI Router တွေကို လက်တွေ့ Project တွေမှာ ပိုအသုံးချချင်ပါတယ်။
+- **မသိသေးတာ:** AI Agent တွေကို ပိုမိုထိရောက်စွာ အသုံးပြုနည်း။ AI ရေးပေးတဲ့ Code တွေရဲ့ Quality နဲ့ Security ကို ဘယ်လိုစစ်ဆေးရမလဲ။ AI-generated code ကို ယုံကြည်စိတ်ချစွာ Production မှာ အသုံးပြုနိုင်ဖို့ ဘယ်လိုစစ်ဆေးရမလဲ။
+- **နောက်ထပ် လုပ်ချင်တာ:** Vibe Coding workflow ကို ပိုကျွမ်းကျင်အောင် လေ့ကျင့်ချင်ပါတယ်။ Terminal-based AI Agent တွေကို ကိုယ်တိုင် ယုံကြည်မှုရှိရှိ အသုံးပြုနိုင်ချင်ပါတယ်။ MCP, Skills နဲ့ AI Router တွေကို လက်တွေ့ Project တွေမှာ ပိုအသုံးချချင်ပါတယ်။
 - **နောက်လူတွေကို အကြံ ၁ ခု:** Cohort 1 ရဲ့ Previous Sessions နဲ့ Learning History တွေကို ကြိုတင်လေ့လာထားမယ်ဆိုရင် ပိုမိုထိရောက်တဲ့ Learning Journey တစ်ခု ဖြစ်မယ်လို့ ထင်ပါတယ်။
