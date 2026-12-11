@@ -21,7 +21,12 @@
     "builders": "Builders",
     "cohort1": "Cohort 1",
     "gallery": "Gallery",
-    "projects": "Projects"
+    "projects": "Projects",
+    "blog": "Blog",
+    "resources": "Resources",
+    "community": "Community",
+    "personalProjects": "Personal projects",
+    "teamProjects": "Team projects"
   },
   "footer": {
     "rights": "© 2026 Vibe Code Tours",
@@ -210,7 +215,7 @@
       },
       {
         "q": "Do I get a certificate?",
-        "a": "Finish the Tour and find out. We don't lead with a certificate — a PDF isn't why you came. But complete the journey and there's a hidden gem waiting at the end for those who make it through. Along the way you also earn the things that actually carry weight: a public PR on the Tour Repo (your portfolio), a demo day recording (your work, shareable), and a reference letter on request. The gem is the reward; the work is the proof."
+        "a": "Yes — finish Chapter 8 and you'll find one. We still don't lead with it: a PDF isn't why you came. Pass ch-8 and your certificate appears on your builder card — download it, and anyone can check it's real at vibecode.tours/verify/<your-name>. Along the way you also earn the things that actually carry weight: a public PR on the Tour Repo (your portfolio), a demo day recording (your work, shareable), and a reference letter on request. The certificate marks the finish line; the work is the proof."
       },
       {
         "q": "Can I join from outside Myanmar?",
@@ -465,8 +470,12 @@
     "heading": "Project Gallery",
     "intro": "What builders shipped. Click any project to view its slides.",
     "searchPlaceholder": "Search projects…",
+    "sortLabel": "Sort",
+    "sortChapter": "Chapter",
+    "sortAz": "A–Z",
     "allTypes": "All",
     "anyStack": "Any stack",
+    "anyTeam": "Any team",
     "noMatches": "No matches.",
     "empty": "No projects yet — check back soon.",
     "countUnit": "projects",
@@ -475,6 +484,7 @@
     "liveBtn": "Live site ↗",
     "repoBtn": "Repo ↗",
     "slidesBtn": "Open slides ↗",
+    "shotAlt": "Screenshot",
     "types": {
       "web-app": "Web app",
       "cli": "CLI",
@@ -559,6 +569,9 @@
     "heading": "Team Projects",
     "intro": "Twenty teams, twenty demos. Click any team to watch.",
     "searchPlaceholder": "Search teams…",
+    "sortLabel": "Sort",
+    "sortTeam": "Team #",
+    "sortAz": "A–Z",
     "allTypes": "All",
     "allStatus": "All",
     "statusLive": "Live",
@@ -585,5 +598,45 @@
       "library": "Library",
       "other": "Other"
     }
+  },
+  "blog": {
+    "label": "Blog",
+    "heading": "Student Blog",
+    "intro": "Journeys written by builders. Each post links to its author's card on the cohort roster.",
+    "all": "All",
+    "empty": "No posts yet.",
+    "by": "By",
+    "guideLink": "How to write a post",
+    "backToBlog": "← Back to blog"
+  },
+  "resources": {
+    "heading": "Resources & Downloads",
+    "intro": "Chapter slides, ops decks, topic decks, and guide PDFs — view in the browser or download.",
+    "catChapters": "Chapters",
+    "catOps": "Ops Decks",
+    "catTopics": "Topic Decks",
+    "catGuides": "Guides",
+    "view": "View",
+    "download": "Download",
+    "en": "EN",
+    "my": "MY",
+    "html": "HTML",
+    "pdf": "PDF",
+    "slidesHeading": "Slides"
+  },
+  "certificates": {
+    "verifyHeading": "Certificate Verification",
+    "milestonesHeading": "Milestones",
+    "mChapters": "Chapters 0–8",
+    "mPersonal": "Personal Project",
+    "mTeam": "Team Project",
+    "mDemo": "Demo Day",
+    "anthropicCerts": "Anthropic Claude Certifications",
+    "otherCerts": "Other certifications",
+    "issued": "Cohort 1 · 2026",
+    "download": "Certificate",
+    "backToProfile": "View profile",
+    "notEligible": "No certificate here.",
+    "pdfLink": "Download PDF"
   }
 }
