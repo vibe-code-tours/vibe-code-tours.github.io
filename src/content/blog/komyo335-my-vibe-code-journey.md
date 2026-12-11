@@ -2,7 +2,7 @@
 title: "A Journey of Doing, Learning and Building"
 github: komyo335
 cohort: 1
-date: 2026-12-9
+date: 2026-12-11
 language: en # my / en
 demo: https://m-pro-dusky.vercel.app/
 repo: https://github.com/komyo335/M-Pro
