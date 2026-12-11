@@ -1,6 +1,6 @@
 ---
 title: "MileFisher's VibeCode Journey"
-github: milefisher
+github: MileFisher
 cohort: 1
 date: 2026-12-11
 language: my 
