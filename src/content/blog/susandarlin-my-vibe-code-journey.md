@@ -6,7 +6,7 @@ date: 2026-12-11
 language: my
 demo: https://github.com/susandarlin/trip_planner
 repo: https://trip-planner-mu-taupe.vercel.app
-tags: [vibecode, journey]
+tags: [vibecode, journey, mcp]
 ---
 
 ## ၁။ အစ
