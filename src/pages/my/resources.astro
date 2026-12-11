@@ -1,0 +1,10 @@
+---
+import Base from "../../layouts/Base.astro";
+import ResourcesBody from "../../components/ResourcesBody.astro";
+import { t } from "../../i18n/utils";
+const s = t("my").resources;
+---
+
+<Base title={`${s.heading} — Vibe Code Tours`} description={s.intro}>
+  <ResourcesBody />
+</Base>
