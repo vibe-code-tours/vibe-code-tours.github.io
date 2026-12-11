@@ -6,7 +6,7 @@ date: 2026-12-11
 language: my
 demo: https://github.com/susandarlin/trip_planner
 repo: https://trip-planner-mu-taupe.vercel.app
-tags: [vibecode, journey, mcp]
+tags: [vibecode, journey, mcp, skill]
 ---
 
 ## ၁။ အစ
@@ -25,7 +25,7 @@ tags: [vibecode, journey, mcp]
 - **ဘယ်လို debug လုပ်လဲ:** AI Agent ရဲ့ output တွေကို သေချာပြန်စစ်ဆေးခဲ့ပါတယ်။ မရှင်းတဲ့အပိုင်းတွေကို ထပ်မေးပြီး နားလည်အောင် ကြိုးစားခဲ့ပါတယ်။ Development workflow ကို အဆင့်လိုက် လေ့လာခဲ့ပါတယ်။
 - **ဘယ်လို ကျော်ခဲ့လဲ:** Task တွေကို အသေးစားအပိုင်းလေးတွေ ခွဲပြီး AI ကို instruction ပေးခဲ့ပါတယ်။ AI ရေးပေးတဲ့ code ကို ကိုယ်တိုင်နားလည်အောင် လေ့လာခဲ့ပါတယ်။ Practice လုပ်ရင်း Vibe Coding workflow ကို ပိုနားလည်လာခဲ့ပါတယ်။
 - **ဘာတွေ မအောင်မြင်ခဲ့လဲ:** AI ကို instruction ပေးတဲ့အခါ တစ်ခါတလေ လိုချင်တဲ့ result မရခဲ့ပါဘူး။ AI ရဲ့ output ကို အပြည့်အဝ နားမလည်ဘဲ အသုံးပြုမိတာတွေလည်း ရှိခဲ့ပါတယ်။
-- 
+
 ### အခက်အခဲ (၂): AI Agent Setup and Terminal Usage
 
 - **ဘာဖြစ်လဲ:** AI Coding Agent တွေကို setup လုပ်ပြီး အသုံးပြုရာမှာ အခက်အခဲရှိခဲ့ပါတယ်။ အရင်က Terminal ထဲမှာ AI tools တွေကို အသုံးပြုတဲ့ အတွေ့အကြုံ မရှိခဲ့ပါဘူး။ Agent ကို ဘယ်လို configure လုပ်ရမလဲ၊ ဘယ်လိုအသုံးချရမလဲဆိုတာ မရင်းနှီးခဲ့ပါဘူး။
