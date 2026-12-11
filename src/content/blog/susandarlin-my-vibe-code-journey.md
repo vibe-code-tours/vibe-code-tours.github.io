@@ -1,5 +1,5 @@
 ---
-title: My Vibe Code Journey
+title: "My Vibe Code Journey"
 github: susandarlin
 cohort: 1
 date: 2026-12-11
