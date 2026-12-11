@@ -37,8 +37,7 @@ tags: [vibecode, journey]
 
 - **Demo:** https://trip-planner-mu-taupe.vercel.app/
 - **Repo:** https://github.com/susandarlin/trip_planner
-- **Screenshot:**
-![DefaultView](/blog/susandarlin/screenshot-default-view.png)
+- **Screenshot:** ![DefaultView](/blog/susandarlin/screenshot-default-view.png)
 ![SampleData](/blog/susandarlin/screenshot-sample-data.png)
 ![DailyPlan](/blog/susandarlin/screenshot-daily-plan.png)
 
