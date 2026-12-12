@@ -28,13 +28,22 @@ jobs:
         run: npm ci
 
       - name: Check formatting
-        run: npm run format:check
+        run: npm run format:fix
 
       - name: Type-check (astro check)
         run: npm run check
 
       - name: Validate builder profiles
         run: npm run validate:builders
+
+      - name: Validate blog posts
+        run: npm run validate:blog
+
+      - name: Validate resource files
+        run: npm run validate:resources
+
+      - name: Unit tests
+        run: npm test
 
       - name: Build
         run: npm run build

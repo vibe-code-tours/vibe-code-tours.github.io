@@ -3,14 +3,23 @@ name: Win Naing Soe
 github: winnaingsoe6666
 cohort: 1
 role: builder
-skills: ["JavaScript", "Java", "Python", "Claude Code"]
-x: winnaingsoe
-linkedin: winnaigsoe
-website: winnaingsoe.dev.io
+skills: [ "Java", "Python", "Automation", "Microservices", "Cloud"]
+x: winnaingso91457
+linkedin: win-naing-soe
+website: https://win-backend-developer.vercel.app
+certs:
+  claude_101: https://verify.skilljar.com/c/5wysaarxqp7s
+  claude_code_101: https://verify.skilljar.com/c/xgfkiaqpzzer
+  agent_skills_intro: https://verify.skilljar.com/c/uduetgesyxw6
+  subagents_intro: https://verify.skilljar.com/c/m2iwesgjvaxa
+  mcp_intro: https://verify.skilljar.com/c/hfmda9sih4oc
+  claude_code_in_action: https://verify.skilljar.com/c/oxnt5x2sdifo
+  claude_platform_101: https://verify.skilljar.com/c/fszbgt7pa8ji
+  building_claude_api: https://verify.skilljar.com/c/74m8xcsm7w3m
+  mcp_advanced: https://verify.skilljar.com/c/qeernwoq5k5y
 ---
 
-Hi! I'm learning to vibe-code with AI. My goal is to build and ship something
-real by Demo Day. Excited to be part of the Tour.
+Mastering AI workflows. I leverage my cloud and backend experience to ship fast and build in public!
 
 <!--
 HOW TO ADD YOURSELF:
