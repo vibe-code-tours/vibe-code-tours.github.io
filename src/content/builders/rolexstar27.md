@@ -13,6 +13,7 @@ certs:
   subagents_intro: https://verify.skilljar.com/c/b9yynz5tt4w9
   claude-code-in-action: https://verify.skilljar.com/c/y6t2cnuqi5e8
   mcp_intro: https://verify.skilljar.com/c/s7d6wx7ghgcy
+
 ---
 
 Hi! I'm learning to vibe-code with AI. My goal is to build and ship something
