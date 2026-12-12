@@ -5,6 +5,7 @@ const locale: Locale = getLocale(Astro.url.pathname);
 const s = t(locale);
 
 const links = [
+  { href: "/blog", label: s.nav.blog, enOnly: true },
   { href: "/legal/terms", label: s.footer.terms },
   { href: "/legal/code-of-conduct", label: s.footer.coc },
   { href: "/legal/privacy", label: s.footer.privacy },
@@ -27,7 +28,7 @@ const links = [
           links.map((item) => (
             <li>
               <a
-                href={localizedPath(item.href, locale)}
+                href={localizedPath(item.href, item.enOnly ? "en" : locale)}
                 class="text-gray-500 no-underline hover:text-accent-500"
               >
                 {item.label}
