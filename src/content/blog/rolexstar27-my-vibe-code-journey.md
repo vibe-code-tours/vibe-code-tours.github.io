@@ -48,11 +48,11 @@ Project ကို တည်ဆောက်တဲ့အခါ AI ကို အက
 - **Demo:** https://konesonesine.netlify.app/
 - **Repo:** https://github.com/vibe-code-tours/team-20-app
 
-![Event Page](/blog/rolexstar27/Event.png)
+![Event Page](/blog/rolexstar27/Event.PNG)
 
-![Menu Page](/blog/rolexstar27/Menu.png)
+![Menu Page](/blog/rolexstar27/Menu.PNG)
 
-![Order Page](/blog/rolexstar27/Order-tracking.png)
+![Order Page](/blog/rolexstar27/Order-tracking.PNG)
 
 ## ၄။ ဘာတွေ သိခဲ့လဲ (Toolbox)
 
