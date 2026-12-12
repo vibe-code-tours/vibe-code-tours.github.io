@@ -2203,8 +2203,8 @@
     "type": "web-app",
     "stack": [
       "JavaScript",
-      "Shell",
-      "CSS"
+      "HTML",
+      "Shell"
     ],
     "chapter": 6,
     "team": 10
