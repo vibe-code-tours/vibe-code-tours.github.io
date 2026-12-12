@@ -39,7 +39,7 @@ Team-15 (`ReVive` project) မှာ အဖွဲ့သားတွေ အတူ
 
 - **Demo:** https://mmbalance.vercel.app
 - **Repo:** https://github.com/naitar/income-expense-app
-- **Screenshot:** ![MM Balance App Screenshot](/blog/naitar/mmbalance.png)
+- **Screenshot:** ![MM Balance App Screenshot]
 
 နေ့စဉ် ဝင်ငွေနဲ့ ထွက်ငွေ စာရင်းတွေကို မြန်မာဘာသာစကားနဲ့ လွယ်ကူရိုးရှင်းစွာ မှတ်တမ်းတင်နိုင်ဖို့ **MM Balance** ဆိုတဲ့ Personal Income & Expense Tracker Web App လေးကို ဖန်တီးခဲ့ပါတယ်။ React၊ Vite၊ Tailwind CSS v4၊ TanStack Query နဲ့ Supabase တို့ကို အသုံးပြုပြီး တည်ဆောက်ထားတာ ဖြစ်ပါတယ်။ ဒီ project မှာ code တွေကို လက်နဲ့ အစအဆုံး ရေးတာထက် Claude Code ရဲ့ custom skills တွေ၊ subagents တွေနဲ့ MCP integration တွေကို စနစ်တကျ ချိတ်ဆက်ပြီး database schema တည်ဆောက်တာကနေ Vercel ပေါ် deploy တင်တဲ့အထိ လက်တွေ့ အသုံးချနိုင်ခဲ့ပါတယ်။
 
