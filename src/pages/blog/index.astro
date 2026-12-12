@@ -1,0 +1,10 @@
+---
+import Base from "../../layouts/Base.astro";
+import BlogBody from "../../components/BlogBody.astro";
+import { t } from "../../i18n/utils";
+const s = t("en").blog;
+---
+
+<Base title={`${s.heading} — Vibe Code Tours`} description={s.intro}>
+  <BlogBody />
+</Base>

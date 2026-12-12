@@ -1,0 +1,128 @@
+---
+import Base from "../../layouts/Base.astro";
+---
+
+<Base
+  title="Writing a Blog Post — Vibe Code Tours"
+  description="How to write and submit a blog post."
+>
+  <section
+    class="container-prose py-12 [&_a]:text-accent-500 [&_a]:underline [&_code]:rounded [&_code]:bg-white/5 [&_code]:px-1 [&_code]:font-mono [&_code]:text-[0.9em] [&_h2]:mt-10 [&_h2]:text-2xl [&_h3]:mt-6 [&_h3]:text-xl [&_li]:mt-2 [&_li]:text-gray-400 [&_p]:mt-3 [&_p]:text-gray-400 [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-6"
+  >
+    <h1 class="text-3xl font-extrabold sm:text-4xl">Writing a Blog Post</h1>
+    <p>
+      Use the template: <code>src/content/blog/_template.md</code>. Copy it to <code
+        >src/content/blog/&lt;your-github&gt;-&lt;slug&gt;.md</code
+      >.
+    </p>
+    <h2>Rules</h2>
+    <ul>
+      <li>
+        Your GitHub handle must match a builder card (<code
+          >src/content/builders/&lt;github&gt;.md</code
+        >) — add that first.
+      </li>
+      <li>
+        File name starts with your handle: <code>alice-my-journey.md</code>.
+      </li>
+      <li>
+        Frontmatter: <code>title</code> filled, <code>cohort</code> a number,
+        <code>language</code>
+        <code>my</code> or <code>en</code>,
+        <code>date</code> as <code>YYYY-MM-DD</code> (not the template value).
+      </li>
+      <li>
+        <code>github:</code> must copy the value from your builder card exactly (same
+        capitalization) — it drives your card's Blog link and the byline anchor.
+      </li>
+      <li>At least one <code>##</code> section in the body.</li>
+      <li>
+        800–1500 words (about 5–8 minutes). CI <strong>warns</strong> on short posts
+        — it does not fail the build.
+      </li>
+      <li>
+        Delete every <code>&lt;!-- --&gt;</code> comment and every <code
+          >**Field:**</code
+        > line you didn't fill.
+      </li>
+      <li>
+        No raw HTML. Markdown only (headings, lists, links, code blocks,
+        images).
+      </li>
+      <li>
+        No keys, tokens, passwords, or <code>.env</code> lines. Blur or remove screenshots
+        that show them.
+      </li>
+      <li>
+        Tags: 1–5, short, e.g. <code>[claude-code, mcp, debugging]</code>.
+      </li>
+      <li>Demo / repo must be <code>https://</code> links.</li>
+    </ul>
+    <h2>Images &amp; video</h2>
+    <ul>
+      <li>
+        <strong>Store images in the repo</strong> under
+        <code>public/blog/&lt;github&gt;/</code> — create the folder yourself (e.g.
+        <code>public/blog/alice/</code>). Lowercase filenames, one folder per
+        author, e.g. <code>my-journey-1.png</code>.
+      </li>
+      <li>
+        Reference them with an <strong>absolute path</strong> in Markdown:
+        <br />
+        <code>![debugging screen](/blog/alice/my-journey-1.png)</code>
+        <br />
+        Relative paths and <code>&lt;img&gt;</code> tags do not work here — the tag
+        would be rejected by CI anyway.
+      </li>
+      <li>
+        Write real <code>alt</code> text. Compress before committing: about 300&nbsp;KB
+        per screenshot, 4–6 images per post. PNG for screenshots, JPG/WebP for photos.
+      </li>
+      <li>
+        The no-secrets rule applies to pictures too: blur keys, tokens, browser
+        tabs, and other people's data. CI scans text, not pixels — you check
+        screenshots yourself.
+      </li>
+      <li>
+        <strong>Video: no embeds.</strong> iframes and raw HTML are rejected. Upload
+        to YouTube as <em>Unlisted</em> and link it in Markdown:
+        <code>[Watch the 4-min demo](https://youtu.be/…)</code>. The Vlog option
+        in the template follows the same rule.
+      </li>
+      <li>
+        Any <code>https://</code> image URL also works, but repo-stored files are
+        preferred — external links rot.
+      </li>
+    </ul>
+    <h2>PR checklist</h2>
+    <ul>
+      <li>☐ Builder card exists and matches your handle</li>
+      <li>
+        ☐ Filename <code>&lt;github&gt;-&lt;slug&gt;.md</code>, date filled
+      </li>
+      <li>☐ No secrets in text or screenshots</li>
+      <li>
+        ☐ Images in <code>public/blog/&lt;handle&gt;/</code>, alt text written,
+        files compressed
+      </li>
+      <li>☐ Video is an Unlisted YouTube link (no embed)</li>
+      <li>☐ All links open</li>
+      <li>
+        ☐ Read it once aloud; rewrite any AI-sounding parts in your own words
+      </li>
+    </ul>
+    <h2>CI</h2>
+    <p>
+      The PR runs <code>npm run validate:blog</code>. It fails on the structure,
+      identity, and secret rules above (word count is a warning), with the file
+      and reason. Fix and push again.
+    </p>
+    <h2>Flow</h2>
+    <p>
+      Fork → add post → open PR → maintainer review → approve → merge → post
+      appears on <code>/blog</code>, and your builder card on <code
+        >/cohort/1</code
+      > gains a <strong>Blog</strong> link.
+    </p>
+  </section>
+</Base>

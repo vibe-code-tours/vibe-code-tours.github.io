@@ -5,9 +5,10 @@ cohort: 1
 role: builder
 skills: ["JavaScript", "JQuery", "Vue", "UI/UX", "Photoshop"]
 linkedin: https://www.linkedin.com/in/haymarmaw/
+website: https://hmm-portfolio.vercel.app/
 certs:
-  claude_101: https://verify.skilljar.com/c/rgxh7gvkri6p
-  claude_code_101: https://verify.skilljar.com/c/y4gcwywepsvn
+  claude_101: rgxh7gvkri6p
+  claude_code_101: y4gcwywepsvn
   agent_skills_intro: https://verify.skilljar.com/c/a5gv4rcfbg96
   subagents_intro: https://verify.skilljar.com/c/b9yynz5tt4w9
   claude-code-in-action: https://verify.skilljar.com/c/y6t2cnuqi5e8
