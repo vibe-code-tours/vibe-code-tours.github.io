@@ -12,7 +12,7 @@ certs:
   claude_platform_101: https://verify.skilljar.com/c/gwmymrjk9cje
 ---
 
-I enjoy learning about software architecture, system design, and modern development practices. I also like building toy projects to apply what I learn and explore new technologies.
+I like building toy projects to apply what I learn and explore new technologies.
 
 <!--
 HOW TO ADD YOURSELF:

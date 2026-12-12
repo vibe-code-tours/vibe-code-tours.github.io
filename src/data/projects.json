@@ -85,31 +85,6 @@
     "team": 2
   },
   {
-    "github": "ammdevl",
-    "name": "ammdevl",
-    "title": "vibe-match",
-    "desc": "A tool for searching MCPs, SKILLs adn AGENTs for Vibe-Code Projects. Describe what you want --> Get what you need",
-    "repo_url": "https://github.com/ammdevl/vibe-match",
-    "live_url": "https://vibe-match-nine.vercel.app/",
-    "slides_raw": "https://raw.githubusercontent.com/ammdevl/vibe-match/main/slides/pitch.md",
-    "slides_base": "https://raw.githubusercontent.com/ammdevl/vibe-match/main/slides/",
-    "screenshot_url": "https://raw.githubusercontent.com/ammdevl/vibe-match/main/screenshots/01-landing.png",
-    "screenshots": [
-      "https://raw.githubusercontent.com/ammdevl/vibe-match/main/screenshots/01-landing.png",
-      "https://raw.githubusercontent.com/ammdevl/vibe-match/main/screenshots/02-results-mcps.png",
-      "https://raw.githubusercontent.com/ammdevl/vibe-match/main/screenshots/03-results-skills.png",
-      "https://raw.githubusercontent.com/ammdevl/vibe-match/main/screenshots/04-results-agents.png"
-    ],
-    "type": "web-app",
-    "stack": [
-      "Python",
-      "JavaScript",
-      "CSS"
-    ],
-    "chapter": 6,
-    "team": 12
-  },
-  {
     "github": "anthtooaung",
     "name": "anthtooaung",
     "title": "my-diary",
@@ -305,8 +280,8 @@
     "type": "web-app",
     "stack": [
       "TypeScript",
-      "CSS",
-      "JavaScript"
+      "JavaScript",
+      "CSS"
     ],
     "chapter": 6,
     "team": 10
@@ -476,16 +451,23 @@
     "github": "furryforwhat",
     "name": "furryforwhat",
     "title": "EazyPortfolio",
-    "desc": "An agent pipeline that turns commit history into a portfolio",
+    "desc": "",
     "repo_url": "https://github.com/FurryForWhat/EazyPortfolio",
-    "live_url": "https://eazy-portfolio-rho.vercel.app/",
-    "slides_raw": "https://raw.githubusercontent.com/FurryForWhat/EazyPortfolio/main/slides/intro.md",
+    "live_url": "https://eazy-portfolio-eight.vercel.app",
+    "slides_raw": "https://raw.githubusercontent.com/FurryForWhat/EazyPortfolio/main/slides/gallery.md",
     "slides_base": "https://raw.githubusercontent.com/FurryForWhat/EazyPortfolio/main/slides/",
     "screenshot_url": "https://raw.githubusercontent.com/FurryForWhat/EazyPortfolio/main/slides/screenshots/01.png",
     "screenshots": [
       "https://raw.githubusercontent.com/FurryForWhat/EazyPortfolio/main/slides/screenshots/01.png",
       "https://raw.githubusercontent.com/FurryForWhat/EazyPortfolio/main/slides/screenshots/02.png",
-      "https://raw.githubusercontent.com/FurryForWhat/EazyPortfolio/main/slides/screenshots/03.png"
+      "https://raw.githubusercontent.com/FurryForWhat/EazyPortfolio/main/slides/screenshots/03.png",
+      "https://raw.githubusercontent.com/FurryForWhat/EazyPortfolio/main/screenshots/05-landing-mobile.png",
+      "https://raw.githubusercontent.com/FurryForWhat/EazyPortfolio/main/screenshots/01-landing-desktop.png",
+      "https://raw.githubusercontent.com/FurryForWhat/EazyPortfolio/main/screenshots/04-progress-desktop.png",
+      "https://raw.githubusercontent.com/FurryForWhat/EazyPortfolio/main/screenshots/06-portfolio-mobile.png",
+      "https://raw.githubusercontent.com/FurryForWhat/EazyPortfolio/main/screenshots/07-dashboard-mobile.png",
+      "https://raw.githubusercontent.com/FurryForWhat/EazyPortfolio/main/screenshots/02-portfolio-desktop.png",
+      "https://raw.githubusercontent.com/FurryForWhat/EazyPortfolio/main/screenshots/03-dashboard-desktop.png"
     ],
     "type": "web-app",
     "stack": [
@@ -493,7 +475,7 @@
       "JavaScript",
       "HTML"
     ],
-    "chapter": 4,
+    "chapter": 6,
     "team": 2
   },
   {
@@ -684,7 +666,7 @@
     "stack": [
       "JavaScript",
       "TypeScript",
-      "CSS"
+      "PLpgSQL"
     ],
     "chapter": 5,
     "team": 9
@@ -901,11 +883,9 @@
     "live_url": "https://www.tiktok.com/@mr.cheese202",
     "slides_raw": "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/slides/intro.md",
     "slides_base": "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/slides/",
-    "screenshot_url": "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/screenshots/01.png",
+    "screenshot_url": "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/docs/screenshots/02.png",
     "screenshots": [
-      "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/screenshots/01.png",
-      "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/screenshots/02.png",
-      "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/screenshots/03.png"
+      "https://raw.githubusercontent.com/Jolly30/Quote-Auto-Poster/main/docs/screenshots/02.png"
     ],
     "type": "other",
     "stack": [
@@ -1895,8 +1875,8 @@
     "type": "web-app",
     "stack": [
       "TypeScript",
-      "PLpgSQL",
-      "CSS"
+      "CSS",
+      "JavaScript"
     ],
     "chapter": 5,
     "team": 4
@@ -2336,10 +2316,10 @@
       "https://raw.githubusercontent.com/thuzarthaungsein/csv-cleaner/main/screenshots/light-mobile-0.png",
       "https://raw.githubusercontent.com/thuzarthaungsein/csv-cleaner/main/screenshots/light-mobile-1.png"
     ],
-    "type": "other",
+    "type": "web-app",
     "stack": [
       "TypeScript",
-      "Dockerfile"
+      "HTML"
     ],
     "chapter": 6,
     "team": 6
@@ -2484,8 +2464,8 @@
     ],
     "type": "web-app",
     "stack": [
-      "HTML",
       "TypeScript",
+      "HTML",
       "Python"
     ],
     "chapter": 6,
@@ -2544,34 +2524,6 @@
     ],
     "chapter": 6,
     "team": 13
-  },
-  {
-    "github": "yayyaylay1996",
-    "name": "yayyaylay1996",
-    "title": "DigitalSellingProduct-bot",
-    "desc": "A Telegram bot for selling digital products and managing orders automatically.",
-    "repo_url": "https://github.com/yayyaylay1996/DigitalSellingProduct-bot",
-    "live_url": "https://github.com/yayyaylay1996/DigitalSellingProduct-bot",
-    "slides_raw": "https://raw.githubusercontent.com/yayyaylay1996/DigitalSellingProduct-bot/main/slides/tech-stack.md",
-    "slides_base": "https://raw.githubusercontent.com/yayyaylay1996/DigitalSellingProduct-bot/main/slides/",
-    "screenshot_url": "https://raw.githubusercontent.com/yayyaylay1996/DigitalSellingProduct-bot/main/screenshots/1.png",
-    "screenshots": [
-      "https://raw.githubusercontent.com/yayyaylay1996/DigitalSellingProduct-bot/main/screenshots/1.png",
-      "https://raw.githubusercontent.com/yayyaylay1996/DigitalSellingProduct-bot/main/screenshots/2.png",
-      "https://raw.githubusercontent.com/yayyaylay1996/DigitalSellingProduct-bot/main/screenshots/3.png",
-      "https://raw.githubusercontent.com/yayyaylay1996/DigitalSellingProduct-bot/main/screenshots/4.png",
-      "https://raw.githubusercontent.com/yayyaylay1996/DigitalSellingProduct-bot/main/screenshots/5.png",
-      "https://raw.githubusercontent.com/yayyaylay1996/DigitalSellingProduct-bot/main/screenshots/7.png",
-      "https://raw.githubusercontent.com/yayyaylay1996/DigitalSellingProduct-bot/main/screenshots/9.png",
-      "https://raw.githubusercontent.com/yayyaylay1996/DigitalSellingProduct-bot/main/screenshots/10.png"
-    ],
-    "type": "bot",
-    "stack": [
-      "JavaScript",
-      "HTML"
-    ],
-    "chapter": 5,
-    "team": 14
   },
   {
     "github": "ye-lynn-htet",
