@@ -45,7 +45,6 @@ Instead of treating AI as a tool that simply generates code, I started using it 
 
 - **Demo:** https://yarzarmyomin.vercel.app
 - **Repo:** https://github.com/Yarzarmyomin97/dev_portfolio
-- **Screenshot:**
 
 ![Hero Section](/blog/Yarzarmyomin97/desktop-hero.png)
 ![Projects Section](/blog/Yarzarmyomin97/desktop-projects.png)
