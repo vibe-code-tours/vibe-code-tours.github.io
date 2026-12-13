@@ -8,6 +8,7 @@ import levelData from "../data/levels.json";
 import projects from "../data/projects.json";
 import teams from "../data/teams.json";
 import { getCollection } from "astro:content";
+import { latestPostBy } from "../lib/blog.mjs";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 
@@ -15,6 +16,10 @@ interface Props {
   github: string;
 }
 const { github } = Astro.props;
+const latestPost = latestPostBy(
+  await getCollection("blog"),
+  github.toLowerCase(),
+);
 const locale: Locale = getLocale(Astro.url.pathname);
 const s = t(locale).certificates;
 
@@ -93,6 +98,24 @@ const profileHref = entry
       {m.demoDay && <span class={CHIP}>✓ {s.mDemo}</span>}
     </div>
   </div>
+
+  {
+    latestPost && (
+      <div class="mt-6 rounded-xl border border-white/10 bg-white/5 p-6">
+        <h2 class="text-lg font-bold text-white">Blog</h2>
+        <p class="mt-3 text-sm text-gray-200">{latestPost.data.title}</p>
+        <p class="mt-1 font-mono text-xs text-gray-500">
+          {latestPost.data.date.toISOString().slice(0, 10)}
+        </p>
+        <a
+          href={`${import.meta.env.BASE_URL.replace(/\/$/, "")}/blog/${latestPost.id.replace(/\.md$/, "")}/`}
+          class="mt-2 inline-block text-sm font-semibold text-accent-500 hover:underline"
+        >
+          Read post →
+        </a>
+      </div>
+    )
+  }
 
   {
     (personalCard || teamCard) && (
