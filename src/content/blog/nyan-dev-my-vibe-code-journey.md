@@ -1,5 +1,5 @@
 ---
-title: "Data-guy တစ်ယောက်ရဲ့ Fullstack နဲ့ VibeCode Journey"
+title: "Data ကျောင်းသား တစ်ယောက်ရဲ့ Fullstack နဲ့ VibeCodeTours ခရီး"
 github: nyan-dev
 cohort: 1
 date: 2026-12-12
@@ -9,7 +9,7 @@ tags: [vibecode, journey, claude-code, ai-workflow, learning]
 
 ## ၁။ အစ
 
-VibeCode Tours ကို မ Join ခင်တုန်းက ကျနော့် မှာ Python နဲ့ Data ပိုင်း Skill တွေပဲ ရှိခဲ့တာပါ။ ကျနော် က Product Management နဲ့ Data background ဖြစ်တဲ့အတွက် Web/App development က ကိုယ့်အတွက် တခြား domain တစ်ခုလို ဖြစ်နေပြီး Fullstack app တစ်ခုကို ကိုယ်တိုင် အစအဆုံး ဆောက်ဖို့ က နှစ်နဲ့ချီပီးလေ့လာရအုံးမယ် လို့ပဲတွက်ထားခဲ့တာပါ။
+VibeCode Tours ကို မ Join ခင်တုန်းက ကျနော့် မှာ Python နဲ့ Data ပိုင်း Skill တွေပဲ ရှိခဲ့တာပါ။ ကျနော် က Product Management နဲ့ Data background က ဖြစ်တဲ့အတွက် Web/App development က ကိုယ့်အတွက် တခြား domain တစ်ခုလို ဖြစ်နေပြီး Fullstack app တစ်ခုကို ကိုယ်တိုင် အစအဆုံး ဆောက်ဖို့ က နှစ်နဲ့ချီပီးလေ့လာရအုံးမယ် လို့ပဲတွက်ထားခဲ့တာပါ။
 
 ဒါပေမဲ့ ကိုယ့်ရဲ့ Startup အိပ်မက်ကို ပြန်အသက်သွင်းချင်တာကြောင့် Idea အဆင့်ကနေ Production ရောက်တဲ့အထိ AI ကို leverage လုပ်ပီး Product တစ်ခုကို ဘယ်လို Architecture နဲ့ ဘယ်လို Practice တွေသုံးပြီး တည်ဆောက်ကြလဲဆိုတာ ကိုယ်တိုင် လက်တွေ့လုပ် ချင်လို့ ဒီ Cohort ကို Join ဖြစ်ခဲ့တာပါ။
 
