@@ -2,7 +2,7 @@
 title: "Data-guy တစ်ယောက်ရဲ့ Fullstack နဲ့ VibeCode Journey"
 github: nyan-dev
 cohort: 1
-date: 2026-12-13
+date: 2026-12-12
 language: my
 tags: [vibecode, journey, claude-code, ai-workflow, learning]
 ---
