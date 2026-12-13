@@ -79,3 +79,14 @@ export function certMilestones({ levels, projects, builder, github }) {
  */
 export const certHash = (parts) =>
   createHash("sha256").update(JSON.stringify(parts)).digest("hex");
+
+/** Builders whose ch-8 blog post landed after the 2026-12-12 AOE deadline. */
+export const isLateCert = (lateList, github) =>
+  Array.isArray(lateList) &&
+  lateList
+    .map((g) => String(g).toLowerCase())
+    .includes(String(github).toLowerCase());
+
+/** Template variant for a cert: "late" (marked) or "ontime" (standard). */
+export const certVariant = (lateList, github) =>
+  isLateCert(lateList, github) ? "late" : "ontime";

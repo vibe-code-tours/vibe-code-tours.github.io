@@ -133,3 +133,30 @@ test("certMilestones: non-Anthropic cert goes to otherCerts, not skilljar", () =
   assert.equal(m.otherCerts[0].url, "https://alison.com/verify/878eaa3e4a");
   assert.equal(m.otherCerts[0].label, "Git Fundamentals Alison");
 });
+
+import { isLateCert, certVariant } from "./certificates.mjs";
+
+test("isLateCert: listed github => late, case-insensitive", () => {
+  assert.equal(isLateCert(["SomeUser"], "someuser"), true);
+  assert.equal(isLateCert(["SomeUser"], "other"), false);
+  assert.equal(isLateCert(undefined, "someuser"), false);
+});
+
+test("certVariant: late vs on-time", () => {
+  assert.equal(certVariant(["someuser"], "someuser"), "late");
+  assert.equal(certVariant(["someuser"], "halfuser"), "ontime");
+});
+
+test("certHash differs between late and on-time variants", () => {
+  const base = {
+    template: "t",
+    name: "N",
+    certs: "null",
+    personalTitle: null,
+    level: 8,
+  };
+  assert.notEqual(
+    certHash({ ...base, variant: "late" }),
+    certHash({ ...base, variant: "ontime" }),
+  );
+});

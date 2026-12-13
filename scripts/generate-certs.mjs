@@ -21,6 +21,7 @@ import {
   eligibleForCert,
   verifyUrl,
   certHash,
+  certVariant,
 } from "../src/lib/certificates.mjs";
 import { splitFrontmatter } from "../src/lib/blog.mjs";
 
@@ -30,6 +31,9 @@ const levels = JSON.parse(
 );
 const projects = JSON.parse(
   fs.readFileSync(path.join(root, "src/data/projects.json"), "utf8"),
+);
+const lateList = JSON.parse(
+  fs.readFileSync(path.join(root, "src/data/late-certs.json"), "utf8"),
 );
 const template = fs.readFileSync(
   path.join(root, "src/certs/template.html"),
@@ -98,7 +102,14 @@ async function renderPdf({ github, forceEligible = false }) {
           .map((c) => esc(c.label))
           .join(" · ")}</div>`
       : "";
+  const variant = certVariant(lateList, lower);
+  const lateBlock =
+    variant === "late"
+      ? `<div class="late-tag">Late submission · after 12-12-2026 · Completed after deadline / ဒေးဒလိုင်းကျော်ပြီး ပြီးစီး</div>`
+      : "";
   let html = template
+    .replaceAll("{{variantClass}}", variant === "late" ? "late" : "")
+    .replaceAll("{{lateBlock}}", lateBlock)
     .replaceAll("{{name}}", esc(name))
     .replaceAll("{{github}}", esc(lower))
     .replaceAll("{{verifyUrl}}", esc(url))
@@ -112,6 +123,8 @@ async function renderPdf({ github, forceEligible = false }) {
     certs: JSON.stringify(builder?.certs ?? null),
     personalTitle: m.personalTitle,
     level: levels[lower] ?? null,
+    // Only late certs add the variant key, so on-time hashes stay unchanged.
+    ...(variant === "late" ? { variant } : {}),
   });
 
   const outPdf = renderAny
