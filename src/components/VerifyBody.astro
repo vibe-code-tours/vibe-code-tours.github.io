@@ -16,10 +16,12 @@ interface Props {
   github: string;
 }
 const { github } = Astro.props;
-const latestPost = latestPostBy(
-  await getCollection("blog"),
-  github.toLowerCase(),
-);
+// Frontmatter github can be mixed case; match case-insensitively.
+const blogPosts = (await getCollection("blog")).map((p) => ({
+  ...p,
+  data: { ...p.data, github: p.data.github.toLowerCase() },
+}));
+const latestPost = latestPostBy(blogPosts, github.toLowerCase());
 const locale: Locale = getLocale(Astro.url.pathname);
 const s = t(locale).certificates;
 
