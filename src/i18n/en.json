@@ -637,6 +637,7 @@
     "download": "Certificate",
     "backToProfile": "View profile",
     "notEligible": "No certificate here.",
-    "pdfLink": "Download PDF"
+    "pdfLink": "Download PDF",
+    "lateNote": "Late submission: ch-8 completed after the deadline."
   }
 }

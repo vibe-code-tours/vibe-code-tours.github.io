@@ -134,7 +134,7 @@ test("certMilestones: non-Anthropic cert goes to otherCerts, not skilljar", () =
   assert.equal(m.otherCerts[0].label, "Git Fundamentals Alison");
 });
 
-import { isLateCert, certVariant } from "./certificates.mjs";
+import { isLateCert, certVariant, templateFor } from "./certificates.mjs";
 
 test("isLateCert: listed github => late, case-insensitive", () => {
   assert.equal(isLateCert(["SomeUser"], "someuser"), true);
@@ -159,4 +159,10 @@ test("certHash differs between late and on-time variants", () => {
     certHash({ ...base, variant: "late" }),
     certHash({ ...base, variant: "ontime" }),
   );
+});
+
+test("templateFor: maps variant to template file", () => {
+  assert.equal(templateFor("late"), "template-late.html");
+  assert.equal(templateFor("ontime"), "template.html");
+  assert.equal(templateFor(undefined), "template.html");
 });

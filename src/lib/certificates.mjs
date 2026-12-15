@@ -90,3 +90,7 @@ export const isLateCert = (lateList, github) =>
 /** Template variant for a cert: "late" (marked) or "ontime" (standard). */
 export const certVariant = (lateList, github) =>
   isLateCert(lateList, github) ? "late" : "ontime";
+
+/** Template file for a variant (pure; vendored by the bot). */
+export const templateFor = (variant) =>
+  variant === "late" ? "template-late.html" : "template.html";
