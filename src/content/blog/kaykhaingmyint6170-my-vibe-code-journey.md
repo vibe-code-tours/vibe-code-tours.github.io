@@ -2,7 +2,7 @@
 title: "My VibeCode Journey: From Traditional Dev to AI-Powered Building"
 github: kaykhaingmyint6170
 cohort: 1
-date: 2026-12-15
+date: 2026-12-13
 language: en
 demo: https://attendance-8eb.pages.dev/
 repo: https://github.com/kaykhaingmyint6170/attendance_management
