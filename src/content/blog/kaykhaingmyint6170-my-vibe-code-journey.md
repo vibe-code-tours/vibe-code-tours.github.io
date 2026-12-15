@@ -37,9 +37,10 @@ I built an attendance management system — a practical tool designed to help te
 
 - **Demo:** https://attendance-8eb.pages.dev/
 - **Repo:** https://github.com/kaykhaingmyint6170/attendance_management
-- **Screenshot:**
-  - ![Login page](/blog/kaykhaingmyint6170/login.png)
-  - ![Dashboard](/blog/kaykhaingmyint6170/dashboard.png)
+
+![Login page](/blog/kaykhaingmyint6170/login.png)
+
+![Dashboard](/blog/kaykhaingmyint6170/dashboard.png)
 
 The project handles real-world attendance tracking needs with a clean interface and reliable backend. It was my chance to apply AI-assisted development to a concrete problem rather than just learning tools in isolation.
 
@@ -74,4 +75,4 @@ The project handles real-world attendance tracking needs with a clean interface 
 
 ---
 
-*This post is part of Cohort 1 of VibeCode Tours. Built with Claude Code.*
+_This post is part of Cohort 1 of VibeCode Tours. Built with Claude Code._
