@@ -12,19 +12,33 @@ const s = t(locale);
 const altHref = altLocaleHref(Astro.url.pathname);
 const altLabel = s.meta.altLangLabel;
 
+// Top bar: learning path first, then the blog (visible, not hidden in a dropdown).
 const nav = [
   { href: "/curriculum", label: s.nav.curriculum },
-  { href: "/about", label: s.nav.about },
-  { href: "/team", label: s.nav.team },
+  { href: "/resources", label: s.nav.resources },
   { href: "/faq", label: s.nav.faq },
-  { href: "/sponsors", label: s.nav.sponsors },
-  { href: "/contact", label: s.nav.contact },
+  { href: "/blog", label: s.nav.blog, enOnly: true },
 ];
 
-// Builders dropdown — submenu of cohort pages.
+// Builders dropdown: people and their work (cohort, projects, gallery, setup).
 const builders = {
   label: s.nav.builders,
-  children: [{ href: "/cohort/1", label: s.nav.cohort1 }],
+  children: [
+    { href: "/cohort/1", label: s.nav.cohort1 },
+    { href: "/projects/personal", label: s.nav.personalProjects },
+    { href: "/projects/teams", label: s.nav.teamProjects },
+  ],
+};
+
+// Community dropdown: organisation and contact pages.
+const community = {
+  label: s.nav.community,
+  children: [
+    { href: "/about", label: s.nav.about },
+    { href: "/team", label: s.nav.team },
+    { href: "/sponsors", label: s.nav.sponsors },
+    { href: "/contact", label: s.nav.contact },
+  ],
 };
 ---
 
@@ -81,6 +95,37 @@ const builders = {
           >
             {
               builders.children.map((c) => (
+                <a
+                  href={localizedPath(c.href, locale)}
+                  class="block rounded-md px-3 py-2 text-sm text-gray-400 no-underline hover:bg-white/5 hover:text-white"
+                >
+                  {c.label}
+                </a>
+              ))
+            }
+          </div>
+        </li>
+        <li class="group relative">
+          <button
+            type="button"
+            class="inline-flex items-center gap-1 px-1 py-2 text-gray-400 hover:text-white"
+            aria-haspopup="true"
+          >
+            {community.label}
+            <svg class="h-3 w-3 opacity-60" viewBox="0 0 12 12" fill="none">
+              <path
+                d="M3 4.5 6 7.5 9 4.5"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"></path>
+            </svg>
+          </button>
+          <div
+            class="invisible absolute right-0 top-full z-20 mt-1 min-w-[10rem] rounded-lg border border-white/10 bg-surface-elevated p-1 opacity-0 shadow-xl transition-all duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100"
+          >
+            {
+              community.children.map((c) => (
                 <a
                   href={localizedPath(c.href, locale)}
                   class="block rounded-md px-3 py-2 text-sm text-gray-400 no-underline hover:bg-white/5 hover:text-white"
@@ -162,6 +207,23 @@ const builders = {
           </p>
           {
             builders.children.map((c) => (
+              <a
+                href={localizedPath(c.href, locale)}
+                class="block rounded-lg px-3 py-2.5 text-sm text-gray-400 no-underline hover:bg-white/5 hover:text-white"
+              >
+                {c.label}
+              </a>
+            ))
+          }
+        </li>
+        <li>
+          <p
+            class="px-3 pb-1 pt-2 text-xs font-semibold uppercase tracking-wide text-gray-600"
+          >
+            {community.label}
+          </p>
+          {
+            community.children.map((c) => (
               <a
                 href={localizedPath(c.href, locale)}
                 class="block rounded-lg px-3 py-2.5 text-sm text-gray-400 no-underline hover:bg-white/5 hover:text-white"

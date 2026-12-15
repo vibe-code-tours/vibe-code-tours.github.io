@@ -3,10 +3,11 @@ name: A-Lin
 github: TheDevPP
 cohort: 1
 role: builder
-skills: ["JavaScript", "Python", "Claude Code"]
+skills: ["C#", ".NET", "SQL Server", "JavaScript", "Python", "Claude Code"]
+repo: https://github.com/TheDevPP/quiz-generator
 ---
 
-Hi! I'm learning to vibe-code with AI. My goal is to build own products to become a millionaire :)
+Hi! I'm a freelance C#/.NET developer, building desktop, hospital and blood bank systems. I'm now adding agentic coding to my toolkit, with the goal of shipping really good projects, my own products and community support projects. Excited to be part of Vibe Code Tours!
 
 <!--
 HOW TO ADD YOURSELF:
