@@ -2,7 +2,9 @@
 import { t, getLocale, localizedPath, type Locale } from "../i18n/utils";
 import { chapters } from "../data/chapters";
 import detail from "../data/chapters-detail.json";
+import { resourceManifest } from "../lib/resources.mjs";
 import ChapterIntro from "./ChapterIntro.astro";
+import FileLinks from "./FileLinks.astro";
 
 interface Props {
   num: number;
@@ -11,11 +13,13 @@ const { num } = Astro.props;
 
 const locale: Locale = getLocale(Astro.url.pathname);
 const s = t(locale).chapterDetail;
+const rs = t(locale).resources;
 
 const chapter = chapters.find((c) => c.num === num);
 const blocks =
   (detail as Record<string, { title: string; blocks: any[] }>)[String(num)]
     ?.blocks ?? [];
+const slides = resourceManifest.find((e) => e.id === `chapter-${num}`);
 ---
 
 <section class="mx-auto max-w-3xl px-5 py-12 sm:px-6">
@@ -117,6 +121,17 @@ const blocks =
         >
           {s.ch0Cta}
         </a>
+      </div>
+    )
+  }
+
+  {
+    slides && (
+      <div class="mt-10">
+        <h2 class="text-2xl">{rs.slidesHeading}</h2>
+        <div class="mt-4">
+          <FileLinks files={slides.files} locale={locale} />
+        </div>
       </div>
     )
   }
