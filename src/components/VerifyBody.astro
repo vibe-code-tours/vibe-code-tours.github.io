@@ -3,10 +3,15 @@
 // (level-8) logins get a page; everyone else 404s. Milestones come from the
 // same certMilestones() the PDF generator uses — one source of truth.
 import { t, getLocale, localizedPath, type Locale } from "../i18n/utils";
-import { certMilestones, verifyPath } from "../lib/certificates.mjs";
+import {
+  certMilestones,
+  verifyPath,
+  isLateCert,
+} from "../lib/certificates.mjs";
 import levelData from "../data/levels.json";
 import projects from "../data/projects.json";
 import teams from "../data/teams.json";
+import lateList from "../data/late-certs.json";
 import { getCollection } from "astro:content";
 import { latestPostBy } from "../lib/blog.mjs";
 import { existsSync } from "node:fs";
@@ -29,6 +34,7 @@ const builders = await getCollection("builders");
 const entry = builders.find(
   (b) => b.data.github.toLowerCase() === github.toLowerCase(),
 );
+const isLate = isLateCert(lateList, github);
 const m = certMilestones({
   levels: levelData as Record<string, number>,
   projects: projects as { github: string; title: string }[],
@@ -90,6 +96,14 @@ const profileHref = entry
   <p class="mt-2 font-mono text-sm text-gray-400">
     github.com/{github} · {s.issued}
   </p>
+
+  {
+    isLate && (
+      <p class="mt-4 rounded-lg border border-stone-500/40 bg-stone-500/15 px-4 py-3 text-sm text-stone-300">
+        {s.lateNote}
+      </p>
+    )
+  }
 
   <div class="mt-6 rounded-xl border border-white/10 bg-white/5 p-6">
     <h2 class="text-lg font-bold text-white">{s.milestonesHeading}</h2>

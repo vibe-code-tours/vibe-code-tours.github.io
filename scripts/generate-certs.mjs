@@ -22,6 +22,7 @@ import {
   verifyUrl,
   certHash,
   certVariant,
+  templateFor,
 } from "../src/lib/certificates.mjs";
 import { splitFrontmatter } from "../src/lib/blog.mjs";
 
@@ -35,10 +36,12 @@ const projects = JSON.parse(
 const lateList = JSON.parse(
   fs.readFileSync(path.join(root, "src/data/late-certs.json"), "utf8"),
 );
-const template = fs.readFileSync(
-  path.join(root, "src/certs/template.html"),
-  "utf8",
-);
+const readTemplate = (variant) =>
+  fs.readFileSync(path.join(root, "src/certs", templateFor(variant)), "utf8");
+const templates = {
+  ontime: readTemplate("ontime"),
+  late: readTemplate("late"),
+};
 const hashFile = path.join(root, "src/data/cert-hashes.json");
 const hashes = fs.existsSync(hashFile)
   ? JSON.parse(fs.readFileSync(hashFile, "utf8"))
@@ -105,9 +108,10 @@ async function renderPdf({ github, forceEligible = false }) {
   const variant = certVariant(lateList, lower);
   const lateBlock =
     variant === "late"
-      ? `<div class="late-tag">Late submission · after 12-12-2026 · Completed after deadline / ဒေးဒလိုင်းကျော်ပြီး ပြီးစီး</div>`
+      ? `<div class="late-tag">Late submission · completed after 13-12-2026 / ဒေးဒလိုင်းကျော်ပြီး ပြီးစီး</div>`
       : "";
-  let html = template
+  const template = templates[variant];
+  const html = template
     .replaceAll("{{variantClass}}", variant === "late" ? "late" : "")
     .replaceAll("{{lateBlock}}", lateBlock)
     .replaceAll("{{name}}", esc(name))
