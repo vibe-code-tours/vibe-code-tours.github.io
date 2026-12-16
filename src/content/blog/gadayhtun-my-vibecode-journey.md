@@ -46,9 +46,9 @@ What I did not have yet was a repeatable way to turn an idea into shipped softwa
 **Demo:** https://warehouse-mesm.onrender.com/
 **Repo:** https://github.com/GadayHtun/warehouse (MIT)
 
-![Warehouse dashboard — four metric widgets and recent stock movements](/blog/GadayHtun/dashboard.png)
+![Warehouse dashboard — four metric widgets and recent stock movements]
 
-![Login page — brand panel with demo credentials](/blog/GadayHtun/login.png)
+![Login page — brand panel with demo credentials]
 
 It ships as five Docker services with one `docker compose up -d --build`, runs PHPUnit tests, and closed all four issues from the automated feedback audit — including the empty "Stock by Location" column and missing current-stock display in transaction forms, both found and verified through browser automation.
 
