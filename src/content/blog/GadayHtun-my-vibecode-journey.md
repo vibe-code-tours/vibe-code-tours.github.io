@@ -3,7 +3,7 @@ title: "My VibeCode Tours Journey: Learning to Build with AI"
 github: GadayHtun
 cohort: 1
 date: 2026-12-16
-language: en # my / en
+language: en
 repo: https://github.com/GadayHtun
 tags: [vibecode, journey, cohort-1]
 ---
