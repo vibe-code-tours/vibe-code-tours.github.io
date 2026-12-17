@@ -108,7 +108,7 @@ async function renderPdf({ github, forceEligible = false }) {
   const variant = certVariant(lateList, lower);
   const lateBlock =
     variant === "late"
-      ? `<div class="late-tag">Late submission · completed after 13-12-2026 / ဒေးဒလိုင်းကျော်ပြီး ပြီးစီး</div>`
+      ? `<div class="late-tag">Late submission · completed after 13-12-2026</div>`
       : "";
   const template = templates[variant];
   const html = template
