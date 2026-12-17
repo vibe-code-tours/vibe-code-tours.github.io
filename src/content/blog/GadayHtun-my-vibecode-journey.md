@@ -90,12 +90,3 @@ It ships as five Docker services with one `docker compose up -d --build`, runs P
 
 
 ---
-
-## Publish Checklist
-
-- [ ] Secret / token / key မပါဘူး (screenshot ထဲမှာပါ စစ်ပြီး)
-- [ ] တခြားသူရဲ့ နာမည်/ပုံ အတွက် ခွင့်ပြုချက် ရှိတယ်
-- [x] Link တွေ အားလုံး အလုပ်လုပ်တယ် (demo + repo verified)
-- [x] Demo / repo / screenshot ထည့်ထားတယ်
-- [ ] အနည်းဆုံး တစ်ယောက်က ဖတ်ပြီး comment ပေးပြီးပြီ
-- [ ] AI ရေးတဲ့ အပိုင်းတွေကို ကိုယ့်စကားနဲ့ ပြန်ပြင်ပြီးပြီ
