@@ -2016,59 +2016,6 @@
     "team": 11
   },
   {
-    "github": "soe-yee-mon-htet",
-    "name": "soe-yee-mon-htet",
-    "title": "symh-portfolio",
-    "desc": "MCP, SKILLS, AGENTS",
-    "repo_url": "https://github.com/Soe-Yee-Mon-Htet/symh-portfolio",
-    "live_url": "https://symh-portfolio.vercel.app",
-    "slides_raw": "https://raw.githubusercontent.com/Soe-Yee-Mon-Htet/symh-portfolio/main/slides/pechakucha-6x20.md",
-    "slides_base": "https://raw.githubusercontent.com/Soe-Yee-Mon-Htet/symh-portfolio/main/slides/",
-    "screenshot_url": "https://raw.githubusercontent.com/Soe-Yee-Mon-Htet/symh-portfolio/main/screenshots/01.png",
-    "screenshots": [
-      "https://raw.githubusercontent.com/Soe-Yee-Mon-Htet/symh-portfolio/main/screenshots/01.png",
-      "https://raw.githubusercontent.com/Soe-Yee-Mon-Htet/symh-portfolio/main/screenshots/02.png",
-      "https://raw.githubusercontent.com/Soe-Yee-Mon-Htet/symh-portfolio/main/screenshots/home.png",
-      "https://raw.githubusercontent.com/Soe-Yee-Mon-Htet/symh-portfolio/main/screenshots/about.png",
-      "https://raw.githubusercontent.com/Soe-Yee-Mon-Htet/symh-portfolio/main/screenshots/skill.png",
-      "https://raw.githubusercontent.com/Soe-Yee-Mon-Htet/symh-portfolio/main/screenshots/mobile.png",
-      "https://raw.githubusercontent.com/Soe-Yee-Mon-Htet/symh-portfolio/main/screenshots/contact.png",
-      "https://raw.githubusercontent.com/Soe-Yee-Mon-Htet/symh-portfolio/main/screenshots/project.png",
-      "https://raw.githubusercontent.com/Soe-Yee-Mon-Htet/symh-portfolio/main/screenshots/full-page.png"
-    ],
-    "type": "web-app",
-    "stack": [
-      "JavaScript",
-      "CSS",
-      "HTML"
-    ],
-    "chapter": 6,
-    "team": 14
-  },
-  {
-    "github": "susandarlin",
-    "name": "susandarlin",
-    "title": "trip_planner",
-    "desc": "",
-    "repo_url": "https://github.com/susandarlin/trip_planner",
-    "live_url": "https://trip-planner-mu-taupe.vercel.app/",
-    "slides_raw": "https://raw.githubusercontent.com/susandarlin/trip_planner/main/slides/pitch.md",
-    "slides_base": "https://raw.githubusercontent.com/susandarlin/trip_planner/main/slides/",
-    "screenshot_url": "https://raw.githubusercontent.com/susandarlin/trip_planner/main/screenshots/screenshot-daily-plan.png",
-    "screenshots": [
-      "https://raw.githubusercontent.com/susandarlin/trip_planner/main/screenshots/screenshot-daily-plan.png",
-      "https://raw.githubusercontent.com/susandarlin/trip_planner/main/screenshots/screenshot-sample-data.png",
-      "https://raw.githubusercontent.com/susandarlin/trip_planner/main/screenshots/screenshot-default-view.png"
-    ],
-    "type": "web-app",
-    "stack": [
-      "JavaScript",
-      "HTML"
-    ],
-    "chapter": 6,
-    "team": 17
-  },
-  {
     "github": "swan1792",
     "name": "swan1792",
     "title": "PA",
